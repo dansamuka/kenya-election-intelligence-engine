@@ -1,149 +1,181 @@
 [
   {
-    "as_of": "2026-11-27",
+    "as_of": "2027-11-30",
     "poll_type": "popularity_rating",
     "candidate": "William Ruto",
-    "weighted_average": 18.94,
-    "lower_95": 13.49,
-    "upper_95": 24.39,
-    "uncertainty_margin": 5.45,
-    "effective_poll_count": 2.02,
-    "raw_poll_count": 3,
+    "weighted_average": 30.34,
+    "lower_95": 24.97,
+    "upper_95": 35.71,
+    "uncertainty_margin": 5.37,
+    "effective_poll_count": 1.12,
+    "raw_poll_count": 4,
     "unvalidated_poll_count": 0,
     "average_scope": "all_published",
     "includes_unvalidated": false,
     "source_poll_types": [
       "popularity_rating"
     ],
-    "latest_poll_value": 19,
-    "latest_poll_date": "2026-05-14",
+    "latest_poll_value": 31.0,
+    "latest_poll_date": "2027-11-30",
     "latest_pollster": "TIFA Research",
     "pollsters_in_average": [
       "TIFA Research"
     ],
     "source_urls": [
-      "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf"
+      "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf",
+      "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA_Polls_Presidential-Race-Running-Mates-and-Political-Parties_12-Nov-2026.pdf"
     ],
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-11-27",
-    "poll_type": "popularity_rating",
-    "candidate": "Rigathi Gachagua",
-    "weighted_average": 17.93,
-    "lower_95": 9.12,
-    "upper_95": 26.74,
-    "uncertainty_margin": 8.81,
-    "effective_poll_count": 2.02,
-    "raw_poll_count": 3,
-    "unvalidated_poll_count": 0,
-    "average_scope": "all_published",
-    "includes_unvalidated": false,
-    "source_poll_types": [
-      "popularity_rating"
-    ],
-    "latest_poll_value": 19,
-    "latest_poll_date": "2026-05-14",
-    "latest_pollster": "TIFA Research",
-    "pollsters_in_average": [
-      "TIFA Research"
-    ],
-    "source_urls": [
-      "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf"
-    ],
-    "model_status": "usable_with_caution"
-  },
-  {
-    "as_of": "2026-11-27",
-    "poll_type": "popularity_rating",
-    "candidate": "Kalonzo Musyoka",
-    "weighted_average": 16.35,
-    "lower_95": 12.3,
-    "upper_95": 20.4,
-    "uncertainty_margin": 4.05,
-    "effective_poll_count": 2.02,
-    "raw_poll_count": 3,
-    "unvalidated_poll_count": 0,
-    "average_scope": "all_published",
-    "includes_unvalidated": false,
-    "source_poll_types": [
-      "popularity_rating"
-    ],
-    "latest_poll_value": 15,
-    "latest_poll_date": "2026-05-14",
-    "latest_pollster": "TIFA Research",
-    "pollsters_in_average": [
-      "TIFA Research"
-    ],
-    "source_urls": [
-      "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf"
-    ],
-    "model_status": "usable_with_caution"
-  },
-  {
-    "as_of": "2026-11-27",
-    "poll_type": "popularity_rating",
-    "candidate": "Fred Matiang'i",
-    "weighted_average": 12.48,
-    "lower_95": 8.98,
-    "upper_95": 15.98,
-    "uncertainty_margin": 3.5,
-    "effective_poll_count": 2.02,
-    "raw_poll_count": 3,
-    "unvalidated_poll_count": 0,
-    "average_scope": "all_published",
-    "includes_unvalidated": false,
-    "source_poll_types": [
-      "popularity_rating"
-    ],
-    "latest_poll_value": 13,
-    "latest_poll_date": "2026-05-14",
-    "latest_pollster": "TIFA Research",
-    "pollsters_in_average": [
-      "TIFA Research"
-    ],
-    "source_urls": [
-      "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf"
-    ],
-    "model_status": "usable_with_caution"
-  },
-  {
-    "as_of": "2026-11-27",
+    "as_of": "2027-11-30",
     "poll_type": "popularity_rating",
     "candidate": "Edwin Sifuna",
-    "weighted_average": 2.63,
-    "lower_95": 0,
-    "upper_95": 6.13,
-    "uncertainty_margin": 3.5,
-    "effective_poll_count": 2.02,
-    "raw_poll_count": 3,
+    "weighted_average": 29.44,
+    "lower_95": 17.45,
+    "upper_95": 41.44,
+    "uncertainty_margin": 12.0,
+    "effective_poll_count": 1.12,
+    "raw_poll_count": 4,
     "unvalidated_poll_count": 0,
     "average_scope": "all_published",
     "includes_unvalidated": false,
     "source_poll_types": [
       "popularity_rating"
     ],
-    "latest_poll_value": 2,
-    "latest_poll_date": "2026-05-14",
+    "latest_poll_value": 31.0,
+    "latest_poll_date": "2027-11-30",
     "latest_pollster": "TIFA Research",
     "pollsters_in_average": [
       "TIFA Research"
     ],
     "source_urls": [
-      "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf"
+      "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf",
+      "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA_Polls_Presidential-Race-Running-Mates-and-Political-Parties_12-Nov-2026.pdf"
     ],
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-11-27",
+    "as_of": "2027-11-30",
+    "poll_type": "popularity_rating",
+    "candidate": "Kalonzo Musyoka",
+    "weighted_average": 8.46,
+    "lower_95": 4.71,
+    "upper_95": 12.21,
+    "uncertainty_margin": 3.75,
+    "effective_poll_count": 1.12,
+    "raw_poll_count": 4,
+    "unvalidated_poll_count": 0,
+    "average_scope": "all_published",
+    "includes_unvalidated": false,
+    "source_poll_types": [
+      "popularity_rating"
+    ],
+    "latest_poll_value": 8.0,
+    "latest_poll_date": "2027-11-30",
+    "latest_pollster": "TIFA Research",
+    "pollsters_in_average": [
+      "TIFA Research"
+    ],
+    "source_urls": [
+      "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf",
+      "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA_Polls_Presidential-Race-Running-Mates-and-Political-Parties_12-Nov-2026.pdf"
+    ],
+    "model_status": "usable_with_caution"
+  },
+  {
+    "as_of": "2027-11-30",
+    "poll_type": "popularity_rating",
+    "candidate": "Rigathi Gachagua",
+    "weighted_average": 4.76,
+    "lower_95": 0.0,
+    "upper_95": 11.26,
+    "uncertainty_margin": 6.5,
+    "effective_poll_count": 1.12,
+    "raw_poll_count": 4,
+    "unvalidated_poll_count": 0,
+    "average_scope": "all_published",
+    "includes_unvalidated": false,
+    "source_poll_types": [
+      "popularity_rating"
+    ],
+    "latest_poll_value": 4.0,
+    "latest_poll_date": "2027-11-30",
+    "latest_pollster": "TIFA Research",
+    "pollsters_in_average": [
+      "TIFA Research"
+    ],
+    "source_urls": [
+      "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf",
+      "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA_Polls_Presidential-Race-Running-Mates-and-Political-Parties_12-Nov-2026.pdf"
+    ],
+    "model_status": "usable_with_caution"
+  },
+  {
+    "as_of": "2027-11-30",
+    "poll_type": "popularity_rating",
+    "candidate": "Ndindi Nyoro",
+    "weighted_average": 3.0,
+    "lower_95": 0.0,
+    "upper_95": 10.84,
+    "uncertainty_margin": 7.84,
+    "effective_poll_count": 1.0,
+    "raw_poll_count": 1,
+    "unvalidated_poll_count": 0,
+    "average_scope": "all_published",
+    "includes_unvalidated": false,
+    "source_poll_types": [
+      "popularity_rating"
+    ],
+    "latest_poll_value": 3.0,
+    "latest_poll_date": "2027-11-30",
+    "latest_pollster": "TIFA Research",
+    "pollsters_in_average": [
+      "TIFA Research"
+    ],
+    "source_urls": [
+      "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA_Polls_Presidential-Race-Running-Mates-and-Political-Parties_12-Nov-2026.pdf"
+    ],
+    "model_status": "thin_series"
+  },
+  {
+    "as_of": "2027-11-30",
+    "poll_type": "popularity_rating",
+    "candidate": "Fred Matiang'i",
+    "weighted_average": 1.63,
+    "lower_95": 0.0,
+    "upper_95": 6.51,
+    "uncertainty_margin": 4.88,
+    "effective_poll_count": 1.12,
+    "raw_poll_count": 4,
+    "unvalidated_poll_count": 0,
+    "average_scope": "all_published",
+    "includes_unvalidated": false,
+    "source_poll_types": [
+      "popularity_rating"
+    ],
+    "latest_poll_value": 1.0,
+    "latest_poll_date": "2027-11-30",
+    "latest_pollster": "TIFA Research",
+    "pollsters_in_average": [
+      "TIFA Research"
+    ],
+    "source_urls": [
+      "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf",
+      "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA_Polls_Presidential-Race-Running-Mates-and-Political-Parties_12-Nov-2026.pdf"
+    ],
+    "model_status": "usable_with_caution"
+  },
+  {
+    "as_of": "2027-11-30",
     "poll_type": "presidential_horse_race",
     "candidate": "William Ruto",
-    "weighted_average": 32.43,
-    "lower_95": 28.31,
-    "upper_95": 36.54,
-    "uncertainty_margin": 4.12,
-    "effective_poll_count": 10.28,
-    "raw_poll_count": 14,
+    "weighted_average": 30.46,
+    "lower_95": 24.84,
+    "upper_95": 36.08,
+    "uncertainty_margin": 5.62,
+    "effective_poll_count": 11.54,
+    "raw_poll_count": 16,
     "unvalidated_poll_count": 4,
     "average_scope": "all_published",
     "includes_unvalidated": true,
@@ -174,21 +206,22 @@
       "https://statskenya.co.ke/at-stats-kenya/about/who-will-win-the-2027-kenya-presidential-elections-stats-kenya-survey/155/",
       "https://touchlinenews.com/ruto-leads-2027-presidential-race-at-40-2-as-kalonzo-and-sifuna-trail-swisspoll-survey-shows/",
       "https://www.infotrakresearch.com/2743-2/",
+      "https://www.infotrakresearch.com/mulembe-nation-poll-2025/",
       "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Research_Political-Alignments-and-2027-Election-Prospects_14-May-2026.pdf",
       "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA_Polls_Presidential-Race-Running-Mates-and-Political-Parties_12-Nov-2026.pdf"
     ],
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-11-27",
+    "as_of": "2027-11-30",
     "poll_type": "presidential_horse_race",
     "candidate": "Edwin Sifuna",
-    "weighted_average": 18.05,
-    "lower_95": 13.63,
-    "upper_95": 22.47,
-    "uncertainty_margin": 4.42,
-    "effective_poll_count": 10.28,
-    "raw_poll_count": 14,
+    "weighted_average": 17.79,
+    "lower_95": 13.51,
+    "upper_95": 22.07,
+    "uncertainty_margin": 4.28,
+    "effective_poll_count": 11.54,
+    "raw_poll_count": 16,
     "unvalidated_poll_count": 4,
     "average_scope": "all_published",
     "includes_unvalidated": true,
@@ -219,21 +252,22 @@
       "https://statskenya.co.ke/at-stats-kenya/about/who-will-win-the-2027-kenya-presidential-elections-stats-kenya-survey/155/",
       "https://touchlinenews.com/ruto-leads-2027-presidential-race-at-40-2-as-kalonzo-and-sifuna-trail-swisspoll-survey-shows/",
       "https://www.infotrakresearch.com/2743-2/",
+      "https://www.infotrakresearch.com/mulembe-nation-poll-2025/",
       "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Research_Political-Alignments-and-2027-Election-Prospects_14-May-2026.pdf",
       "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA_Polls_Presidential-Race-Running-Mates-and-Political-Parties_12-Nov-2026.pdf"
     ],
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-11-27",
+    "as_of": "2027-11-30",
     "poll_type": "presidential_horse_race",
     "candidate": "Kalonzo Musyoka",
-    "weighted_average": 12.9,
-    "lower_95": 8.57,
-    "upper_95": 17.24,
-    "uncertainty_margin": 4.33,
-    "effective_poll_count": 10.28,
-    "raw_poll_count": 14,
+    "weighted_average": 12.31,
+    "lower_95": 8.15,
+    "upper_95": 16.46,
+    "uncertainty_margin": 4.16,
+    "effective_poll_count": 11.54,
+    "raw_poll_count": 16,
     "unvalidated_poll_count": 4,
     "average_scope": "all_published",
     "includes_unvalidated": true,
@@ -264,21 +298,22 @@
       "https://statskenya.co.ke/at-stats-kenya/about/who-will-win-the-2027-kenya-presidential-elections-stats-kenya-survey/155/",
       "https://touchlinenews.com/ruto-leads-2027-presidential-race-at-40-2-as-kalonzo-and-sifuna-trail-swisspoll-survey-shows/",
       "https://www.infotrakresearch.com/2743-2/",
+      "https://www.infotrakresearch.com/mulembe-nation-poll-2025/",
       "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Research_Political-Alignments-and-2027-Election-Prospects_14-May-2026.pdf",
       "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA_Polls_Presidential-Race-Running-Mates-and-Political-Parties_12-Nov-2026.pdf"
     ],
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-11-27",
+    "as_of": "2027-11-30",
     "poll_type": "presidential_horse_race",
     "candidate": "Fred Matiang'i",
-    "weighted_average": 8.51,
-    "lower_95": 5.01,
-    "upper_95": 12.01,
+    "weighted_average": 8.96,
+    "lower_95": 5.46,
+    "upper_95": 12.46,
     "uncertainty_margin": 3.5,
-    "effective_poll_count": 10.28,
-    "raw_poll_count": 14,
+    "effective_poll_count": 11.54,
+    "raw_poll_count": 16,
     "unvalidated_poll_count": 4,
     "average_scope": "all_published",
     "includes_unvalidated": true,
@@ -309,20 +344,21 @@
       "https://statskenya.co.ke/at-stats-kenya/about/who-will-win-the-2027-kenya-presidential-elections-stats-kenya-survey/155/",
       "https://touchlinenews.com/ruto-leads-2027-presidential-race-at-40-2-as-kalonzo-and-sifuna-trail-swisspoll-survey-shows/",
       "https://www.infotrakresearch.com/2743-2/",
+      "https://www.infotrakresearch.com/mulembe-nation-poll-2025/",
       "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Research_Political-Alignments-and-2027-Election-Prospects_14-May-2026.pdf",
       "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA_Polls_Presidential-Race-Running-Mates-and-Political-Parties_12-Nov-2026.pdf"
     ],
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-11-27",
+    "as_of": "2027-11-30",
     "poll_type": "presidential_horse_race",
     "candidate": "Babu Owino",
-    "weighted_average": 7,
-    "lower_95": 0,
+    "weighted_average": 7.0,
+    "lower_95": 0.0,
     "upper_95": 14.84,
     "uncertainty_margin": 7.84,
-    "effective_poll_count": 1,
+    "effective_poll_count": 1.0,
     "raw_poll_count": 1,
     "unvalidated_poll_count": 0,
     "average_scope": "all_published",
@@ -330,7 +366,7 @@
     "source_poll_types": [
       "preferred_presidential_aspirant"
     ],
-    "latest_poll_value": 7,
+    "latest_poll_value": 7.0,
     "latest_poll_date": "2025-12-28",
     "latest_pollster": "Infotrak Research",
     "pollsters_in_average": [
@@ -342,15 +378,15 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-11-27",
+    "as_of": "2027-11-30",
     "poll_type": "presidential_horse_race",
     "candidate": "Rigathi Gachagua",
-    "weighted_average": 5.51,
-    "lower_95": 2.01,
-    "upper_95": 9.01,
+    "weighted_average": 5.66,
+    "lower_95": 2.16,
+    "upper_95": 9.16,
     "uncertainty_margin": 3.5,
-    "effective_poll_count": 10.28,
-    "raw_poll_count": 14,
+    "effective_poll_count": 11.54,
+    "raw_poll_count": 16,
     "unvalidated_poll_count": 4,
     "average_scope": "all_published",
     "includes_unvalidated": true,
@@ -358,7 +394,7 @@
       "preferred_presidential_aspirant",
       "preferred_presidential_candidate"
     ],
-    "latest_poll_value": 5,
+    "latest_poll_value": 5.0,
     "latest_poll_date": "2026-11-27",
     "latest_pollster": "Stats Kenya",
     "pollsters_in_average": [
@@ -381,17 +417,18 @@
       "https://statskenya.co.ke/at-stats-kenya/about/who-will-win-the-2027-kenya-presidential-elections-stats-kenya-survey/155/",
       "https://touchlinenews.com/ruto-leads-2027-presidential-race-at-40-2-as-kalonzo-and-sifuna-trail-swisspoll-survey-shows/",
       "https://www.infotrakresearch.com/2743-2/",
+      "https://www.infotrakresearch.com/mulembe-nation-poll-2025/",
       "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Research_Political-Alignments-and-2027-Election-Prospects_14-May-2026.pdf",
       "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA_Polls_Presidential-Race-Running-Mates-and-Political-Parties_12-Nov-2026.pdf"
     ],
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-11-27",
+    "as_of": "2027-11-30",
     "poll_type": "presidential_horse_race",
     "candidate": "Ndindi Nyoro",
     "weighted_average": 2.88,
-    "lower_95": 0,
+    "lower_95": 0.0,
     "upper_95": 6.38,
     "uncertainty_margin": 3.5,
     "effective_poll_count": 4.71,
@@ -423,14 +460,50 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-11-27",
+    "as_of": "2027-11-30",
+    "poll_type": "presidential_horse_race",
+    "candidate": "Martha Karua",
+    "weighted_average": 1.25,
+    "lower_95": 0.0,
+    "upper_95": 4.75,
+    "uncertainty_margin": 3.5,
+    "effective_poll_count": 4.55,
+    "raw_poll_count": 6,
+    "unvalidated_poll_count": 2,
+    "average_scope": "all_published",
+    "includes_unvalidated": true,
+    "source_poll_types": [
+      "preferred_presidential_aspirant",
+      "preferred_presidential_candidate"
+    ],
+    "latest_poll_value": 0.8,
+    "latest_poll_date": "2026-10-01",
+    "latest_pollster": "Politrack Africa",
+    "pollsters_in_average": [
+      "Infotrak Research",
+      "Mizani Africa",
+      "Politrack Africa",
+      "TIFA Research"
+    ],
+    "source_urls": [
+      "https://capitalfm.africa/mizani-poll-ruto-leads-kalonzo-sifuna-in-presidential-preference-survey/",
+      "https://capitalfm.africa/ruto-leads-2027-presidential-race-with-45-1-politrack-africa-poll/",
+      "https://nation.africa/kenya/news/politics/ruto-leads-in-popularity-poll-babu-owino-tipped-for-luo-kingpin-after-raila-death-infotrak-5310226",
+      "https://www.infotrakresearch.com/2743-2/",
+      "https://www.infotrakresearch.com/mulembe-nation-poll-2025/",
+      "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Research_Political-Alignments-and-2027-Election-Prospects_14-May-2026.pdf"
+    ],
+    "model_status": "usable_with_caution"
+  },
+  {
+    "as_of": "2027-11-30",
     "poll_type": "presidential_horse_race",
     "candidate": "George Wajackoyah",
     "weighted_average": 1.1,
-    "lower_95": 0,
+    "lower_95": 0.0,
     "upper_95": 8.94,
     "uncertainty_margin": 7.84,
-    "effective_poll_count": 1,
+    "effective_poll_count": 1.0,
     "raw_poll_count": 1,
     "unvalidated_poll_count": 1,
     "average_scope": "all_published",
@@ -450,15 +523,15 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-11-27",
+    "as_of": "2027-11-30",
     "poll_type": "presidential_horse_race",
     "candidate": "David Maraga",
-    "weighted_average": 0.91,
-    "lower_95": 0,
-    "upper_95": 4.41,
+    "weighted_average": 0.96,
+    "lower_95": 0.0,
+    "upper_95": 4.46,
     "uncertainty_margin": 3.5,
-    "effective_poll_count": 4.22,
-    "raw_poll_count": 5,
+    "effective_poll_count": 4.59,
+    "raw_poll_count": 6,
     "unvalidated_poll_count": 2,
     "average_scope": "all_published",
     "includes_unvalidated": true,
@@ -480,52 +553,20 @@
       "https://capitalfm.africa/ruto-leads-2027-presidential-race-with-45-1-politrack-africa-poll/",
       "https://nation.africa/kenya/news/politics/ruto-leads-in-popularity-poll-babu-owino-tipped-for-luo-kingpin-after-raila-death-infotrak-5310226",
       "https://statskenya.co.ke/at-stats-kenya/about/who-will-win-the-2027-elections-stats-kenya-november-2026-survey/188/",
-      "https://www.infotrakresearch.com/2743-2/"
+      "https://www.infotrakresearch.com/2743-2/",
+      "https://www.infotrakresearch.com/mulembe-nation-poll-2025/"
     ],
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-11-27",
-    "poll_type": "presidential_horse_race",
-    "candidate": "Martha Karua",
-    "weighted_average": 0.82,
-    "lower_95": 0,
-    "upper_95": 4.32,
-    "uncertainty_margin": 3.5,
-    "effective_poll_count": 3.23,
-    "raw_poll_count": 4,
-    "unvalidated_poll_count": 2,
-    "average_scope": "all_published",
-    "includes_unvalidated": true,
-    "source_poll_types": [
-      "preferred_presidential_aspirant",
-      "preferred_presidential_candidate"
-    ],
-    "latest_poll_value": 0.8,
-    "latest_poll_date": "2026-10-01",
-    "latest_pollster": "Politrack Africa",
-    "pollsters_in_average": [
-      "Infotrak Research",
-      "Mizani Africa",
-      "Politrack Africa"
-    ],
-    "source_urls": [
-      "https://capitalfm.africa/mizani-poll-ruto-leads-kalonzo-sifuna-in-presidential-preference-survey/",
-      "https://capitalfm.africa/ruto-leads-2027-presidential-race-with-45-1-politrack-africa-poll/",
-      "https://nation.africa/kenya/news/politics/ruto-leads-in-popularity-poll-babu-owino-tipped-for-luo-kingpin-after-raila-death-infotrak-5310226",
-      "https://www.infotrakresearch.com/2743-2/"
-    ],
-    "model_status": "usable_with_caution"
-  },
-  {
-    "as_of": "2026-11-27",
+    "as_of": "2027-11-30",
     "poll_type": "presidential_horse_race",
     "candidate": "James Orengo",
     "weighted_average": 0.4,
-    "lower_95": 0,
+    "lower_95": 0.0,
     "upper_95": 8.24,
     "uncertainty_margin": 7.84,
-    "effective_poll_count": 1,
+    "effective_poll_count": 1.0,
     "raw_poll_count": 1,
     "unvalidated_poll_count": 1,
     "average_scope": "all_published",
@@ -545,14 +586,14 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-11-27",
+    "as_of": "2027-11-30",
     "poll_type": "presidential_horse_race",
     "candidate": "Jimi Wanjigi",
     "weighted_average": 0.3,
-    "lower_95": 0,
+    "lower_95": 0.0,
     "upper_95": 8.14,
     "uncertainty_margin": 7.84,
-    "effective_poll_count": 1,
+    "effective_poll_count": 1.0,
     "raw_poll_count": 1,
     "unvalidated_poll_count": 1,
     "average_scope": "all_published",

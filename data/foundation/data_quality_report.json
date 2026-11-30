@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-11-23T17:42:08+00:00",
+  "generated_at": "2026-11-30T09:00:37+00:00",
   "phase": "phase_1_data_foundation",
   "prototype_status": "data_foundation_scaffold_with_normalized_poll_layer",
   "records": {
-    "approved_poll_records": 18,
+    "approved_poll_records": 20,
     "source_registry_records": 22,
     "review_queue_records": 12,
-    "poll_results_long_rows": 118
+    "poll_results_long_rows": 127
   },
   "coverage": {
     "pollsters": {
       "TIFA Research": 9,
       "Infotrak Research": 3,
-      "Stats Kenya": 1,
+      "Stats Kenya": 3,
       "Swiss Poll International": 2,
       "Mizani Africa": 1,
       "Politrack Africa": 1,
       "Research 8020": 1
     },
     "poll_types": {
-      "preferred_presidential_aspirant": 9,
+      "preferred_presidential_aspirant": 8,
       "popularity_rating": 4,
-      "preferred_presidential_candidate": 5
+      "preferred_presidential_candidate": 8
     },
     "candidates": [
       "Babu Owino",
@@ -34,22 +34,20 @@
       "Kalonzo Musyoka",
       "Martha Karua",
       "Ndindi Nyoro",
-      "Oburu Odinga",
-      "Okiya Omtata",
       "Rigathi Gachagua",
       "William Ruto"
     ],
     "date_min": "2025-08-01",
-    "date_max": "2027-11-14",
+    "date_max": "2027-11-30",
     "geography_levels_available": [
       "country",
       "county_entities_without_values"
     ]
   },
   "missingness": {
-    "extraction_confidence": 10,
-    "question_text": 11,
-    "sample_size": 3
+    "extraction_confidence": 12,
+    "question_text": 10,
+    "sample_size": 2
   },
   "quality_flags": [
     "Only public approved poll records are included in the normalized poll layer.",
