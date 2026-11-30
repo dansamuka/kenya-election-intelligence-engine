@@ -1,0 +1,124 @@
+{
+  "records": [
+    {
+      "date": "2026-03-29",
+      "release_date": "2026-04-02",
+      "fieldwork_dates": "9–29 March 2026",
+      "pollster": "Stats Kenya",
+      "poll_type": "preferred_presidential_candidate",
+      "question_text": "If the presidential election were held today, whom would you vote for? Names read aloud.",
+      "geography": "Kenya",
+      "sample_size": 1102,
+      "effective_sample_size": 779,
+      "margin_of_error": 3.51,
+      "figures": {
+        "William Ruto": 27.3,
+        "Edwin Sifuna": 8.2,
+        "Kalonzo Musyoka": 7.6,
+        "Fred Matiang'i": 13.4,
+        "Rigathi Gachagua": 3.8
+      },
+      "response_categories": {
+        "Undecided": 26.6,
+        "None / would not vote": 3,
+        "Did not say": 7.4
+      },
+      "source_title": "Stats Kenya March 2026 survey",
+      "source_url": "https://statskenya.co.ke/at-stats-kenya/about/who-will-win-the-2027-kenya-presidential-elections-stats-kenya-survey/155/",
+      "extraction_status": "MANUALLY_VERIFIED",
+      "extraction_confidence": null,
+      "model_eligible": false,
+      "methodology_status": "PRIMARY_SOURCE_VERIFIED_DISPLAY_ONLY_PENDING_PIPELINE_REVIEW",
+      "notes": "Weighted share of all respondents; adults 18+ across 47 counties; random Safaricom numbers, CATI, county weighting to 2022 valid votes capped at 3. Fieldwork end used as date. Minor candidates omitted from numeric figures where exact weighted values unavailable; graphic rounds Maraga to 1%. None/would not vote is rounded to 3% in comparison graphic. Supersedes earlier unweighted March row."
+    },
+    {
+      "date": "2026-07-31",
+      "release_date": "2026-10-25",
+      "fieldwork_dates": "2–31 July 2026",
+      "pollster": "Stats Kenya",
+      "poll_type": "preferred_presidential_candidate",
+      "question_text": "If the presidential election were held today, whom would you vote for? Names read aloud.",
+      "geography": "Kenya",
+      "sample_size": 1144,
+      "effective_sample_size": 804,
+      "margin_of_error": 3.46,
+      "figures": {
+        "William Ruto": 22,
+        "Edwin Sifuna": 13.1,
+        "Kalonzo Musyoka": 6.3,
+        "Fred Matiang'i": 7.7,
+        "Rigathi Gachagua": 5.6
+      },
+      "response_categories": {
+        "Undecided": 25.9,
+        "None / would not vote": 2.6,
+        "Did not say": 15.4
+      },
+      "source_title": "Stats Kenya July 2026 survey",
+      "source_url": "https://statskenya.co.ke/at-stats-kenya/about/who-will-win-the-2027-elections-stats-kenya-july-2026-survey/161/",
+      "extraction_status": "MANUALLY_VERIFIED",
+      "extraction_confidence": null,
+      "model_eligible": false,
+      "methodology_status": "PRIMARY_SOURCE_VERIFIED_DISPLAY_ONLY_PENDING_PIPELINE_REVIEW",
+      "notes": "Weighted share of all respondents; adults 18+ across 47 counties; random Safaricom numbers, CATI, county weighting to 2022 valid votes capped at 3. Fieldwork end used as date. Minor candidates omitted from numeric figures where exact weighted values unavailable; graphic rounds Maraga to 1%. "
+    },
+    {
+      "date": "2026-11-27",
+      "release_date": "2026-11-27",
+      "fieldwork_dates": "2–27 November 2026",
+      "pollster": "Stats Kenya",
+      "poll_type": "preferred_presidential_candidate",
+      "question_text": "If the presidential election were held today, whom would you vote for? Names read aloud.",
+      "geography": "Kenya",
+      "sample_size": 1203,
+      "effective_sample_size": 723,
+      "margin_of_error": 3.65,
+      "figures": {
+        "William Ruto": 27.4,
+        "Edwin Sifuna": 19.6,
+        "Kalonzo Musyoka": 5.9,
+        "Fred Matiang'i": 5.1,
+        "Rigathi Gachagua": 5,
+        "Ndindi Nyoro": 1.4,
+        "David Maraga": 0.3
+      },
+      "response_categories": {
+        "Undecided": 11.5,
+        "None / would not vote": 7.1,
+        "Did not say": 16.8
+      },
+      "source_title": "Stats Kenya November 2026 survey",
+      "source_url": "https://statskenya.co.ke/at-stats-kenya/about/who-will-win-the-2027-elections-stats-kenya-november-2026-survey/188/",
+      "extraction_status": "MANUALLY_VERIFIED",
+      "extraction_confidence": null,
+      "model_eligible": false,
+      "methodology_status": "PRIMARY_SOURCE_VERIFIED_DISPLAY_ONLY_PENDING_PIPELINE_REVIEW",
+      "notes": "Weighted share of all respondents; adults 18+ across 47 counties; random Safaricom numbers, CATI, county weighting to 2022 valid votes capped at 3. Fieldwork end used as date. Nyoro replaced Oburu Odinga and Okiya Omtata on the ballot. "
+    }
+  ],
+  "previous_unweighted_march_record": {
+    "date": "2026-03-01",
+    "fieldwork_dates": "March 2026",
+    "pollster": "Stats Kenya",
+    "poll_type": "preferred_presidential_aspirant",
+    "question_text": null,
+    "geography": "Kenya",
+    "sample_size": null,
+    "figures": {
+      "William Ruto": 23.41,
+      "Fred Matiang'i": 12.25,
+      "Kalonzo Musyoka": 8.17,
+      "Edwin Sifuna": 7.44,
+      "Rigathi Gachagua": 3.99,
+      "David Maraga": 1.45,
+      "Oburu Odinga": 1,
+      "Okiya Omtata": 0.36
+    },
+    "source_title": "Ruto Takes Early Lead In 2027 Race As Kalonzo Comes Distant Third",
+    "source_url": "https://thekenyatimes.com/politics/ruto-in-early-lead-in-new-poll-as-opposition-split-emerges/",
+    "extraction_status": "MANUALLY_VERIFIED",
+    "extraction_confidence": null,
+    "notes": "Manually researched and cross-checked against a second independent write-up (OmarosaOmarosa, 29 Apr 2026) reporting the same Stats Kenya survey with matching figures at coarser rounding (23.4%, 12.3%, 8.2%, 7.4%, 4%). Methodology: telephone interviews, conducted March 2026. Exact fieldwork dates and sample size were not confirmed from available sources, so left blank rather than assumed. Automated scraping was not attempted for this record; added via manual research to further diversify pollster and methodology coverage (telephone, distinct from TIFA's face-to-face and Infotrak's CATI)."
+  },
+  "review": "Primary source confirmed; display-only pending pipeline compatibility review."
+}
