@@ -27,9 +27,9 @@
       "source_url": "https://statskenya.co.ke/at-stats-kenya/about/who-will-win-the-2027-kenya-presidential-elections-stats-kenya-survey/155/",
       "extraction_status": "MANUALLY_VERIFIED",
       "extraction_confidence": null,
-      "model_eligible": false,
-      "methodology_status": "PRIMARY_SOURCE_VERIFIED_DISPLAY_ONLY_PENDING_PIPELINE_REVIEW",
-      "notes": "Weighted share of all respondents; adults 18+ across 47 counties; random Safaricom numbers, CATI, county weighting to 2022 valid votes capped at 3. Fieldwork end used as date. Minor candidates omitted from numeric figures where exact weighted values unavailable; graphic rounds Maraga to 1%. None/would not vote is rounded to 3% in comparison graphic. Supersedes earlier unweighted March row."
+      "model_eligible": true,
+      "methodology_status": "PRIMARY_METHODOLOGY_REVIEWED_WITH_COVERAGE_CAVEAT",
+      "notes": "Weighted share of all respondents; adults 18+ across 47 counties; random Safaricom numbers, CATI, county weighting to 2022 valid votes capped at 3. Fieldwork end used as date. Minor candidates omitted from numeric figures where exact weighted values unavailable; graphic rounds Maraga to 1%. None/would not vote is rounded to 3% in comparison graphic. Supersedes earlier unweighted March row. Primary reports disclose sample, fieldwork, CATI, county weights and weighted margin of error. Safaricom-only frame and historical turnout weights remain limitations; conservative pollster prior retained."
     },
     {
       "date": "2026-07-31",
@@ -58,9 +58,9 @@
       "source_url": "https://statskenya.co.ke/at-stats-kenya/about/who-will-win-the-2027-elections-stats-kenya-july-2026-survey/161/",
       "extraction_status": "MANUALLY_VERIFIED",
       "extraction_confidence": null,
-      "model_eligible": false,
-      "methodology_status": "PRIMARY_SOURCE_VERIFIED_DISPLAY_ONLY_PENDING_PIPELINE_REVIEW",
-      "notes": "Weighted share of all respondents; adults 18+ across 47 counties; random Safaricom numbers, CATI, county weighting to 2022 valid votes capped at 3. Fieldwork end used as date. Minor candidates omitted from numeric figures where exact weighted values unavailable; graphic rounds Maraga to 1%. "
+      "model_eligible": true,
+      "methodology_status": "PRIMARY_METHODOLOGY_REVIEWED_WITH_COVERAGE_CAVEAT",
+      "notes": "Weighted share of all respondents; adults 18+ across 47 counties; random Safaricom numbers, CATI, county weighting to 2022 valid votes capped at 3. Fieldwork end used as date. Minor candidates omitted from numeric figures where exact weighted values unavailable; graphic rounds Maraga to 1%. Primary reports disclose sample, fieldwork, CATI, county weights and weighted margin of error. Safaricom-only frame and historical turnout weights remain limitations; conservative pollster prior retained."
     },
     {
       "date": "2026-11-27",
@@ -91,9 +91,9 @@
       "source_url": "https://statskenya.co.ke/at-stats-kenya/about/who-will-win-the-2027-elections-stats-kenya-november-2026-survey/188/",
       "extraction_status": "MANUALLY_VERIFIED",
       "extraction_confidence": null,
-      "model_eligible": false,
-      "methodology_status": "PRIMARY_SOURCE_VERIFIED_DISPLAY_ONLY_PENDING_PIPELINE_REVIEW",
-      "notes": "Weighted share of all respondents; adults 18+ across 47 counties; random Safaricom numbers, CATI, county weighting to 2022 valid votes capped at 3. Fieldwork end used as date. Nyoro replaced Oburu Odinga and Okiya Omtata on the ballot. "
+      "model_eligible": true,
+      "methodology_status": "PRIMARY_METHODOLOGY_REVIEWED_WITH_COVERAGE_CAVEAT",
+      "notes": "Weighted share of all respondents; adults 18+ across 47 counties; random Safaricom numbers, CATI, county weighting to 2022 valid votes capped at 3. Fieldwork end used as date. Nyoro replaced Oburu Odinga and Okiya Omtata on the ballot. Primary reports disclose sample, fieldwork, CATI, county weights and weighted margin of error. Safaricom-only frame and historical turnout weights remain limitations; conservative pollster prior retained."
     }
   ],
   "previous_unweighted_march_record": {
@@ -120,5 +120,5 @@
     "extraction_confidence": null,
     "notes": "Manually researched and cross-checked against a second independent write-up (OmarosaOmarosa, 29 Apr 2026) reporting the same Stats Kenya survey with matching figures at coarser rounding (23.4%, 12.3%, 8.2%, 7.4%, 4%). Methodology: telephone interviews, conducted March 2026. Exact fieldwork dates and sample size were not confirmed from available sources, so left blank rather than assumed. Automated scraping was not attempted for this record; added via manual research to further diversify pollster and methodology coverage (telephone, distinct from TIFA's face-to-face and Infotrak's CATI)."
   },
-  "review": "Primary source confirmed; display-only pending pipeline compatibility review."
+  "review": "Primary methodology reviewed; eligible for descriptive averages with conservative prior and disclosed coverage limitations."
 }
