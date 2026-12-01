@@ -1,6 +1,6 @@
 {
   "model_version": "phase4b-constituency-model-quality",
-  "generated_at": "2026-12-01T12:22:50+00:00",
+  "generated_at": "2026-12-01T12:29:49+00:00",
   "phase": "Phase 4B - ward database integration and regional swing MVP",
   "status": "scaffold_with_missing_ward_data",
   "ward_database_status": {
@@ -58,8 +58,7 @@
     }
   ],
   "warnings": [
-    "Ward database not available; regional swing and county-threshold diagnostics are not active.",
-    "The national polling model is still source-thin; current approved polling averages may depend on a single pollster family."
+    "Ward database not available; regional swing and county-threshold diagnostics are not active."
   ],
   "recommended_next_data_actions": [
     "ingest official IEBC 2022 presidential results by constituency or polling station",

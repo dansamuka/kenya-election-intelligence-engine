@@ -1,9 +1,11 @@
 {
-  "generated_at": "2026-12-01T12:22:50+00:00",
+  "generated_at": "2026-12-01T12:29:49+00:00",
   "phase": "Phase 3 - Polling model",
   "files": [
     "data/model/polling_average.json",
     "data/model/polling_average_all.json",
+    "data/model/polling_average_history.json",
+    "data/model/polling_average_all_history.json",
     "data/model/candidate_momentum.json",
     "data/model/pollster_quality.json",
     "data/model/model_quality_report.json",

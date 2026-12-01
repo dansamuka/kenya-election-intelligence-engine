@@ -13,9 +13,9 @@
         "transfer_efficiency": 1.0
       },
       {
-        "name": "Rigathi Gachagua",
+        "name": "Edwin Sifuna",
         "members": [
-          "Rigathi Gachagua"
+          "Edwin Sifuna"
         ],
         "transfer_efficiency": 1.0
       },
@@ -34,9 +34,23 @@
         "transfer_efficiency": 1.0
       },
       {
-        "name": "Edwin Sifuna",
+        "name": "Rigathi Gachagua",
         "members": [
-          "Edwin Sifuna"
+          "Rigathi Gachagua"
+        ],
+        "transfer_efficiency": 1.0
+      },
+      {
+        "name": "Ndindi Nyoro",
+        "members": [
+          "Ndindi Nyoro"
+        ],
+        "transfer_efficiency": 1.0
+      },
+      {
+        "name": "David Maraga",
+        "members": [
+          "David Maraga"
         ],
         "transfer_efficiency": 1.0
       }
@@ -60,10 +74,12 @@
       {
         "name": "Strategic Alliance",
         "members": [
-          "Rigathi Gachagua",
+          "Edwin Sifuna",
           "Kalonzo Musyoka",
           "Fred Matiang'i",
-          "Edwin Sifuna"
+          "Rigathi Gachagua",
+          "Ndindi Nyoro",
+          "David Maraga"
         ],
         "transfer_efficiency": 0.72
       }

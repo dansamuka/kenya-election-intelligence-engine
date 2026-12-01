@@ -5,15 +5,17 @@
     "type": "candidate_polling_snapshot",
     "status": "scenario_diagnostic_generated",
     "coalition_polling_shares": {
-      "William Ruto": 18.94,
-      "Rigathi Gachagua": 17.93,
-      "Kalonzo Musyoka": 16.35,
-      "Fred Matiang'i": 12.48,
-      "Edwin Sifuna": 2.63,
-      "Other/undecided/unmodeled": 31.67
+      "William Ruto": 29.56,
+      "Edwin Sifuna": 26.45,
+      "Kalonzo Musyoka": 7.76,
+      "Fred Matiang'i": 5.04,
+      "Rigathi Gachagua": 4.4,
+      "Ndindi Nyoro": 1.16,
+      "David Maraga": 0.3,
+      "Other/undecided/unmodeled": 25.33
     },
     "leader_proxy": "William Ruto",
-    "leader_share_proxy": 18.94,
+    "leader_share_proxy": 29.56,
     "runoff_status_proxy": "runoff_likely_on_scenario_inputs",
     "disclaimer": "Descriptive polling snapshot only; not a forecast.",
     "monte_carlo": {
@@ -21,24 +23,28 @@
       "runs": 5000,
       "uncertainty_pp": 5.5,
       "win_probability_proxy": {
-        "William Ruto": 0.4,
-        "Rigathi Gachagua": 0.321,
-        "Kalonzo Musyoka": 0.205,
-        "Fred Matiang'i": 0.073,
-        "Edwin Sifuna": 0.001
+        "William Ruto": 0.65,
+        "Edwin Sifuna": 0.349,
+        "Kalonzo Musyoka": 0.0,
+        "Fred Matiang'i": 0.0,
+        "Rigathi Gachagua": 0.0,
+        "Ndindi Nyoro": 0.0,
+        "David Maraga": 0.0
       },
       "first_round_probability_proxy": {
         "William Ruto": 0.0,
-        "Rigathi Gachagua": 0.0,
+        "Edwin Sifuna": 0.0,
         "Kalonzo Musyoka": 0.0,
         "Fred Matiang'i": 0.0,
-        "Edwin Sifuna": 0.0
+        "Rigathi Gachagua": 0.0,
+        "Ndindi Nyoro": 0.0,
+        "David Maraga": 0.0
       },
       "runoff_probability_proxy": 1.0,
       "leader_share_interval_proxy": {
-        "p10": 18.78,
-        "p50": 22.2,
-        "p90": 26.7
+        "p10": 25.02,
+        "p50": 29.63,
+        "p90": 35.29
       },
       "caveat": "Monte Carlo varies polling/assumption error around thin public data. It is a stress test, not a validated forecast probability."
     }
@@ -49,12 +55,12 @@
     "type": "regional_swing_bloc_scenario",
     "status": "scenario_diagnostic_generated",
     "coalition_polling_shares": {
-      "Incumbent": 17.99,
-      "Strategic Alliance": 35.56,
-      "Other/undecided/unmodeled": 46.45
+      "Incumbent": 28.08,
+      "Strategic Alliance": 32.48,
+      "Other/undecided/unmodeled": 39.44
     },
     "leader_proxy": "Strategic Alliance",
-    "leader_share_proxy": 35.56,
+    "leader_share_proxy": 32.48,
     "runoff_status_proxy": "runoff_likely_on_scenario_inputs",
     "disclaimer": "Assumption-driven regional scenario; not an official poll or forecast.",
     "monte_carlo": {
@@ -62,8 +68,8 @@
       "runs": 5000,
       "uncertainty_pp": 5.5,
       "win_probability_proxy": {
-        "Incumbent": 0.014,
-        "Strategic Alliance": 0.986
+        "Incumbent": 0.296,
+        "Strategic Alliance": 0.704
       },
       "first_round_probability_proxy": {
         "Incumbent": 0.0,
@@ -71,9 +77,9 @@
       },
       "runoff_probability_proxy": 1.0,
       "leader_share_interval_proxy": {
-        "p10": 30.03,
-        "p50": 35.52,
-        "p90": 40.84
+        "p10": 30.04,
+        "p50": 33.56,
+        "p90": 37.97
       },
       "caveat": "Monte Carlo varies polling/assumption error around thin public data. It is a stress test, not a validated forecast probability."
     },
@@ -96,31 +102,31 @@
     "type": "coalition_transfer_sensitivity",
     "status": "scenario_diagnostic_generated",
     "coalition_polling_shares": {
-      "Incumbent lane": 29.08,
-      "United opposition lane": 52.98,
-      "Other/undecided/unmodeled": 17.94
+      "Incumbent lane": 36.95,
+      "United opposition lane": 45.36,
+      "Other/undecided/unmodeled": 17.69
     },
     "leader_proxy": "United opposition lane",
-    "leader_share_proxy": 52.98,
-    "runoff_status_proxy": "first_round_possible_on_scenario_inputs",
+    "leader_share_proxy": 45.36,
+    "runoff_status_proxy": "runoff_likely_on_scenario_inputs",
     "disclaimer": "Transfer rates are assumptions and should be edited by analysts.",
     "monte_carlo": {
       "status": "monte_carlo_sensitivity_not_forecast",
       "runs": 5000,
       "uncertainty_pp": 5.5,
       "win_probability_proxy": {
-        "Incumbent lane": 0.001,
-        "United opposition lane": 0.999
+        "Incumbent lane": 0.148,
+        "United opposition lane": 0.852
       },
       "first_round_probability_proxy": {
-        "Incumbent lane": 0.0,
-        "United opposition lane": 0.758
+        "Incumbent lane": 0.001,
+        "United opposition lane": 0.13
       },
-      "runoff_probability_proxy": 0.242,
+      "runoff_probability_proxy": 0.87,
       "leader_share_interval_proxy": {
-        "p10": 47.63,
-        "p50": 52.93,
-        "p90": 58.43
+        "p10": 41.68,
+        "p50": 45.53,
+        "p90": 50.7
       },
       "caveat": "Monte Carlo varies polling/assumption error around thin public data. It is a stress test, not a validated forecast probability."
     }
@@ -131,12 +137,12 @@
     "type": "transfer_efficiency_sensitivity",
     "status": "scenario_diagnostic_generated",
     "coalition_polling_shares": {
-      "Incumbent lane": 29.08,
-      "United opposition lane": 44.58,
-      "Other/undecided/unmodeled": 26.34
+      "Incumbent lane": 36.95,
+      "United opposition lane": 37.94,
+      "Other/undecided/unmodeled": 25.11
     },
     "leader_proxy": "United opposition lane",
-    "leader_share_proxy": 44.58,
+    "leader_share_proxy": 37.94,
     "runoff_status_proxy": "runoff_likely_on_scenario_inputs",
     "disclaimer": "One-factor sensitivity only; does not prove voter-transfer behavior.",
     "monte_carlo": {
@@ -144,18 +150,18 @@
       "runs": 5000,
       "uncertainty_pp": 5.5,
       "win_probability_proxy": {
-        "Incumbent lane": 0.024,
-        "United opposition lane": 0.976
+        "Incumbent lane": 0.458,
+        "United opposition lane": 0.542
       },
       "first_round_probability_proxy": {
-        "Incumbent lane": 0.0,
-        "United opposition lane": 0.096
+        "Incumbent lane": 0.001,
+        "United opposition lane": 0.002
       },
-      "runoff_probability_proxy": 0.904,
+      "runoff_probability_proxy": 0.997,
       "leader_share_interval_proxy": {
-        "p10": 39.34,
-        "p50": 44.52,
-        "p90": 49.9
+        "p10": 37.35,
+        "p50": 40.28,
+        "p90": 44.29
       },
       "caveat": "Monte Carlo varies polling/assumption error around thin public data. It is a stress test, not a validated forecast probability."
     }
@@ -166,12 +172,12 @@
     "type": "transfer_efficiency_sensitivity",
     "status": "scenario_diagnostic_generated",
     "coalition_polling_shares": {
-      "Incumbent lane": 29.08,
-      "United opposition lane": 49.52,
-      "Other/undecided/unmodeled": 21.4
+      "Incumbent lane": 36.95,
+      "United opposition lane": 42.3,
+      "Other/undecided/unmodeled": 20.75
     },
     "leader_proxy": "United opposition lane",
-    "leader_share_proxy": 49.52,
+    "leader_share_proxy": 42.3,
     "runoff_status_proxy": "runoff_likely_on_scenario_inputs",
     "disclaimer": "One-factor sensitivity only; does not prove voter-transfer behavior.",
     "monte_carlo": {
@@ -179,18 +185,18 @@
       "runs": 5000,
       "uncertainty_pp": 5.5,
       "win_probability_proxy": {
-        "Incumbent lane": 0.005,
-        "United opposition lane": 0.995
+        "Incumbent lane": 0.257,
+        "United opposition lane": 0.743
       },
       "first_round_probability_proxy": {
-        "Incumbent lane": 0.0,
-        "United opposition lane": 0.451
+        "Incumbent lane": 0.001,
+        "United opposition lane": 0.03
       },
-      "runoff_probability_proxy": 0.549,
+      "runoff_probability_proxy": 0.969,
       "leader_share_interval_proxy": {
-        "p10": 44.18,
-        "p50": 49.47,
-        "p90": 54.91
+        "p10": 39.82,
+        "p50": 43.03,
+        "p90": 47.7
       },
       "caveat": "Monte Carlo varies polling/assumption error around thin public data. It is a stress test, not a validated forecast probability."
     }
@@ -201,31 +207,31 @@
     "type": "transfer_efficiency_sensitivity",
     "status": "scenario_diagnostic_generated",
     "coalition_polling_shares": {
-      "Incumbent lane": 29.08,
-      "United opposition lane": 54.46,
-      "Other/undecided/unmodeled": 16.46
+      "Incumbent lane": 36.95,
+      "United opposition lane": 46.67,
+      "Other/undecided/unmodeled": 16.38
     },
     "leader_proxy": "United opposition lane",
-    "leader_share_proxy": 54.46,
-    "runoff_status_proxy": "first_round_possible_on_scenario_inputs",
+    "leader_share_proxy": 46.67,
+    "runoff_status_proxy": "runoff_likely_on_scenario_inputs",
     "disclaimer": "One-factor sensitivity only; does not prove voter-transfer behavior.",
     "monte_carlo": {
       "status": "monte_carlo_sensitivity_not_forecast",
       "runs": 5000,
       "uncertainty_pp": 5.5,
       "win_probability_proxy": {
-        "Incumbent lane": 0.0,
-        "United opposition lane": 1.0
+        "Incumbent lane": 0.11,
+        "United opposition lane": 0.89
       },
       "first_round_probability_proxy": {
-        "Incumbent lane": 0.0,
-        "United opposition lane": 0.853
+        "Incumbent lane": 0.001,
+        "United opposition lane": 0.205
       },
-      "runoff_probability_proxy": 0.147,
+      "runoff_probability_proxy": 0.794,
       "leader_share_interval_proxy": {
-        "p10": 49.12,
-        "p50": 54.43,
-        "p90": 59.9
+        "p10": 42.54,
+        "p50": 46.73,
+        "p90": 52.0
       },
       "caveat": "Monte Carlo varies polling/assumption error around thin public data. It is a stress test, not a validated forecast probability."
     }
@@ -236,12 +242,12 @@
     "type": "transfer_efficiency_sensitivity",
     "status": "scenario_diagnostic_generated",
     "coalition_polling_shares": {
-      "Incumbent lane": 29.08,
-      "United opposition lane": 59.4,
-      "Other/undecided/unmodeled": 11.52
+      "Incumbent lane": 36.95,
+      "United opposition lane": 51.03,
+      "Other/undecided/unmodeled": 12.02
     },
     "leader_proxy": "United opposition lane",
-    "leader_share_proxy": 59.4,
+    "leader_share_proxy": 51.03,
     "runoff_status_proxy": "first_round_possible_on_scenario_inputs",
     "disclaimer": "One-factor sensitivity only; does not prove voter-transfer behavior.",
     "monte_carlo": {
@@ -249,18 +255,18 @@
       "runs": 5000,
       "uncertainty_pp": 5.5,
       "win_probability_proxy": {
-        "Incumbent lane": 0.0,
-        "United opposition lane": 1.0
+        "Incumbent lane": 0.038,
+        "United opposition lane": 0.962
       },
       "first_round_probability_proxy": {
-        "Incumbent lane": 0.0,
-        "United opposition lane": 0.988
+        "Incumbent lane": 0.001,
+        "United opposition lane": 0.592
       },
-      "runoff_probability_proxy": 0.012,
+      "runoff_probability_proxy": 0.407,
       "leader_share_interval_proxy": {
-        "p10": 54.02,
-        "p50": 59.32,
-        "p90": 64.99
+        "p10": 46.02,
+        "p50": 50.97,
+        "p90": 56.47
       },
       "caveat": "Monte Carlo varies polling/assumption error around thin public data. It is a stress test, not a validated forecast probability."
     }

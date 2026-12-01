@@ -718,6 +718,10 @@ footer a{color:var(--mint)}
             <label><input type="radio" name="scope" value="eligible"><span>Model-eligible only</span></label>
           </div>
         </div>
+        <div class="seg-dark" role="radiogroup" aria-label="Polling average period" style="margin-bottom:16px">
+          <label><input type="radio" name="pollWindow" value="3m" checked><span>Last 3 months</span></label>
+          <label><input type="radio" name="pollWindow" value="all"><span>Full history</span></label>
+        </div>
         <div id="raceStrip" aria-busy="true"><div class="rs-sk">
           <div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div>
         </div></div>
@@ -814,6 +818,8 @@ const F={
   polls:'data/polls_data.json',
   avgValidated:'data/model/polling_average.json',
   avgAll:'data/model/polling_average_all.json',
+  avgValidatedHistory:'data/model/polling_average_history.json',
+  avgAllHistory:'data/model/polling_average_all_history.json',
   manifest:'data/model/manifest.json',
   ctx:'data/electoral_context.json',
   alliance:'data/alliance_preference.json',
@@ -855,8 +861,10 @@ function candColor(name){
   return `var(--c${i})`;
 }
 
-const DATA={includeUnvalidated:true,avgAll:[],avgValidated:[]};
-const activeAverage=()=>DATA.includeUnvalidated?(DATA.avgAll||[]):(DATA.avgValidated||[]);
+const DATA={includeUnvalidated:true,pollWindow:'3m',avgAll:[],avgValidated:[],avgAllHistory:[],avgValidatedHistory:[]};
+const activeAverage=()=>DATA.pollWindow==='all'
+  ?(DATA.includeUnvalidated?DATA.avgAllHistory:DATA.avgValidatedHistory)
+  :(DATA.includeUnvalidated?DATA.avgAll:DATA.avgValidated);
 const presidentialAverageRows=()=>activeAverage()
   .filter(a=>a.poll_type==='presidential_horse_race'&&isCandidate(a.candidate))
   .slice().sort((a,b)=>b.weighted_average-a.weighted_average);
@@ -961,7 +969,7 @@ function renderRaceStrip(){
   const overlap=b&&!(a.lower_95>b.upper_95||b.lower_95>a.upper_95);
   $('#rsSummary').innerHTML=`<b>${esc(a.candidate)} ${f1(a.weighted_average)}%</b> · ${f1(50-a.weighted_average)} pts short of 50%`+
     (b?` · ${f1(a.weighted_average-b.weighted_average)} pts ahead of ${esc(surname(b.candidate))}; ranges ${overlap?'overlap':'don’t overlap'}`:'')+
-    `. ${DATA.includeUnvalidated?'Includes methodology-held polls.':'Model-eligible polls only.'} A polling summary, not a forecast.`;
+    `. ${DATA.pollWindow==='all'?'Full history.':'Last 3 months'+(a.window_start?' ('+fmtDate(a.window_start)+'–'+fmtDate(a.as_of)+')':'')+'.'} ${DATA.includeUnvalidated?'Includes methodology-held polls.':'Model-eligible polls only.'} A polling summary, not a forecast.`;
 
   const rest=rows.slice(6);
   $('#rsMore').innerHTML=rest.length?`<details class="rs-more"><summary>+${rest.length} more candidates</summary>
@@ -1868,18 +1876,25 @@ async function boot(){
   initTheme();
   initHeroFx();
   initProgress();
-  const keys=['polls','avgValidated','avgAll','manifest','ctx','alliance','integrity','coalition','claims'];
+  const keys=['polls','avgValidated','avgAll','avgValidatedHistory','avgAllHistory','manifest','ctx','alliance','integrity','coalition','claims'];
   const results=await Promise.allSettled(keys.map(k=>getJSON(F[k])));
   const got=Object.fromEntries(keys.map((k,i)=>[k,results[i].status==='fulfilled'?results[i].value:null]));
   DATA.polls=got.polls||[];
   DATA.avgValidated=got.avgValidated||[];
   DATA.avgAll=(got.avgAll&&got.avgAll.length)?got.avgAll:DATA.avgValidated;
+  DATA.avgValidatedHistory=got.avgValidatedHistory||[];
+  DATA.avgAllHistory=got.avgAllHistory||[];
   DATA.ctx=got.ctx||{};DATA.alliance=got.alliance||[];
   DATA.integrity=got.integrity||[];DATA.coalition=got.coalition||{};DATA.claims=got.claims||[];
 
   document.querySelectorAll('input[name=scope]').forEach(r=>r.onchange=()=>{
     if(!r.checked)return;
     DATA.includeUnvalidated=r.value==='all';
+    refreshAverageViews();
+  });
+  document.querySelectorAll('input[name=pollWindow]').forEach(r=>r.onchange=()=>{
+    if(!r.checked)return;
+    DATA.pollWindow=r.value;
     refreshAverageViews();
   });
 

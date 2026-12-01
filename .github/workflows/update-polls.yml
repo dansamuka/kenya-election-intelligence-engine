@@ -7,12 +7,15 @@ on:
       - 'data/manual_sources/**'
       - 'backend/reviewed_polls.py'
       - 'backend/refresh_poll_outputs.py'
+      - 'backend/polling_model.py'
   schedule:
     # Runs every Monday at 06:00 UTC. GitHub Actions runners have normal
     # internet access, unlike the sandbox this pipeline was originally
     # built in, so the scraper steps below can actually reach pollster
     # websites here even though they could not during development.
     - cron: '0 6 * * 1'
+    # Midnight in Nairobi: age polls out even when no new survey is released.
+    - cron: '0 21 * * *'
   workflow_dispatch: {}
 
 permissions:
@@ -34,11 +37,12 @@ jobs:
         run: pip install -r backend/requirements.txt
 
       - name: Run source discovery and extraction
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && (github.event_name != 'schedule' || github.event.schedule == '0 6 * * 1')
         run: python backend/poll_tracker.py
         continue-on-error: true
 
       - name: Run source ingestion audit
+        if: github.event_name != 'schedule' || github.event.schedule == '0 6 * * 1'
         run: python backend/source_ingestion.py
         continue-on-error: true
 
@@ -60,7 +64,7 @@ jobs:
           else
             git commit -m "Automated data refresh: $(date -u +'%Y-%m-%d %H:%M UTC')"
             git push
-            if git diff HEAD^ HEAD --name-only | grep -Eq '^data/(foundation/(polls_normalized|poll_results_long)\.json|manual_sources/|polls_data\.json)'; then
+            if git diff HEAD^ HEAD --name-only | grep -Eq '^data/(foundation/(polls_normalized|poll_results_long)\.json|manual_sources/|polls_data\.json|model/polling_average[^/]*\.json)'; then
               echo "changed=true" >> "$GITHUB_OUTPUT"
             else
               echo "changed=false" >> "$GITHUB_OUTPUT"

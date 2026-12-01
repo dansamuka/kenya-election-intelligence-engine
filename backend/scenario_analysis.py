@@ -67,7 +67,9 @@ def load_candidate_averages() -> Dict[str, Dict[str, Any]]:
     out: Dict[str, Dict[str, Any]] = {}
     if not isinstance(rows, list):
         return out
-    supported = [r for r in rows if r.get("poll_type") in {"preferred_presidential_aspirant", "preferred_presidential_candidate", "popularity_rating"}]
+    supported = [r for r in rows if r.get("poll_type") == "presidential_horse_race"]
+    if not supported:
+        supported = [r for r in rows if r.get("poll_type") in {"preferred_presidential_aspirant", "preferred_presidential_candidate", "popularity_rating"}]
     if not supported:
         return out
     latest = max(str(r.get("as_of") or "") for r in supported)

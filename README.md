@@ -415,3 +415,12 @@ July MRP-lite outputs require original upstream geography/forecast inputs absent
 from this checkout; they remain historical snapshots. Current VoteWatch county,
 ward, coalition and Monte Carlo scenarios recalculate separately from the
 synchronized polling ledger and its own checked geography dataset.
+
+## Rolling polling window
+
+The default weighted average uses the preceding three calendar months by stored
+poll date (release date for most polls; documented fieldwork end for Stats Kenya).
+On 1 December 2026 the inclusive cutoff is 1 September 2026. Recency, sample and
+pollster weighting still apply within this window. Both polling universes have
+separate full-history comparisons; historical charts retain the entire ledger.
+The engine refreshes the cutoff daily at midnight Nairobi time.

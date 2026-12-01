@@ -18,10 +18,12 @@ from __future__ import annotations
 
 import json
 import math
+import calendar
 from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Optional, Tuple
+from zoneinfo import ZoneInfo
 
 ROOT_DIR = Path(__file__).resolve().parents[1]
 DATA_DIR = ROOT_DIR / "data"
@@ -238,19 +240,30 @@ def build_pollster_quality(polls: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
 def build_polling_average(
     polls: List[Dict[str, Any]],
     include_unvalidated: bool = False,
+    window_months: Optional[int] = 3,
+    as_of: Optional[datetime] = None,
 ) -> List[Dict[str, Any]]:
+    # Calendar months, inclusive at the boundary; a quiet polling period must
+    # still age old evidence out. Use today's Nairobi date, not the latest poll.
+    as_of = (as_of or datetime.now(ZoneInfo("Africa/Nairobi"))).replace(tzinfo=None)
+    window_start = None
+    if window_months is not None:
+        month_index = as_of.year * 12 + as_of.month - 1 - window_months
+        year, month_zero = divmod(month_index, 12)
+        month = month_zero + 1
+        window_start = as_of.replace(year=year, month=month, day=min(as_of.day, calendar.monthrange(year, month)[1]))
     normalized = [
         item
         for item in (
             normalize_poll_record(record, include_unvalidated=include_unvalidated)
             for record in polls
         )
-        if item
+        if item and item["date"].date() <= as_of.date()
+        and (window_start is None or item["date"].date() >= window_start.date())
     ]
     if not normalized:
         return []
 
-    as_of = max(item["date"] for item in normalized)
     groups = sorted({
         group
         for item in normalized
@@ -319,6 +332,9 @@ def build_polling_average(
 
             output.append({
                 "as_of": as_of.date().isoformat(),
+                "window_months": window_months,
+                "window_start": window_start.date().isoformat() if window_start else None,
+                "window_date_basis": "poll_record_date",
                 "poll_type": poll_group,
                 "candidate": candidate,
                 "weighted_average": round(average, 2),
@@ -479,6 +495,8 @@ def build_model_quality_report(
         },
         "methodology": {
             "recency_half_life_days": DEFAULT_HALF_LIFE_DAYS,
+            "default_window_months": 3,
+            "window_rule": "Poll record dates within the preceding three calendar months, inclusive; relative to the build date in Africa/Nairobi. Full-history comparison files are also published.",
             "weight_components": ["recency", "sample_size", "extraction_confidence", "pollster_quality", "poll_type_comparability"],
             "uncertainty_method": "Weighted empirical variation with a minimum ±3.5 point floor for polling/model error.",
             "forecast_status": "Not a full election forecast; this is a polling-summary model.",
@@ -506,6 +524,8 @@ def build_manifest() -> Dict[str, Any]:
         "files": [
             "data/model/polling_average.json",
             "data/model/polling_average_all.json",
+            "data/model/polling_average_history.json",
+            "data/model/polling_average_all_history.json",
             "data/model/candidate_momentum.json",
             "data/model/pollster_quality.json",
             "data/model/model_quality_report.json",
@@ -542,6 +562,8 @@ def main() -> None:
 
     write_json(POLLING_AVERAGE_PATH, averages_validated)
     write_json(POLLING_AVERAGE_ALL_PATH, averages_all)
+    write_json(MODEL_DIR / "polling_average_history.json", build_polling_average(polls, window_months=None))
+    write_json(MODEL_DIR / "polling_average_all_history.json", build_polling_average(polls, include_unvalidated=True, window_months=None))
     write_json(MOMENTUM_PATH, momentum)
     write_json(POLLSTER_QUALITY_PATH, pollster_quality)
     write_json(MODEL_QUALITY_REPORT_PATH, quality_report)

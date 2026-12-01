@@ -156,6 +156,7 @@ def latest_candidate_averages() -> Dict[str, float]:
     rows = read_json(POLLING_AVERAGE_PATH, [])
     if not isinstance(rows, list) or not rows:
         return {}
+    rows = [r for r in rows if r.get("poll_type") == "presidential_horse_race"] or rows
     latest = max(str(r.get("as_of") or "") for r in rows if r.get("as_of"))
     out: Dict[str, float] = {}
     for r in rows:

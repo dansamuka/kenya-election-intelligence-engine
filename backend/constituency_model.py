@@ -83,7 +83,9 @@ def clamp(value: float, low: float = 0.0, high: float = 100.0) -> float:
 
 
 def latest_supported_average(rows: List[Dict[str, Any]]) -> Tuple[Optional[str], List[Dict[str, Any]]]:
-    supported = [r for r in rows if r.get("poll_type") in SUPPORTED_POLL_TYPES]
+    supported = [r for r in rows if r.get("poll_type") == "presidential_horse_race"]
+    if not supported:
+        supported = [r for r in rows if r.get("poll_type") in SUPPORTED_POLL_TYPES]
     if not supported:
         return None, []
     latest_as_of = max(str(r.get("as_of") or "") for r in supported)

@@ -1,10 +1,10 @@
 {
   "model_version": "phase5-scenario-analysis-quality",
-  "generated_at": "2026-12-01T12:22:50+00:00",
+  "generated_at": "2026-12-01T12:29:49+00:00",
   "phase": "Phase 5 - scenario analysis",
   "status": "implemented_as_assumption_transparent_scenario_engine",
   "governance_version": "phase-1.0",
-  "candidate_inputs": 5,
+  "candidate_inputs": 7,
   "scenario_count": 7,
   "result_count": 7,
   "line_by_line_completion": [
@@ -60,7 +60,6 @@
     }
   ],
   "warnings": [
-    "Scenario outputs are source-thin because the Phase 3 polling average currently depends on one pollster family.",
     "Transfer efficiencies, endorsement effects and undecided allocation are assumptions, not observed public facts.",
     "Scenario outputs should not be used for microtargeting, covert persuasion, sensitive-trait targeting, or voter suppression."
   ],
