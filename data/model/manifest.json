@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T18:43:37+00:00",
+  "generated_at": "2026-12-01T12:18:37+00:00",
   "phase": "Phase 3 - Polling model",
   "files": [
     "data/model/polling_average.json",
@@ -8,7 +8,8 @@
     "data/model/pollster_quality.json",
     "data/model/model_quality_report.json",
     "data/model/model_exclusions.json",
-    "data/model/manifest.json"
+    "data/model/manifest.json",
+    "data/model/poll_refresh_status.json"
   ],
   "inputs": [
     "data/polls_data.json",

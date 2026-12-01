@@ -156,6 +156,7 @@ def build_polls_normalized(records: Iterable[Dict[str, Any]]) -> List[Dict[str, 
             {
                 "poll_id": canonical_poll_id(record),
                 "date": record.get("date"),
+                "release_date": record.get("release_date") or record.get("date"),
                 "fieldwork_dates": record.get("fieldwork_dates"),
                 "pollster_id": slug(record.get("pollster") or "unknown"),
                 "pollster": record.get("pollster"),

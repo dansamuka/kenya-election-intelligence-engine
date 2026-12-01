@@ -30,6 +30,7 @@ from bs4 import BeautifulSoup
 
 from extractors import infotrak, mizani, tifa
 from extractors.pdf_parser import parse_pdf_bytes, parse_poll_text
+from reviewed_polls import load_reviewed_records, merge_reviewed_records
 
 
 ROOT_DIR = Path(__file__).resolve().parents[1]
@@ -563,7 +564,9 @@ def main() -> None:
         else:
             summary["rejected_items"] += 1
 
-    merged_polls = dedupe_poll_records(existing_polls + new_public_records)
+    merged_polls = dedupe_poll_records(merge_reviewed_records(
+        existing_polls + new_public_records, load_reviewed_records()
+    ))
     merged_review = dedupe_review_items(existing_review + new_review_items)
 
     registry_list = sorted(

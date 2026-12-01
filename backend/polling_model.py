@@ -181,7 +181,7 @@ def normalize_poll_record(
         return None
     date = parse_date(record.get("date"))
     figures = record.get("figures") or {}
-    if not date or not isinstance(figures, dict):
+    if not date or date.date() > datetime.now(timezone.utc).date() or not isinstance(figures, dict):
         return None
     return {
         "date": date,
@@ -511,6 +511,7 @@ def build_manifest() -> Dict[str, Any]:
             "data/model/model_quality_report.json",
             "data/model/model_exclusions.json",
             "data/model/manifest.json",
+            "data/model/poll_refresh_status.json",
         ],
         "inputs": [
             "data/polls_data.json",

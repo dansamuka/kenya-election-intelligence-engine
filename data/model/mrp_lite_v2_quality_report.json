@@ -63,5 +63,7 @@
       "status": "not_complete",
       "note": "Requires complete 2013/2017 historical rows and pre-election poll archive."
     }
-  ]
+  ],
+  "poll_refresh_status": "historical_snapshot_not_refreshed_missing_upstream_inputs",
+  "poll_refresh_details": "data/model/poll_refresh_status.json"
 }

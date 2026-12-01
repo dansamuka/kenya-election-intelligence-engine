@@ -1,0 +1,13 @@
+{
+  "phase": "Phase 4B - constituency, regional swing and seat modeling",
+  "generated_at": "2026-12-01T12:18:37+00:00",
+  "files": [
+    "data/constituency/national_presidential_model.json",
+    "data/constituency/county_threshold_model.json",
+    "data/constituency/regional_swing_simulation.json",
+    "data/constituency/seat_projection.json",
+    "data/constituency/swing_scenarios.json",
+    "data/constituency/constituency_model_quality_report.json"
+  ],
+  "scope": "Adds ward voter-geography integration, assumption-driven regional swing, county-threshold diagnostics and constituency presidential-proxy modeling."
+}

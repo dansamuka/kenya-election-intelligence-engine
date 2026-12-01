@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-12-01T12:18:37+00:00",
+  "polling_calculations": "refreshed",
+  "refreshed_builders": [
+    "reviewed_polls",
+    "data_foundation",
+    "polling_model",
+    "constituency_model",
+    "scenario_analysis"
+  ],
+  "geography_forecast_refresh": "blocked_missing_inputs",
+  "missing_inputs": [
+    "data/geography/wards.json"
+  ],
+  "legacy_mrp_outputs": "historical_snapshot_not_refreshed",
+  "note": "The current poll tracker and VoteWatch calculate from refreshed national polling. Archived MRP-lite county/constituency estimates require the original geography inputs; national polls alone do not supply county observations."
+}

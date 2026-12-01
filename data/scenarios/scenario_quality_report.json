@@ -1,0 +1,82 @@
+{
+  "model_version": "phase5-scenario-analysis-quality",
+  "generated_at": "2026-12-01T12:18:37+00:00",
+  "phase": "Phase 5 - scenario analysis",
+  "status": "implemented_as_assumption_transparent_scenario_engine",
+  "governance_version": "phase-1.0",
+  "candidate_inputs": 5,
+  "scenario_count": 7,
+  "result_count": 7,
+  "line_by_line_completion": [
+    {
+      "item": "candidate-combination scenario library",
+      "status": "complete",
+      "caveat": "uses current polling candidates and explicit transfer assumptions"
+    },
+    {
+      "item": "coalition vote-share calculator",
+      "status": "complete",
+      "caveat": "descriptive, assumption-driven, not a behavioral forecast"
+    },
+    {
+      "item": "undecided allocation support",
+      "status": "complete",
+      "caveat": "allocation fractions are analyst assumptions"
+    },
+    {
+      "item": "Monte Carlo scenario stress testing",
+      "status": "implemented_as_sensitivity_test",
+      "caveat": "probabilities are proxy diagnostics, not validated forecast probabilities"
+    },
+    {
+      "item": "regional swing integration",
+      "status": "complete_for_phase4b_outputs",
+      "caveat": "only for the two-bloc workbook scenario"
+    },
+    {
+      "item": "county 25% threshold integration",
+      "status": "complete_for_phase4b_outputs",
+      "caveat": "uses assumption-driven county shares, not county polls"
+    },
+    {
+      "item": "constituency proxy integration",
+      "status": "complete",
+      "caveat": "presidential proxy, not MP-seat forecast"
+    },
+    {
+      "item": "scenario sensitivity ranking",
+      "status": "complete",
+      "caveat": "ranks model assumptions, not real-world candidate quality"
+    },
+    {
+      "item": "frontend Phase 5 panel",
+      "status": "complete",
+      "caveat": "summarizes generated scenario diagnostics"
+    },
+    {
+      "item": "true forecast / MRP scenario model",
+      "status": "not_implemented",
+      "caveat": "requires repeated polls, crosstabs/microdata, demographic cells and local results"
+    }
+  ],
+  "warnings": [
+    "Scenario outputs are source-thin because the Phase 3 polling average currently depends on one pollster family.",
+    "Transfer efficiencies, endorsement effects and undecided allocation are assumptions, not observed public facts.",
+    "Scenario outputs should not be used for microtargeting, covert persuasion, sensitive-trait targeting, or voter suppression."
+  ],
+  "prohibited_uses_reaffirmed": [
+    "Individual voter profiling or microtargeting",
+    "Ethnic, religious, health, or sensitive-trait targeting",
+    "Voter suppression, intimidation, or turnout-depression strategy",
+    "Covert persuasion or deceptive influence operations",
+    "Psychological manipulation or dark-pattern messaging",
+    "Use of private, hacked, purchased, or non-consensual personal data"
+  ],
+  "recommended_next_data_actions": [
+    "replace default scenario transfer assumptions with analyst-reviewed values and citations",
+    "ingest more public polls from multiple pollsters",
+    "add official 2022 presidential results below county level",
+    "add official MP results by constituency before using seat outputs as more than proxies",
+    "add poll crosstabs to support MRP-lite"
+  ]
+}

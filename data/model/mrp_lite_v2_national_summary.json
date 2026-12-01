@@ -55,5 +55,7 @@
     "Phase 16/18 reviewed crosstab inventory/readiness",
     "Phase 13B historical turnout features"
   ],
-  "caveat": "This is MRP-lite v2 infrastructure with external reviewed pollster zone crosstabs and limited KNBS national cells. It is not true demographic MRP, not a certified forecast, and not suitable for microtargeting."
+  "caveat": "This is MRP-lite v2 infrastructure with external reviewed pollster zone crosstabs and limited KNBS national cells. It is not true demographic MRP, not a certified forecast, and not suitable for microtargeting.",
+  "poll_refresh_status": "historical_snapshot_not_refreshed_missing_upstream_inputs",
+  "poll_refresh_details": "data/model/poll_refresh_status.json"
 }

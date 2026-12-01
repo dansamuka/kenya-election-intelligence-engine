@@ -1,0 +1,147 @@
+[
+  {
+    "scenario": "uniform_-5_point_polling_shift",
+    "description": "Illustrative national polling sensitivity only; not applied to counties or seats.",
+    "leader": "William Ruto",
+    "leader_share": 13.94,
+    "runoff_status": "runoff_likely",
+    "candidate_shares": [
+      {
+        "candidate": "William Ruto",
+        "share": 13.94
+      },
+      {
+        "candidate": "Rigathi Gachagua",
+        "share": 12.93
+      },
+      {
+        "candidate": "Kalonzo Musyoka",
+        "share": 11.35
+      },
+      {
+        "candidate": "Fred Matiang'i",
+        "share": 7.48
+      },
+      {
+        "candidate": "Edwin Sifuna",
+        "share": 0.0
+      }
+    ]
+  },
+  {
+    "scenario": "uniform_-3_point_polling_shift",
+    "description": "Illustrative national polling sensitivity only; not applied to counties or seats.",
+    "leader": "William Ruto",
+    "leader_share": 15.94,
+    "runoff_status": "runoff_likely",
+    "candidate_shares": [
+      {
+        "candidate": "William Ruto",
+        "share": 15.94
+      },
+      {
+        "candidate": "Rigathi Gachagua",
+        "share": 14.93
+      },
+      {
+        "candidate": "Kalonzo Musyoka",
+        "share": 13.35
+      },
+      {
+        "candidate": "Fred Matiang'i",
+        "share": 9.48
+      },
+      {
+        "candidate": "Edwin Sifuna",
+        "share": 0.0
+      }
+    ]
+  },
+  {
+    "scenario": "uniform_+0_point_polling_shift",
+    "description": "Illustrative national polling sensitivity only; not applied to counties or seats.",
+    "leader": "William Ruto",
+    "leader_share": 18.94,
+    "runoff_status": "runoff_likely",
+    "candidate_shares": [
+      {
+        "candidate": "William Ruto",
+        "share": 18.94
+      },
+      {
+        "candidate": "Rigathi Gachagua",
+        "share": 17.93
+      },
+      {
+        "candidate": "Kalonzo Musyoka",
+        "share": 16.35
+      },
+      {
+        "candidate": "Fred Matiang'i",
+        "share": 12.48
+      },
+      {
+        "candidate": "Edwin Sifuna",
+        "share": 2.63
+      }
+    ]
+  },
+  {
+    "scenario": "uniform_+3_point_polling_shift",
+    "description": "Illustrative national polling sensitivity only; not applied to counties or seats.",
+    "leader": "William Ruto",
+    "leader_share": 21.94,
+    "runoff_status": "runoff_likely",
+    "candidate_shares": [
+      {
+        "candidate": "William Ruto",
+        "share": 21.94
+      },
+      {
+        "candidate": "Rigathi Gachagua",
+        "share": 20.93
+      },
+      {
+        "candidate": "Kalonzo Musyoka",
+        "share": 19.35
+      },
+      {
+        "candidate": "Fred Matiang'i",
+        "share": 15.48
+      },
+      {
+        "candidate": "Edwin Sifuna",
+        "share": 5.63
+      }
+    ]
+  },
+  {
+    "scenario": "uniform_+5_point_polling_shift",
+    "description": "Illustrative national polling sensitivity only; not applied to counties or seats.",
+    "leader": "William Ruto",
+    "leader_share": 23.94,
+    "runoff_status": "runoff_likely",
+    "candidate_shares": [
+      {
+        "candidate": "William Ruto",
+        "share": 23.94
+      },
+      {
+        "candidate": "Rigathi Gachagua",
+        "share": 22.93
+      },
+      {
+        "candidate": "Kalonzo Musyoka",
+        "share": 21.35
+      },
+      {
+        "candidate": "Fred Matiang'i",
+        "share": 17.48
+      },
+      {
+        "candidate": "Edwin Sifuna",
+        "share": 7.63
+      }
+    ]
+  }
+]

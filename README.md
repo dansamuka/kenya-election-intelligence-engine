@@ -390,3 +390,28 @@ Honest caveat: the grid is complete as an implementation artifact, but remains a
 Phase 20 registers the official KNBS 2019 KPHC Volume III and IV sources and adds a strict reviewed-row ingestion gate for replacing the Phase 19 estimated demographic grid with certified KNBS age-sex/education table rows.
 
 Honest status in this package: the implementation and API endpoints are complete, but no certified KNBS constituency/sub-county cells were created because reviewed Volume III/IV extraction rows and a reviewed IEBC constituency crosswalk were not bundled. The Phase 19 estimated grid therefore remains in use until the reviewed rows are supplied.
+# Poll refresh: 1 December 2026
+
+The Infotrak release reported by NTV and corroborating coverage is recorded in
+`data/manual_sources/infotrak_2026-12-01_presidential_preference.json`. It reports
+Ruto 37%, Sifuna 29%, Kalonzo 8%, Matiang'i 7%, Gachagua 7%, Nyoro 2%, Karua 1%
+and Maraga 0.7%, plus other candidates 0.3%, undecided 7% and no response 1%.
+The release date is distinct from the reported 24–26 November fieldwork.
+
+The original pollster report has not been directly reviewed. The observation is
+included in the all-published descriptive average and held out of the
+model-eligible-only average. Separate opposition-ticket/flagbearer questions and
+partial regional press figures are not independent national observations.
+
+Run `python backend/refresh_poll_outputs.py` to import canonical reviewed records,
+rebuild normalized evidence, both polling averages, momentum, uncertainty,
+national threshold diagnostics and scenario sensitivities. The scraper also
+imports reviewed records and prevents automatic copies of reviewed reports or
+future-dated extractions from re-entering the ledger. Regression checks run with
+`python -m unittest discover -s backend/tests`.
+
+`data/model/poll_refresh_status.json` records refresh coverage. The archived
+July MRP-lite outputs require original upstream geography/forecast inputs absent
+from this checkout; they remain historical snapshots. Current VoteWatch county,
+ward, coalition and Monte Carlo scenarios recalculate separately from the
+synchronized polling ledger and its own checked geography dataset.

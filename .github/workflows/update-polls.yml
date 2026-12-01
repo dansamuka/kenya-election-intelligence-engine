@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - 'data/manual_sources/**'
+      - 'backend/reviewed_polls.py'
+      - 'backend/refresh_poll_outputs.py'
   schedule:
     # Runs every Monday at 06:00 UTC. GitHub Actions runners have normal
     # internet access, unlike the sandbox this pipeline was originally
@@ -32,6 +34,7 @@ jobs:
         run: pip install -r backend/requirements.txt
 
       - name: Run source discovery and extraction
+        if: github.event_name != 'push'
         run: python backend/poll_tracker.py
         continue-on-error: true
 
@@ -39,12 +42,11 @@ jobs:
         run: python backend/source_ingestion.py
         continue-on-error: true
 
-      - name: Run data foundation build
-        run: python backend/data_foundation.py
-        continue-on-error: true
+      - name: Refresh reviewed ledger and dependent polling calculations
+        run: python backend/refresh_poll_outputs.py
 
-      - name: Rebuild polling model
-        run: python backend/polling_model.py
+      - name: Check polling invariants
+        run: python -m unittest discover -s backend/tests
 
       - name: Commit changes if any
         id: commit_data

@@ -1,0 +1,17 @@
+{
+  "phase": "Phase 5 - scenario analysis",
+  "generated_at": "2026-12-01T12:18:37+00:00",
+  "files": [
+    "data/scenarios/scenario_library.json",
+    "data/scenarios/scenario_simulation_results.json",
+    "data/scenarios/scenario_sensitivity_report.json",
+    "data/scenarios/scenario_quality_report.json"
+  ],
+  "scope": "Adds assumption-transparent coalition, transfer, Monte Carlo, county-threshold and constituency-proxy scenario diagnostics.",
+  "non_goals": [
+    "not a validated election forecast",
+    "not microtargeting",
+    "not voter persuasion guidance",
+    "not MRP"
+  ]
+}

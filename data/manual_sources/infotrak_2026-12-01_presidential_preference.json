@@ -1,0 +1,70 @@
+{
+  "evidence_id": "infotrak-2026-12-01-national-presidential-preference",
+  "records": [
+    {
+      "date": "2026-12-01",
+      "release_date": "2026-12-01",
+      "fieldwork_dates": "24–26 November 2026 (as reported)",
+      "pollster": "Infotrak Research",
+      "poll_type": "preferred_presidential_candidate",
+      "question_text": "If general elections were to be held today, who would you vote for as the President of Kenya? (wording as reported)",
+      "geography": "Kenya",
+      "sample_size": 5000,
+      "figures": {
+        "William Ruto": 37,
+        "Edwin Sifuna": 29,
+        "Kalonzo Musyoka": 8,
+        "Fred Matiang'i": 7,
+        "Rigathi Gachagua": 7,
+        "Ndindi Nyoro": 2,
+        "Martha Karua": 1,
+        "David Maraga": 0.7
+      },
+      "response_categories": {
+        "Other candidates": 0.3,
+        "Undecided": 7,
+        "No response": 1
+      },
+      "source_title": "Infotrak November 2026 national presidential preference, released 1 December 2026",
+      "source_url": "https://ntvkenya.co.ke/news/infotrak-poll-ruto-leads-with-sifuna-second/",
+      "corroborating_sources": [
+        "https://www.standardmedia.co.ke/politics/article/2001563415/ruto-leads-sifuna-by-eight-points-in-latest-infotrak-poll",
+        "https://eastleighvoice.co.ke/news/430029/sifuna-emerges-as-rutos-strongest-challenger-with-29-per-cent-support-in-new-infotrak-poll",
+        "https://www.the-star.co.ke/news/2026-12-01-poll-ruto-leads-sifuna-surges-to-second-in-2027-presidential-race"
+      ],
+      "extraction_status": "MANUALLY_VERIFIED_EXTERNAL",
+      "extraction_confidence": null,
+      "model_eligible": false,
+      "methodology_status": "SECONDARY_REPORTING_CORROBORATED_PRIMARY_REPORT_PENDING",
+      "reported_margin_of_error_pct": 1.35,
+      "reported_confidence_level_pct": 95,
+      "methodology": {
+        "fieldwork_start": "2026-11-24",
+        "fieldwork_end": "2026-11-26",
+        "sample_size": 5000,
+        "survey_population": "Kenyan adults aged 18 and above",
+        "geographical_coverage": "All 47 counties across eight regions (as reported)",
+        "survey_mode": "Face-to-face household interviews using CAPI (as reported)",
+        "sampling_method": "PPS using the 2019 Census and IEBC voter register; one adult selected by Kish grid per household (as reported)",
+        "weighting": "IEBC voter-register weights by county (as reported)",
+        "reported_margin_of_error_percentage_points": 1.35,
+        "reported_confidence_level_percent": 95,
+        "disclosure_note": "Methodology transcribed from secondary reporting. Original November 2026 Infotrak report, questionnaire, regional tables and weighting documentation have not been directly reviewed."
+      },
+      "notes": "Five headline shares transcribed from the user-supplied NTV graphic dated 1 December 2026 and corroborated by NTV and independent press coverage. Minor candidates and separate response categories are corroborated by Standard, Star and Eastleigh Voice reporting; the complete breakdown sums to 100%. Date is the release date, distinct from reported November fieldwork. Included in all-published descriptive averages and all-polls scenario sensitivity; held out of model-eligible-only calculations pending direct review of the original pollster report and methodology. Opposition-flagbearer and running-mate questions are separate questions and are not added as national presidential vote-intention observations. Partial regional press figures are not treated as complete crosstabs or measured county support."
+    }
+  ],
+  "evidence": {
+    "type": "user_supplied_ntv_graphic_and_secondary_reporting",
+    "graphic_filename": "1000818024.jpg",
+    "graphic_sha256": "132f825fe574d84bb752a0b6e82c1d90de0da52e0c90f86b9c797d05fcefec51",
+    "checked_on": "2026-12-01",
+    "official_archive_checked": "https://www.infotrakresearch.com/infotrak-polls/",
+    "primary_report_url": null,
+    "review_status": "PRIMARY_REPORT_PENDING"
+  },
+  "approved_for_public_display": true,
+  "approved_for_all_published_average": true,
+  "approved_for_model_eligible_average": false,
+  "response_total_percent": 100.0
+}

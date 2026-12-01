@@ -1,0 +1,89 @@
+{
+  "model_version": "phase4b-national-presidential-threshold",
+  "generated_at": "2026-12-01T12:18:37+00:00",
+  "as_of": "2026-11-27",
+  "poll_type_basis": "popularity_rating",
+  "status": "descriptive_threshold_model",
+  "important_caveat": "This is not a forecast. It is a national polling-average threshold diagnostic. County-level constitutional threshold and runoff outcomes require local estimates and turnout modeling.",
+  "candidate_averages": [
+    {
+      "candidate": "William Ruto",
+      "weighted_average": 18.94,
+      "lower_95": 13.49,
+      "upper_95": 24.39,
+      "raw_poll_count": 3,
+      "pollsters_in_average": [
+        "TIFA Research"
+      ]
+    },
+    {
+      "candidate": "Rigathi Gachagua",
+      "weighted_average": 17.93,
+      "lower_95": 9.12,
+      "upper_95": 26.74,
+      "raw_poll_count": 3,
+      "pollsters_in_average": [
+        "TIFA Research"
+      ]
+    },
+    {
+      "candidate": "Kalonzo Musyoka",
+      "weighted_average": 16.35,
+      "lower_95": 12.3,
+      "upper_95": 20.4,
+      "raw_poll_count": 3,
+      "pollsters_in_average": [
+        "TIFA Research"
+      ]
+    },
+    {
+      "candidate": "Fred Matiang'i",
+      "weighted_average": 12.48,
+      "lower_95": 8.98,
+      "upper_95": 15.98,
+      "raw_poll_count": 3,
+      "pollsters_in_average": [
+        "TIFA Research"
+      ]
+    },
+    {
+      "candidate": "Edwin Sifuna",
+      "weighted_average": 2.63,
+      "lower_95": 0.0,
+      "upper_95": 6.13,
+      "raw_poll_count": 3,
+      "pollsters_in_average": [
+        "TIFA Research"
+      ]
+    }
+  ],
+  "known_candidate_total": 68.33,
+  "residual_other_undecided_unmodeled": 31.67,
+  "leader": {
+    "candidate": "William Ruto",
+    "weighted_average": 18.94,
+    "lower_95": 13.49,
+    "upper_95": 24.39,
+    "raw_poll_count": 3,
+    "pollsters_in_average": [
+      "TIFA Research"
+    ]
+  },
+  "runner_up": {
+    "candidate": "Rigathi Gachagua",
+    "weighted_average": 17.93,
+    "lower_95": 9.12,
+    "upper_95": 26.74,
+    "raw_poll_count": 3,
+    "pollsters_in_average": [
+      "TIFA Research"
+    ]
+  },
+  "first_round_threshold_percent": 50.0,
+  "leader_margin_to_50_percent": -31.06,
+  "runoff_status": "runoff_likely_on_current_polling_average",
+  "top_two_provisional_runoff_pair": [
+    "William Ruto",
+    "Rigathi Gachagua"
+  ]
+}

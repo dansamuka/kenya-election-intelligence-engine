@@ -1,0 +1,71 @@
+{
+  "model_version": "phase4b-constituency-model-quality",
+  "generated_at": "2026-12-01T12:18:37+00:00",
+  "phase": "Phase 4B - ward database integration and regional swing MVP",
+  "status": "scaffold_with_missing_ward_data",
+  "ward_database_status": {
+    "ward_rows": 0,
+    "county_rows": null,
+    "constituency_rows": null,
+    "registered_voters_2022_total": null,
+    "data_quality_counts": {}
+  },
+  "line_by_line_completion": [
+    {
+      "item": "national presidential first-round threshold diagnostic",
+      "status": "complete",
+      "caveat": "descriptive, not a forecast"
+    },
+    {
+      "item": "top-two provisional runoff pair",
+      "status": "complete",
+      "caveat": "based only on current national polling average"
+    },
+    {
+      "item": "ward electoral database ingestion",
+      "status": "missing",
+      "caveat": "voter-geography spine; not ward-level result precision"
+    },
+    {
+      "item": "county 25% constitutional threshold model",
+      "status": "scaffold_complete_data_missing",
+      "caveat": "requires actual county/constituency results or poll crosstabs for forecasting"
+    },
+    {
+      "item": "regional swing model",
+      "status": "implemented_as_mvp",
+      "caveat": "uses workbook cluster assumptions and county-level 2022 baselines"
+    },
+    {
+      "item": "constituency-level presidential proxy",
+      "status": "implemented_as_proxy",
+      "caveat": "not an MP-seat forecast"
+    },
+    {
+      "item": "uniform swing MP-seat model",
+      "status": "available_if_user_supplies_mp_baseline",
+      "caveat": "official MP results still needed"
+    },
+    {
+      "item": "MRP-style constituency estimates",
+      "status": "not_implemented",
+      "caveat": "requires poll crosstabs/microdata and demographic poststratification"
+    },
+    {
+      "item": "frontend Phase 4 visibility panel",
+      "status": "updated",
+      "caveat": "shows ward-database caveats and model status"
+    }
+  ],
+  "warnings": [
+    "Ward database not available; regional swing and county-threshold diagnostics are not active.",
+    "The national polling model is still source-thin; current approved polling averages may depend on a single pollster family."
+  ],
+  "recommended_next_data_actions": [
+    "ingest official IEBC 2022 presidential results by constituency or polling station",
+    "ingest official 2022 National Assembly candidate and party results by constituency",
+    "add constituency incumbency and local candidate metadata",
+    "add KNBS demographic cells for MRP-lite",
+    "add county/region poll crosstabs where official pollsters publish them"
+  ]
+}

@@ -1,0 +1,229 @@
+[
+  {
+    "scenario_id": "polling_status_quo_fragmented",
+    "name": "Polling status quo - fragmented field",
+    "description": "Uses current candidate polling averages with no coalition transfer assumptions.",
+    "type": "candidate_polling_snapshot",
+    "coalitions": [
+      {
+        "name": "William Ruto",
+        "members": [
+          "William Ruto"
+        ],
+        "transfer_efficiency": 1.0
+      },
+      {
+        "name": "Rigathi Gachagua",
+        "members": [
+          "Rigathi Gachagua"
+        ],
+        "transfer_efficiency": 1.0
+      },
+      {
+        "name": "Kalonzo Musyoka",
+        "members": [
+          "Kalonzo Musyoka"
+        ],
+        "transfer_efficiency": 1.0
+      },
+      {
+        "name": "Fred Matiang'i",
+        "members": [
+          "Fred Matiang'i"
+        ],
+        "transfer_efficiency": 1.0
+      },
+      {
+        "name": "Edwin Sifuna",
+        "members": [
+          "Edwin Sifuna"
+        ],
+        "transfer_efficiency": 1.0
+      }
+    ],
+    "undecided_allocation": "none",
+    "disclaimer": "Descriptive polling snapshot only; not a forecast."
+  },
+  {
+    "scenario_id": "incumbent_vs_alliance_regional_swing",
+    "name": "Incumbent vs Strategic Alliance - workbook regional swing",
+    "description": "Uses Phase 4B ward-regional swing output as the main two-bloc scenario.",
+    "type": "regional_swing_bloc_scenario",
+    "coalitions": [
+      {
+        "name": "Incumbent",
+        "members": [
+          "William Ruto"
+        ],
+        "transfer_efficiency": 0.95
+      },
+      {
+        "name": "Strategic Alliance",
+        "members": [
+          "Rigathi Gachagua",
+          "Kalonzo Musyoka",
+          "Fred Matiang'i",
+          "Edwin Sifuna"
+        ],
+        "transfer_efficiency": 0.72
+      }
+    ],
+    "use_phase4b_regional_swing": true,
+    "disclaimer": "Assumption-driven regional scenario; not an official poll or forecast."
+  },
+  {
+    "scenario_id": "united_opposition_transfer_stress_test",
+    "name": "United opposition transfer stress test",
+    "description": "Aggregates opposition aspirants and tests partial transfer efficiency against the incumbent lane.",
+    "type": "coalition_transfer_sensitivity",
+    "coalitions": [
+      {
+        "name": "Incumbent lane",
+        "members": [
+          "William Ruto"
+        ],
+        "transfer_efficiency": 0.95
+      },
+      {
+        "name": "United opposition lane",
+        "members": [
+          "Kalonzo Musyoka",
+          "Fred Matiang'i",
+          "Rigathi Gachagua",
+          "Edwin Sifuna"
+        ],
+        "transfer_efficiency": 0.72
+      }
+    ],
+    "undecided_allocation": {
+      "Incumbent lane": 0.35,
+      "United opposition lane": 0.55,
+      "Other/undecided": 0.1
+    },
+    "disclaimer": "Transfer rates are assumptions and should be edited by analysts."
+  },
+  {
+    "scenario_id": "opposition_transfer_efficiency_55",
+    "name": "Opposition transfer efficiency 55%",
+    "description": "One-way sensitivity test for opposition vote-transfer cohesion.",
+    "type": "transfer_efficiency_sensitivity",
+    "coalitions": [
+      {
+        "name": "Incumbent lane",
+        "members": [
+          "William Ruto"
+        ],
+        "transfer_efficiency": 0.95
+      },
+      {
+        "name": "United opposition lane",
+        "members": [
+          "Kalonzo Musyoka",
+          "Fred Matiang'i",
+          "Rigathi Gachagua",
+          "Edwin Sifuna"
+        ],
+        "transfer_efficiency": 0.55
+      }
+    ],
+    "undecided_allocation": {
+      "Incumbent lane": 0.35,
+      "United opposition lane": 0.55,
+      "Other/undecided": 0.1
+    },
+    "disclaimer": "One-factor sensitivity only; does not prove voter-transfer behavior."
+  },
+  {
+    "scenario_id": "opposition_transfer_efficiency_65",
+    "name": "Opposition transfer efficiency 65%",
+    "description": "One-way sensitivity test for opposition vote-transfer cohesion.",
+    "type": "transfer_efficiency_sensitivity",
+    "coalitions": [
+      {
+        "name": "Incumbent lane",
+        "members": [
+          "William Ruto"
+        ],
+        "transfer_efficiency": 0.95
+      },
+      {
+        "name": "United opposition lane",
+        "members": [
+          "Kalonzo Musyoka",
+          "Fred Matiang'i",
+          "Rigathi Gachagua",
+          "Edwin Sifuna"
+        ],
+        "transfer_efficiency": 0.65
+      }
+    ],
+    "undecided_allocation": {
+      "Incumbent lane": 0.35,
+      "United opposition lane": 0.55,
+      "Other/undecided": 0.1
+    },
+    "disclaimer": "One-factor sensitivity only; does not prove voter-transfer behavior."
+  },
+  {
+    "scenario_id": "opposition_transfer_efficiency_75",
+    "name": "Opposition transfer efficiency 75%",
+    "description": "One-way sensitivity test for opposition vote-transfer cohesion.",
+    "type": "transfer_efficiency_sensitivity",
+    "coalitions": [
+      {
+        "name": "Incumbent lane",
+        "members": [
+          "William Ruto"
+        ],
+        "transfer_efficiency": 0.95
+      },
+      {
+        "name": "United opposition lane",
+        "members": [
+          "Kalonzo Musyoka",
+          "Fred Matiang'i",
+          "Rigathi Gachagua",
+          "Edwin Sifuna"
+        ],
+        "transfer_efficiency": 0.75
+      }
+    ],
+    "undecided_allocation": {
+      "Incumbent lane": 0.35,
+      "United opposition lane": 0.55,
+      "Other/undecided": 0.1
+    },
+    "disclaimer": "One-factor sensitivity only; does not prove voter-transfer behavior."
+  },
+  {
+    "scenario_id": "opposition_transfer_efficiency_85",
+    "name": "Opposition transfer efficiency 85%",
+    "description": "One-way sensitivity test for opposition vote-transfer cohesion.",
+    "type": "transfer_efficiency_sensitivity",
+    "coalitions": [
+      {
+        "name": "Incumbent lane",
+        "members": [
+          "William Ruto"
+        ],
+        "transfer_efficiency": 0.95
+      },
+      {
+        "name": "United opposition lane",
+        "members": [
+          "Kalonzo Musyoka",
+          "Fred Matiang'i",
+          "Rigathi Gachagua",
+          "Edwin Sifuna"
+        ],
+        "transfer_efficiency": 0.85
+      }
+    ],
+    "undecided_allocation": {
+      "Incumbent lane": 0.35,
+      "United opposition lane": 0.55,
+      "Other/undecided": 0.1
+    },
+    "disclaimer": "One-factor sensitivity only; does not prove voter-transfer behavior."
+  }
+]
