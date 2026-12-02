@@ -1,8 +1,8 @@
 [
   {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "window_months": 3,
-    "window_start": "2026-09-01",
+    "window_start": "2026-09-02",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "William Ruto",
@@ -12,6 +12,7 @@
     "uncertainty_margin": 3.5,
     "effective_poll_count": 1.92,
     "raw_poll_count": 2,
+    "imputed_poll_count": 0,
     "unvalidated_poll_count": 0,
     "average_scope": "model_eligible_only",
     "includes_unvalidated": false,
@@ -32,9 +33,9 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "window_months": 3,
-    "window_start": "2026-09-01",
+    "window_start": "2026-09-02",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "Edwin Sifuna",
@@ -44,6 +45,7 @@
     "uncertainty_margin": 7.89,
     "effective_poll_count": 1.92,
     "raw_poll_count": 2,
+    "imputed_poll_count": 0,
     "unvalidated_poll_count": 0,
     "average_scope": "model_eligible_only",
     "includes_unvalidated": false,
@@ -64,9 +66,9 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "window_months": 3,
-    "window_start": "2026-09-01",
+    "window_start": "2026-09-02",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "Kalonzo Musyoka",
@@ -76,6 +78,7 @@
     "uncertainty_margin": 3.5,
     "effective_poll_count": 1.92,
     "raw_poll_count": 2,
+    "imputed_poll_count": 0,
     "unvalidated_poll_count": 0,
     "average_scope": "model_eligible_only",
     "includes_unvalidated": false,
@@ -96,9 +99,9 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "window_months": 3,
-    "window_start": "2026-09-01",
+    "window_start": "2026-09-02",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "Fred Matiang'i",
@@ -108,6 +111,7 @@
     "uncertainty_margin": 3.5,
     "effective_poll_count": 1.92,
     "raw_poll_count": 2,
+    "imputed_poll_count": 0,
     "unvalidated_poll_count": 0,
     "average_scope": "model_eligible_only",
     "includes_unvalidated": false,
@@ -128,9 +132,9 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "window_months": 3,
-    "window_start": "2026-09-01",
+    "window_start": "2026-09-02",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "Rigathi Gachagua",
@@ -140,6 +144,7 @@
     "uncertainty_margin": 3.5,
     "effective_poll_count": 1.92,
     "raw_poll_count": 2,
+    "imputed_poll_count": 0,
     "unvalidated_poll_count": 0,
     "average_scope": "model_eligible_only",
     "includes_unvalidated": false,
@@ -160,9 +165,9 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "window_months": 3,
-    "window_start": "2026-09-01",
+    "window_start": "2026-09-02",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "Ndindi Nyoro",
@@ -172,6 +177,7 @@
     "uncertainty_margin": 3.5,
     "effective_poll_count": 1.92,
     "raw_poll_count": 2,
+    "imputed_poll_count": 0,
     "unvalidated_poll_count": 0,
     "average_scope": "model_eligible_only",
     "includes_unvalidated": false,
@@ -192,18 +198,19 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "window_months": 3,
-    "window_start": "2026-09-01",
+    "window_start": "2026-09-02",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "David Maraga",
-    "weighted_average": 0.3,
+    "weighted_average": 0.22,
     "lower_95": 0.0,
-    "upper_95": 8.14,
-    "uncertainty_margin": 7.84,
-    "effective_poll_count": 1.0,
+    "upper_95": 3.72,
+    "uncertainty_margin": 3.5,
+    "effective_poll_count": 1.92,
     "raw_poll_count": 1,
+    "imputed_poll_count": 1,
     "unvalidated_poll_count": 0,
     "average_scope": "model_eligible_only",
     "includes_unvalidated": false,
@@ -214,10 +221,12 @@
     "latest_poll_date": "2026-11-27",
     "latest_pollster": "Stats Kenya",
     "pollsters_in_average": [
-      "Stats Kenya"
+      "Stats Kenya",
+      "TIFA Research"
     ],
     "source_urls": [
-      "https://statskenya.co.ke/at-stats-kenya/about/who-will-win-the-2027-elections-stats-kenya-november-2026-survey/188/"
+      "https://statskenya.co.ke/at-stats-kenya/about/who-will-win-the-2027-elections-stats-kenya-november-2026-survey/188/",
+      "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA_Polls_Presidential-Race-Running-Mates-and-Political-Parties_12-Nov-2026.pdf"
     ],
     "model_status": "thin_series"
   }

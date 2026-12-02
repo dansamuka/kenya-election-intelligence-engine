@@ -3,7 +3,7 @@
     "poll_type": "popularity_rating",
     "candidate": "Rigathi Gachagua",
     "observations": 3,
-    "first_date": "2025-08-01",
+    "first_date": "2025-09-03",
     "latest_date": "2026-05-14",
     "first_value": 2.0,
     "latest_value": 19.0,
@@ -13,11 +13,11 @@
     "trend_label": "rising",
     "series": [
       {
-        "date": "2025-08-01",
+        "date": "2025-09-03",
         "value": 2.0
       },
       {
-        "date": "2025-11-01",
+        "date": "2025-11-17",
         "value": 24.0
       },
       {
@@ -30,7 +30,7 @@
     "poll_type": "popularity_rating",
     "candidate": "Kalonzo Musyoka",
     "observations": 3,
-    "first_date": "2025-08-01",
+    "first_date": "2025-09-03",
     "latest_date": "2026-05-14",
     "first_value": 24.0,
     "latest_value": 15.0,
@@ -40,11 +40,11 @@
     "trend_label": "falling",
     "series": [
       {
-        "date": "2025-08-01",
+        "date": "2025-09-03",
         "value": 24.0
       },
       {
-        "date": "2025-11-01",
+        "date": "2025-11-17",
         "value": 16.0
       },
       {
@@ -57,7 +57,7 @@
     "poll_type": "popularity_rating",
     "candidate": "William Ruto",
     "observations": 3,
-    "first_date": "2025-08-01",
+    "first_date": "2025-09-03",
     "latest_date": "2026-05-14",
     "first_value": 10.0,
     "latest_value": 19.0,
@@ -67,11 +67,11 @@
     "trend_label": "rising",
     "series": [
       {
-        "date": "2025-08-01",
+        "date": "2025-09-03",
         "value": 10.0
       },
       {
-        "date": "2025-11-01",
+        "date": "2025-11-17",
         "value": 24.0
       },
       {
@@ -84,7 +84,7 @@
     "poll_type": "popularity_rating",
     "candidate": "Edwin Sifuna",
     "observations": 3,
-    "first_date": "2025-08-01",
+    "first_date": "2025-09-03",
     "latest_date": "2026-05-14",
     "first_value": 7.0,
     "latest_value": 2.0,
@@ -94,11 +94,11 @@
     "trend_label": "falling",
     "series": [
       {
-        "date": "2025-08-01",
+        "date": "2025-09-03",
         "value": 7.0
       },
       {
-        "date": "2025-11-01",
+        "date": "2025-11-17",
         "value": 2.0
       },
       {
@@ -111,7 +111,7 @@
     "poll_type": "popularity_rating",
     "candidate": "Fred Matiang'i",
     "observations": 3,
-    "first_date": "2025-08-01",
+    "first_date": "2025-09-03",
     "latest_date": "2026-05-14",
     "first_value": 14.0,
     "latest_value": 13.0,
@@ -121,11 +121,11 @@
     "trend_label": "stable",
     "series": [
       {
-        "date": "2025-08-01",
+        "date": "2025-09-03",
         "value": 14.0
       },
       {
-        "date": "2025-11-01",
+        "date": "2025-11-17",
         "value": 10.0
       },
       {
@@ -137,22 +137,22 @@
   {
     "poll_type": "preferred_presidential_aspirant",
     "candidate": "Fred Matiang'i",
-    "observations": 7,
-    "first_date": "2025-08-01",
+    "observations": 6,
+    "first_date": "2025-09-03",
     "latest_date": "2026-08-20",
     "first_value": 19.0,
     "latest_value": 11.0,
     "change_from_first": -8.0,
     "change_from_previous": -1.0,
-    "volatility": 2.56,
+    "volatility": 2.75,
     "trend_label": "falling",
     "series": [
       {
-        "date": "2025-08-01",
+        "date": "2025-09-03",
         "value": 19.0
       },
       {
-        "date": "2025-11-01",
+        "date": "2025-11-17",
         "value": 16.0
       },
       {
@@ -160,15 +160,11 @@
         "value": 13.0
       },
       {
-        "date": "2025-12-30",
-        "value": 15.0
-      },
-      {
         "date": "2026-05-14",
         "value": 16.0
       },
       {
-        "date": "2026-07-23",
+        "date": "2026-07-13",
         "value": 12.0
       },
       {
@@ -179,23 +175,46 @@
   },
   {
     "poll_type": "preferred_presidential_aspirant",
+    "candidate": "Babu Owino",
+    "observations": 2,
+    "first_date": "2025-12-28",
+    "latest_date": "2026-07-13",
+    "first_value": 7.0,
+    "latest_value": 3.0,
+    "change_from_first": -4.0,
+    "change_from_previous": -4.0,
+    "volatility": 2.0,
+    "trend_label": "falling",
+    "series": [
+      {
+        "date": "2025-12-28",
+        "value": 7.0
+      },
+      {
+        "date": "2026-07-13",
+        "value": 3.0
+      }
+    ]
+  },
+  {
+    "poll_type": "preferred_presidential_aspirant",
     "candidate": "William Ruto",
-    "observations": 7,
-    "first_date": "2025-08-01",
+    "observations": 6,
+    "first_date": "2025-09-03",
     "latest_date": "2026-08-20",
     "first_value": 28.0,
     "latest_value": 31.0,
     "change_from_first": 3.0,
     "change_from_previous": -1.0,
-    "volatility": 2.87,
+    "volatility": 2.89,
     "trend_label": "rising",
     "series": [
       {
-        "date": "2025-08-01",
+        "date": "2025-09-03",
         "value": 28.0
       },
       {
-        "date": "2025-11-01",
+        "date": "2025-11-17",
         "value": 25.0
       },
       {
@@ -203,15 +222,11 @@
         "value": 28.0
       },
       {
-        "date": "2025-12-30",
-        "value": 25.0
-      },
-      {
         "date": "2026-05-14",
         "value": 24.0
       },
       {
-        "date": "2026-07-23",
+        "date": "2026-07-13",
         "value": 32.0
       },
       {
@@ -223,22 +238,22 @@
   {
     "poll_type": "preferred_presidential_aspirant",
     "candidate": "Rigathi Gachagua",
-    "observations": 7,
-    "first_date": "2025-08-01",
+    "observations": 6,
+    "first_date": "2025-09-03",
     "latest_date": "2026-08-20",
     "first_value": 8.0,
     "latest_value": 6.0,
     "change_from_first": -2.0,
     "change_from_previous": 2.0,
-    "volatility": 1.99,
+    "volatility": 1.46,
     "trend_label": "falling",
     "series": [
       {
-        "date": "2025-08-01",
+        "date": "2025-09-03",
         "value": 8.0
       },
       {
-        "date": "2025-11-01",
+        "date": "2025-11-17",
         "value": 8.0
       },
       {
@@ -246,15 +261,11 @@
         "value": 5.0
       },
       {
-        "date": "2025-12-30",
-        "value": 2.0
-      },
-      {
         "date": "2026-05-14",
         "value": 6.0
       },
       {
-        "date": "2026-07-23",
+        "date": "2026-07-13",
         "value": 4.0
       },
       {
@@ -266,22 +277,22 @@
   {
     "poll_type": "preferred_presidential_aspirant",
     "candidate": "Edwin Sifuna",
-    "observations": 7,
-    "first_date": "2025-08-01",
+    "observations": 6,
+    "first_date": "2025-09-03",
     "latest_date": "2026-08-20",
     "first_value": 14.0,
     "latest_value": 13.0,
     "change_from_first": -1.0,
     "change_from_previous": 1.0,
-    "volatility": 8.57,
+    "volatility": 4.57,
     "trend_label": "stable",
     "series": [
       {
-        "date": "2025-08-01",
+        "date": "2025-09-03",
         "value": 14.0
       },
       {
-        "date": "2025-11-01",
+        "date": "2025-11-17",
         "value": 10.0
       },
       {
@@ -289,15 +300,11 @@
         "value": 0.2
       },
       {
-        "date": "2025-12-30",
-        "value": 31.0
-      },
-      {
         "date": "2026-05-14",
         "value": 9.0
       },
       {
-        "date": "2026-07-23",
+        "date": "2026-07-13",
         "value": 12.0
       },
       {
@@ -309,22 +316,22 @@
   {
     "poll_type": "preferred_presidential_aspirant",
     "candidate": "Kalonzo Musyoka",
-    "observations": 7,
-    "first_date": "2025-08-01",
+    "observations": 6,
+    "first_date": "2025-09-03",
     "latest_date": "2026-08-20",
     "first_value": 21.0,
     "latest_value": 22.0,
     "change_from_first": 1.0,
-    "change_from_previous": 18.0,
-    "volatility": 5.88,
+    "change_from_previous": 9.0,
+    "volatility": 3.77,
     "trend_label": "stable",
     "series": [
       {
-        "date": "2025-08-01",
+        "date": "2025-09-03",
         "value": 21.0
       },
       {
-        "date": "2025-11-01",
+        "date": "2025-11-17",
         "value": 18.0
       },
       {
@@ -332,16 +339,12 @@
         "value": 12.0
       },
       {
-        "date": "2025-12-30",
-        "value": 13.0
-      },
-      {
         "date": "2026-05-14",
         "value": 19.0
       },
       {
-        "date": "2026-07-23",
-        "value": 4.0
+        "date": "2026-07-13",
+        "value": 13.0
       },
       {
         "date": "2026-08-20",
@@ -352,14 +355,14 @@
   {
     "poll_type": "preferred_presidential_aspirant",
     "candidate": "Martha Karua",
-    "observations": 3,
+    "observations": 2,
     "first_date": "2025-12-28",
-    "latest_date": "2026-07-23",
+    "latest_date": "2026-07-13",
     "first_value": 2.0,
     "latest_value": 1.0,
     "change_from_first": -1.0,
     "change_from_previous": -1.0,
-    "volatility": 0.47,
+    "volatility": 0.5,
     "trend_label": "stable",
     "series": [
       {
@@ -367,40 +370,17 @@
         "value": 2.0
       },
       {
-        "date": "2025-12-30",
-        "value": 2.0
-      },
-      {
-        "date": "2026-07-23",
+        "date": "2026-07-13",
         "value": 1.0
       }
     ]
   },
   {
     "poll_type": "preferred_presidential_aspirant",
-    "candidate": "Babu Owino",
-    "observations": 1,
-    "first_date": "2025-12-28",
-    "latest_date": "2025-12-28",
-    "first_value": 7.0,
-    "latest_value": 7.0,
-    "change_from_first": 0.0,
-    "change_from_previous": null,
-    "volatility": 0.0,
-    "trend_label": "stable",
-    "series": [
-      {
-        "date": "2025-12-28",
-        "value": 7.0
-      }
-    ]
-  },
-  {
-    "poll_type": "preferred_presidential_aspirant",
     "candidate": "David Maraga",
-    "observations": 3,
+    "observations": 2,
     "first_date": "2025-12-28",
-    "latest_date": "2026-07-23",
+    "latest_date": "2026-07-13",
     "first_value": 2.0,
     "latest_value": 2.0,
     "change_from_first": 0.0,
@@ -413,31 +393,8 @@
         "value": 2.0
       },
       {
-        "date": "2025-12-30",
+        "date": "2026-07-13",
         "value": 2.0
-      },
-      {
-        "date": "2026-07-23",
-        "value": 2.0
-      }
-    ]
-  },
-  {
-    "poll_type": "preferred_presidential_aspirant",
-    "candidate": "Ndindi Nyoro",
-    "observations": 1,
-    "first_date": "2026-07-23",
-    "latest_date": "2026-07-23",
-    "first_value": 5.0,
-    "latest_value": 5.0,
-    "change_from_first": 0.0,
-    "change_from_previous": null,
-    "volatility": 0.0,
-    "trend_label": "stable",
-    "series": [
-      {
-        "date": "2026-07-23",
-        "value": 5.0
       }
     ]
   },

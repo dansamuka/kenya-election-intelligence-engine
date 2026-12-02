@@ -1,8 +1,8 @@
 [
   {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "window_months": 3,
-    "window_start": "2026-09-01",
+    "window_start": "2026-09-02",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "William Ruto",
@@ -12,6 +12,7 @@
     "uncertainty_margin": 4.76,
     "effective_poll_count": 6.41,
     "raw_poll_count": 7,
+    "imputed_poll_count": 0,
     "unvalidated_poll_count": 5,
     "average_scope": "all_published",
     "includes_unvalidated": true,
@@ -42,9 +43,9 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "window_months": 3,
-    "window_start": "2026-09-01",
+    "window_start": "2026-09-02",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "Edwin Sifuna",
@@ -54,6 +55,7 @@
     "uncertainty_margin": 4.62,
     "effective_poll_count": 6.41,
     "raw_poll_count": 7,
+    "imputed_poll_count": 0,
     "unvalidated_poll_count": 5,
     "average_scope": "all_published",
     "includes_unvalidated": true,
@@ -84,9 +86,9 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "window_months": 3,
-    "window_start": "2026-09-01",
+    "window_start": "2026-09-02",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "Kalonzo Musyoka",
@@ -96,6 +98,7 @@
     "uncertainty_margin": 4.89,
     "effective_poll_count": 6.41,
     "raw_poll_count": 7,
+    "imputed_poll_count": 0,
     "unvalidated_poll_count": 5,
     "average_scope": "all_published",
     "includes_unvalidated": true,
@@ -126,9 +129,9 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "window_months": 3,
-    "window_start": "2026-09-01",
+    "window_start": "2026-09-02",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "Fred Matiang'i",
@@ -138,6 +141,7 @@
     "uncertainty_margin": 3.5,
     "effective_poll_count": 6.41,
     "raw_poll_count": 7,
+    "imputed_poll_count": 0,
     "unvalidated_poll_count": 5,
     "average_scope": "all_published",
     "includes_unvalidated": true,
@@ -168,9 +172,9 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "window_months": 3,
-    "window_start": "2026-09-01",
+    "window_start": "2026-09-02",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "Rigathi Gachagua",
@@ -180,6 +184,7 @@
     "uncertainty_margin": 3.5,
     "effective_poll_count": 6.41,
     "raw_poll_count": 7,
+    "imputed_poll_count": 0,
     "unvalidated_poll_count": 5,
     "average_scope": "all_published",
     "includes_unvalidated": true,
@@ -210,19 +215,20 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "window_months": 3,
-    "window_start": "2026-09-01",
+    "window_start": "2026-09-02",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "Ndindi Nyoro",
-    "weighted_average": 2.28,
+    "weighted_average": 1.75,
     "lower_95": 0.0,
-    "upper_95": 5.78,
+    "upper_95": 5.25,
     "uncertainty_margin": 3.5,
-    "effective_poll_count": 4.58,
+    "effective_poll_count": 6.41,
     "raw_poll_count": 5,
-    "unvalidated_poll_count": 3,
+    "imputed_poll_count": 2,
+    "unvalidated_poll_count": 5,
     "average_scope": "all_published",
     "includes_unvalidated": true,
     "source_poll_types": [
@@ -234,12 +240,16 @@
     "pollsters_in_average": [
       "Infotrak Research",
       "Mizani Africa",
+      "Politrack Africa",
+      "Research 8020",
       "Stats Kenya",
       "Swiss Poll International",
       "TIFA Research"
     ],
     "source_urls": [
       "https://capitalfm.africa/mizani-poll-ruto-leads-kalonzo-sifuna-in-presidential-preference-survey/",
+      "https://capitalfm.africa/ruto-leads-2027-presidential-race-with-45-1-politrack-africa-poll/",
+      "https://github.com/dansamuka/kenya-election-intelligence-engine/blob/main/data/manual_sources/research_8020_2026-10-24_presidential_preference.json",
       "https://ntvkenya.co.ke/news/infotrak-poll-ruto-leads-with-sifuna-second/",
       "https://statskenya.co.ke/at-stats-kenya/about/who-will-win-the-2027-elections-stats-kenya-november-2026-survey/188/",
       "https://touchlinenews.com/ruto-leads-2027-presidential-race-at-40-2-as-kalonzo-and-sifuna-trail-swisspoll-survey-shows/",
@@ -248,49 +258,20 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "window_months": 3,
-    "window_start": "2026-09-01",
-    "window_date_basis": "poll_record_date",
-    "poll_type": "presidential_horse_race",
-    "candidate": "George Wajackoyah",
-    "weighted_average": 1.1,
-    "lower_95": 0.0,
-    "upper_95": 8.94,
-    "uncertainty_margin": 7.84,
-    "effective_poll_count": 1.0,
-    "raw_poll_count": 1,
-    "unvalidated_poll_count": 1,
-    "average_scope": "all_published",
-    "includes_unvalidated": true,
-    "source_poll_types": [
-      "preferred_presidential_candidate"
-    ],
-    "latest_poll_value": 1.1,
-    "latest_poll_date": "2026-10-01",
-    "latest_pollster": "Politrack Africa",
-    "pollsters_in_average": [
-      "Politrack Africa"
-    ],
-    "source_urls": [
-      "https://capitalfm.africa/ruto-leads-2027-presidential-race-with-45-1-politrack-africa-poll/"
-    ],
-    "model_status": "thin_series"
-  },
-  {
-    "as_of": "2026-12-01",
-    "window_months": 3,
-    "window_start": "2026-09-01",
+    "window_start": "2026-09-02",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "Martha Karua",
-    "weighted_average": 0.8,
+    "weighted_average": 0.41,
     "lower_95": 0.0,
-    "upper_95": 4.3,
+    "upper_95": 3.91,
     "uncertainty_margin": 3.5,
-    "effective_poll_count": 2.62,
+    "effective_poll_count": 6.41,
     "raw_poll_count": 3,
-    "unvalidated_poll_count": 3,
+    "imputed_poll_count": 4,
+    "unvalidated_poll_count": 5,
     "average_scope": "all_published",
     "includes_unvalidated": true,
     "source_poll_types": [
@@ -302,29 +283,38 @@
     "pollsters_in_average": [
       "Infotrak Research",
       "Mizani Africa",
-      "Politrack Africa"
+      "Politrack Africa",
+      "Research 8020",
+      "Stats Kenya",
+      "Swiss Poll International",
+      "TIFA Research"
     ],
     "source_urls": [
       "https://capitalfm.africa/mizani-poll-ruto-leads-kalonzo-sifuna-in-presidential-preference-survey/",
       "https://capitalfm.africa/ruto-leads-2027-presidential-race-with-45-1-politrack-africa-poll/",
-      "https://ntvkenya.co.ke/news/infotrak-poll-ruto-leads-with-sifuna-second/"
+      "https://github.com/dansamuka/kenya-election-intelligence-engine/blob/main/data/manual_sources/research_8020_2026-10-24_presidential_preference.json",
+      "https://ntvkenya.co.ke/news/infotrak-poll-ruto-leads-with-sifuna-second/",
+      "https://statskenya.co.ke/at-stats-kenya/about/who-will-win-the-2027-elections-stats-kenya-november-2026-survey/188/",
+      "https://touchlinenews.com/ruto-leads-2027-presidential-race-at-40-2-as-kalonzo-and-sifuna-trail-swisspoll-survey-shows/",
+      "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA_Polls_Presidential-Race-Running-Mates-and-Political-Parties_12-Nov-2026.pdf"
     ],
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "window_months": 3,
-    "window_start": "2026-09-01",
+    "window_start": "2026-09-02",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "David Maraga",
-    "weighted_average": 0.54,
+    "weighted_average": 0.36,
     "lower_95": 0.0,
-    "upper_95": 4.04,
+    "upper_95": 3.86,
     "uncertainty_margin": 3.5,
-    "effective_poll_count": 3.57,
+    "effective_poll_count": 6.41,
     "raw_poll_count": 4,
-    "unvalidated_poll_count": 3,
+    "imputed_poll_count": 3,
+    "unvalidated_poll_count": 5,
     "average_scope": "all_published",
     "includes_unvalidated": true,
     "source_poll_types": [
@@ -337,30 +327,80 @@
       "Infotrak Research",
       "Mizani Africa",
       "Politrack Africa",
-      "Stats Kenya"
+      "Research 8020",
+      "Stats Kenya",
+      "Swiss Poll International",
+      "TIFA Research"
     ],
     "source_urls": [
       "https://capitalfm.africa/mizani-poll-ruto-leads-kalonzo-sifuna-in-presidential-preference-survey/",
       "https://capitalfm.africa/ruto-leads-2027-presidential-race-with-45-1-politrack-africa-poll/",
+      "https://github.com/dansamuka/kenya-election-intelligence-engine/blob/main/data/manual_sources/research_8020_2026-10-24_presidential_preference.json",
       "https://ntvkenya.co.ke/news/infotrak-poll-ruto-leads-with-sifuna-second/",
-      "https://statskenya.co.ke/at-stats-kenya/about/who-will-win-the-2027-elections-stats-kenya-november-2026-survey/188/"
+      "https://statskenya.co.ke/at-stats-kenya/about/who-will-win-the-2027-elections-stats-kenya-november-2026-survey/188/",
+      "https://touchlinenews.com/ruto-leads-2027-presidential-race-at-40-2-as-kalonzo-and-sifuna-trail-swisspoll-survey-shows/",
+      "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA_Polls_Presidential-Race-Running-Mates-and-Political-Parties_12-Nov-2026.pdf"
     ],
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "window_months": 3,
-    "window_start": "2026-09-01",
+    "window_start": "2026-09-02",
+    "window_date_basis": "poll_record_date",
+    "poll_type": "presidential_horse_race",
+    "candidate": "George Wajackoyah",
+    "weighted_average": 0.22,
+    "lower_95": 0.0,
+    "upper_95": 3.72,
+    "uncertainty_margin": 3.5,
+    "effective_poll_count": 6.41,
+    "raw_poll_count": 1,
+    "imputed_poll_count": 6,
+    "unvalidated_poll_count": 5,
+    "average_scope": "all_published",
+    "includes_unvalidated": true,
+    "source_poll_types": [
+      "preferred_presidential_candidate"
+    ],
+    "latest_poll_value": 1.1,
+    "latest_poll_date": "2026-10-01",
+    "latest_pollster": "Politrack Africa",
+    "pollsters_in_average": [
+      "Infotrak Research",
+      "Mizani Africa",
+      "Politrack Africa",
+      "Research 8020",
+      "Stats Kenya",
+      "Swiss Poll International",
+      "TIFA Research"
+    ],
+    "source_urls": [
+      "https://capitalfm.africa/mizani-poll-ruto-leads-kalonzo-sifuna-in-presidential-preference-survey/",
+      "https://capitalfm.africa/ruto-leads-2027-presidential-race-with-45-1-politrack-africa-poll/",
+      "https://github.com/dansamuka/kenya-election-intelligence-engine/blob/main/data/manual_sources/research_8020_2026-10-24_presidential_preference.json",
+      "https://ntvkenya.co.ke/news/infotrak-poll-ruto-leads-with-sifuna-second/",
+      "https://statskenya.co.ke/at-stats-kenya/about/who-will-win-the-2027-elections-stats-kenya-november-2026-survey/188/",
+      "https://touchlinenews.com/ruto-leads-2027-presidential-race-at-40-2-as-kalonzo-and-sifuna-trail-swisspoll-survey-shows/",
+      "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA_Polls_Presidential-Race-Running-Mates-and-Political-Parties_12-Nov-2026.pdf"
+    ],
+    "model_status": "thin_series"
+  },
+  {
+    "as_of": "2026-12-02",
+    "window_months": 3,
+    "window_start": "2026-09-02",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "James Orengo",
-    "weighted_average": 0.4,
+    "weighted_average": 0.13,
     "lower_95": 0.0,
-    "upper_95": 8.24,
-    "uncertainty_margin": 7.84,
-    "effective_poll_count": 1.0,
+    "upper_95": 3.63,
+    "uncertainty_margin": 3.5,
+    "effective_poll_count": 6.41,
     "raw_poll_count": 1,
-    "unvalidated_poll_count": 1,
+    "imputed_poll_count": 6,
+    "unvalidated_poll_count": 5,
     "average_scope": "all_published",
     "includes_unvalidated": true,
     "source_poll_types": [
@@ -370,27 +410,40 @@
     "latest_poll_date": "2026-10-01",
     "latest_pollster": "Politrack Africa",
     "pollsters_in_average": [
-      "Politrack Africa"
+      "Infotrak Research",
+      "Mizani Africa",
+      "Politrack Africa",
+      "Research 8020",
+      "Stats Kenya",
+      "Swiss Poll International",
+      "TIFA Research"
     ],
     "source_urls": [
-      "https://capitalfm.africa/ruto-leads-2027-presidential-race-with-45-1-politrack-africa-poll/"
+      "https://capitalfm.africa/mizani-poll-ruto-leads-kalonzo-sifuna-in-presidential-preference-survey/",
+      "https://capitalfm.africa/ruto-leads-2027-presidential-race-with-45-1-politrack-africa-poll/",
+      "https://github.com/dansamuka/kenya-election-intelligence-engine/blob/main/data/manual_sources/research_8020_2026-10-24_presidential_preference.json",
+      "https://ntvkenya.co.ke/news/infotrak-poll-ruto-leads-with-sifuna-second/",
+      "https://statskenya.co.ke/at-stats-kenya/about/who-will-win-the-2027-elections-stats-kenya-november-2026-survey/188/",
+      "https://touchlinenews.com/ruto-leads-2027-presidential-race-at-40-2-as-kalonzo-and-sifuna-trail-swisspoll-survey-shows/",
+      "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA_Polls_Presidential-Race-Running-Mates-and-Political-Parties_12-Nov-2026.pdf"
     ],
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "window_months": 3,
-    "window_start": "2026-09-01",
+    "window_start": "2026-09-02",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "Jimi Wanjigi",
-    "weighted_average": 0.3,
+    "weighted_average": 0.12,
     "lower_95": 0.0,
-    "upper_95": 8.14,
-    "uncertainty_margin": 7.84,
-    "effective_poll_count": 1.0,
+    "upper_95": 3.62,
+    "uncertainty_margin": 3.5,
+    "effective_poll_count": 6.41,
     "raw_poll_count": 1,
-    "unvalidated_poll_count": 1,
+    "imputed_poll_count": 6,
+    "unvalidated_poll_count": 5,
     "average_scope": "all_published",
     "includes_unvalidated": true,
     "source_poll_types": [
@@ -400,10 +453,22 @@
     "latest_poll_date": "2026-10-01",
     "latest_pollster": "Politrack Africa",
     "pollsters_in_average": [
-      "Politrack Africa"
+      "Infotrak Research",
+      "Mizani Africa",
+      "Politrack Africa",
+      "Research 8020",
+      "Stats Kenya",
+      "Swiss Poll International",
+      "TIFA Research"
     ],
     "source_urls": [
-      "https://capitalfm.africa/ruto-leads-2027-presidential-race-with-45-1-politrack-africa-poll/"
+      "https://capitalfm.africa/mizani-poll-ruto-leads-kalonzo-sifuna-in-presidential-preference-survey/",
+      "https://capitalfm.africa/ruto-leads-2027-presidential-race-with-45-1-politrack-africa-poll/",
+      "https://github.com/dansamuka/kenya-election-intelligence-engine/blob/main/data/manual_sources/research_8020_2026-10-24_presidential_preference.json",
+      "https://ntvkenya.co.ke/news/infotrak-poll-ruto-leads-with-sifuna-second/",
+      "https://statskenya.co.ke/at-stats-kenya/about/who-will-win-the-2027-elections-stats-kenya-november-2026-survey/188/",
+      "https://touchlinenews.com/ruto-leads-2027-presidential-race-at-40-2-as-kalonzo-and-sifuna-trail-swisspoll-survey-shows/",
+      "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA_Polls_Presidential-Race-Running-Mates-and-Political-Parties_12-Nov-2026.pdf"
     ],
     "model_status": "thin_series"
   }
