@@ -1,7 +1,7 @@
 {
   "model_version": "phase4b-national-presidential-threshold",
-  "generated_at": "2026-12-01T12:32:06+00:00",
-  "as_of": "2026-12-01",
+  "generated_at": "2026-12-02T15:08:40+00:00",
+  "as_of": "2026-12-02",
   "poll_type_basis": "presidential_horse_race",
   "status": "descriptive_threshold_model",
   "important_caveat": "This is not a forecast. It is a national polling-average threshold diagnostic. County-level constitutional threshold and runoff outcomes require local estimates and turnout modeling.",
@@ -74,17 +74,18 @@
     },
     {
       "candidate": "David Maraga",
-      "weighted_average": 0.3,
+      "weighted_average": 0.22,
       "lower_95": 0.0,
-      "upper_95": 8.14,
+      "upper_95": 3.72,
       "raw_poll_count": 1,
       "pollsters_in_average": [
-        "Stats Kenya"
+        "Stats Kenya",
+        "TIFA Research"
       ]
     }
   ],
-  "known_candidate_total": 74.67,
-  "residual_other_undecided_unmodeled": 25.33,
+  "known_candidate_total": 74.59,
+  "residual_other_undecided_unmodeled": 25.41,
   "leader": {
     "candidate": "William Ruto",
     "weighted_average": 29.56,

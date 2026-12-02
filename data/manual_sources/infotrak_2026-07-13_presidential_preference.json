@@ -1,0 +1,57 @@
+{
+  "evidence_id": "infotrak-2026-07-13-national-presidential-preference",
+  "records": [
+    {
+      "date": "2026-07-13",
+      "release_date": "2026-07-13",
+      "fieldwork_dates": "22–26 June 2026",
+      "pollster": "Infotrak Research",
+      "poll_type": "preferred_presidential_aspirant",
+      "question_text": null,
+      "geography": "Kenya",
+      "sample_size": 3000,
+      "figures": {
+        "William Ruto": 32,
+        "Kalonzo Musyoka": 13,
+        "Edwin Sifuna": 12,
+        "Fred Matiang'i": 12,
+        "Rigathi Gachagua": 4,
+        "Babu Owino": 3,
+        "David Maraga": 2,
+        "Martha Karua": 1
+      },
+      "response_categories": {
+        "Other candidates": 1,
+        "Undecided": 18,
+        "No response": 3
+      },
+      "source_title": "Infotrak Voice of the People Poll, July 2026 (released 13 July 2026)",
+      "source_url": "https://www.infotrakresearch.com/2743-2/",
+      "corroborating_sources": [
+        "https://the-star.co.ke/news/infographics/2026-07-14-popularity-of-presidential-aspirants-as-per-infotrak-survey",
+        "https://peopledaily.digital/inside-politics/infotrak-poll-ruto-leads-2027-presidential-race-as-sifuna-surges-to-third/amp",
+        "https://nation.africa/kenya/news/politics/poll-ruto-is-leading-presidential-hopeful--5525470",
+        "https://thekenyatimes.com/breaking-news/ruto-tops-july-2026-infotrak-poll-with-32-as-opposition-leaders-split-support/",
+        "https://allafrica.com/stories/202607130487.html"
+      ],
+      "extraction_status": "MANUALLY_VERIFIED_EXTERNAL",
+      "extraction_confidence": null,
+      "model_eligible": true,
+      "methodology_status": "SECONDARY_REPORTING_CORROBORATED",
+      "reported_margin_of_error_pct": 1.79,
+      "reported_confidence_level_pct": 95,
+      "methodology": {
+        "fieldwork_start": "2026-06-22",
+        "fieldwork_end": "2026-06-26",
+        "sample_size": 3000,
+        "survey_population": "Kenyan adults aged 18 and above",
+        "geographical_coverage": "All 47 counties (as reported)",
+        "survey_mode": "Telephone and face-to-face interviews (as reported)",
+        "reported_margin_of_error_percentage_points": 1.79,
+        "reported_confidence_level_percent": 95,
+        "disclosure_note": "Methodology transcribed from press reporting of the 13 July 2026 release; the original report and questionnaire have not been directly reviewed."
+      },
+      "notes": "Supersedes the automated extraction of the same page, which read Kalonzo Musyoka as 4% (published 13%), added Ndindi Nyoro at 5% (not in the published list), left out Babu Owino (3%), dated the poll 23 July and recorded fieldwork as '22'. Figures as published: Ruto 32, Kalonzo 13, Sifuna 12, Matiang'i 12, Gachagua 4, Babu Owino 3, Maraga 2, Karua 1, other candidates 1, prefer not to say 3, undecided 18 (People Daily, The Star, Nation). Date is the release date, distinct from the June fieldwork."
+    }
+  ]
+}

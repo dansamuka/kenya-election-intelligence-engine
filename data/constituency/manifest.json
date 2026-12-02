@@ -1,6 +1,6 @@
 {
   "phase": "Phase 4B - constituency, regional swing and seat modeling",
-  "generated_at": "2026-12-01T12:32:06+00:00",
+  "generated_at": "2026-12-02T15:08:40+00:00",
   "files": [
     "data/constituency/national_presidential_model.json",
     "data/constituency/county_threshold_model.json",

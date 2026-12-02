@@ -336,10 +336,15 @@ def dedupe_poll_records(records: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
     a nonzero confidence -- including a wrong one. Among records of the same
     verification tier, the higher-confidence record wins as before.
     """
-    STATUS_RANK = {"MANUALLY_VERIFIED": 2, "AUTO_ACCEPTED": 1}
+    def status_rank(status: Any) -> int:
+        # Every manual review tier (MANUALLY_VERIFIED, MANUALLY_VERIFIED_EXTERNAL, ...)
+        # outranks automated extraction; an exact-key lookup ranked the external
+        # tier at 0, below AUTO_ACCEPTED.
+        status = str(status or "")
+        return 2 if status.startswith("MANUALLY_VERIFIED") else 1 if status == "AUTO_ACCEPTED" else 0
 
     def record_rank(record: Dict[str, Any]) -> Tuple[int, float]:
-        status_score = STATUS_RANK.get(record.get("extraction_status"), 0)
+        status_score = status_rank(record.get("extraction_status"))
         confidence = float(record.get("extraction_confidence") or 0)
         return (status_score, confidence)
 

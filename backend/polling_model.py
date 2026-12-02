@@ -175,11 +175,33 @@ def effective_sample_count(weights: List[float]) -> float:
     return (total * total) / squared
 
 
+def is_national(record: Dict[str, Any]) -> bool:
+    """National averages take national polls only; a regional survey (for example
+    Infotrak's Western Kenya "Mulembe Nation" poll) is not a national observation.
+    Records without a geography are treated as national, as before."""
+    return str(record.get("geography") or "Kenya").strip().lower().startswith("kenya")
+
+
+def other_candidates_share(record: Dict[str, Any]) -> float:
+    """The poll's published share for candidates it does not name (0 if none)."""
+    categories = record.get("response_categories") or {}
+    for label in ("Other candidates", "Others", "Other"):
+        try:
+            value = float(categories.get(label))
+        except (TypeError, ValueError):
+            continue
+        if 0 <= value <= 100:
+            return value
+    return 0.0
+
+
 def normalize_poll_record(
     record: Dict[str, Any],
     include_unvalidated: bool = False,
 ) -> Optional[Dict[str, Any]]:
     if record.get("model_eligible") is False and not include_unvalidated:
+        return None
+    if not is_national(record):
         return None
     date = parse_date(record.get("date"))
     figures = record.get("figures") or {}
@@ -196,7 +218,16 @@ def normalize_poll_record(
         "source_title": record.get("source_title"),
         "model_eligible": record.get("model_eligible") is not False,
         "figures": figures,
+        "other_share": other_candidates_share(record),
     }
+
+
+def _as_share(value: Any) -> Optional[float]:
+    try:
+        number = float(value)
+    except (TypeError, ValueError):
+        return None
+    return number if 0 <= number <= 100 else None
 
 
 def average_group(poll_type: str) -> Optional[str]:
@@ -261,6 +292,14 @@ def build_polling_average(
         if item and item["date"].date() <= as_of.date()
         and (window_start is None or item["date"].date() >= window_start.date())
     ]
+    # Every name any national poll of the group has published, whatever the window
+    # or view: a poll's "other candidates" figure is shared among all of them that it
+    # does not list, so the share given to an omitted name does not depend on the window.
+    universe: Dict[str, set] = defaultdict(set)
+    for item in (normalize_poll_record(record, include_unvalidated=True) for record in polls):
+        group = average_group(item["poll_type"]) if item else None
+        if group is not None:
+            universe[group].update(name for name, value in item["figures"].items() if _as_share(value) is not None)
     if not normalized:
         return []
 
@@ -284,18 +323,27 @@ def build_polling_average(
             for candidate in item["figures"].keys()
         })
 
+        # In a vote-intention question a name the poll does not list is not missing
+        # data: that candidate is among the poll's "other candidates". Count it at an
+        # equal share of that figure (zero where the poll reports none), so a name
+        # listed in one poll is not averaged as if every other poll agreed with it.
+        impute = poll_group == "presidential_horse_race"
+        names_all = universe[poll_group] | set(candidates)
+        listed = [
+            {name for name, value in item["figures"].items() if _as_share(value) is not None}
+            for item in group_records
+        ]
+
         for candidate in candidates:
             observations = []
-            for record in group_records:
-                raw_value = record["figures"].get(candidate)
-                if raw_value is None:
-                    continue
-                try:
-                    value = float(raw_value)
-                except (TypeError, ValueError):
-                    continue
-                if not 0 <= value <= 100:
-                    continue
+            imputed_count = 0
+            for record, names in zip(group_records, listed):
+                value = _as_share(record["figures"].get(candidate))
+                if value is None:
+                    if not impute:
+                        continue
+                    value = record.get("other_share", 0.0) / max(1, len(names_all - names))
+                    imputed_count += 1
 
                 weight = (
                     recency_weight(record["date"], as_of)
@@ -306,7 +354,7 @@ def build_polling_average(
                 )
                 observations.append((value, weight, record))
 
-            if not observations:
+            if len(observations) == imputed_count:
                 continue
 
             value_weight_pairs = [(value, weight) for value, weight, _ in observations]
@@ -320,8 +368,9 @@ def build_polling_average(
             empirical_sd = math.sqrt(variance) if variance is not None else 4.0
             uncertainty = max(3.5, 1.96 * empirical_sd / math.sqrt(max(1.0, eff_n)))
 
+            # the latest figure the candidate was actually published at
             latest_value, _, latest_record = max(
-                observations,
+                (item for item in observations if _as_share(item[2]["figures"].get(candidate)) is not None),
                 key=lambda item: item[2]["date"],
             )
             unvalidated_count = sum(
@@ -342,7 +391,8 @@ def build_polling_average(
                 "upper_95": round(min(100.0, average + uncertainty), 2),
                 "uncertainty_margin": round(uncertainty, 2),
                 "effective_poll_count": round(eff_n, 2),
-                "raw_poll_count": len(observations),
+                "raw_poll_count": len(observations) - imputed_count,
+                "imputed_poll_count": imputed_count,
                 "unvalidated_poll_count": unvalidated_count,
                 "average_scope": (
                     "all_published"
@@ -366,7 +416,7 @@ def build_polling_average(
                 }),
                 "model_status": (
                     "thin_series"
-                    if len(observations) < DEFAULT_MIN_EFFECTIVE_POLLS
+                    if len(observations) - imputed_count < DEFAULT_MIN_EFFECTIVE_POLLS
                     else "usable_with_caution"
                 ),
             })

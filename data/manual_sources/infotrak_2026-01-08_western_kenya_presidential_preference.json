@@ -1,0 +1,30 @@
+{
+  "evidence_id": "infotrak-2026-01-08-western-kenya-presidential-preference",
+  "records": [
+    {
+      "date": "2026-01-08",
+      "release_date": "2026-01-08",
+      "fieldwork_dates": "29 December 2025",
+      "pollster": "Infotrak Research",
+      "poll_type": "preferred_presidential_aspirant",
+      "question_text": null,
+      "geography": "Western Kenya (Kakamega, Vihiga, Bungoma, Busia and Trans Nzoia)",
+      "sample_size": 600,
+      "figures": {
+        "William Ruto": 25
+      },
+      "source_title": "Infotrak Mulembe Nation Poll (Western Kenya), released 8 January 2026",
+      "source_url": "https://www.infotrakresearch.com/mulembe-nation-poll-2025/",
+      "corroborating_sources": [
+        "https://standardmedia.co.ke/business/amp/politics/article/2001538104/why-natembeya-is-the-most-influential-western-region-leader",
+        "https://mwakilishi.com/amp/node/373235",
+        "https://www.kenyans.co.ke/news/119660-infotrak-report-reveals-odms-dominance-western-kenya"
+      ],
+      "extraction_status": "MANUALLY_VERIFIED_EXTERNAL",
+      "extraction_confidence": null,
+      "model_eligible": false,
+      "methodology_status": "REGIONAL_POLL_NOT_A_NATIONAL_OBSERVATION",
+      "notes": "A regional survey of five Western counties (n=600, 29 December 2025), not a national poll. The automated extraction recorded it as national ('Kenya'), so it entered the national averages, and took Edwin Sifuna's 31% from the separate 'most influential leader in the region' question. Reporting confirms only Ruto's lead at 25% on presidential preference, so only that figure is kept. Excluded from national averages by geography."
+    }
+  ]
+}

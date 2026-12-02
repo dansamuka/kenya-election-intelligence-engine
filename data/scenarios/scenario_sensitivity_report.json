@@ -1,6 +1,6 @@
 {
   "model_version": "phase5-scenario-sensitivity-report",
-  "generated_at": "2026-12-01T12:32:06+00:00",
+  "generated_at": "2026-12-02T15:08:41+00:00",
   "status": "complete_as_scenario_diagnostic",
   "scenario_count": 7,
   "ranked_scenarios": [
@@ -8,31 +8,31 @@
       "scenario_id": "opposition_transfer_efficiency_85",
       "name": "Opposition transfer efficiency 85%",
       "leader_proxy": "United opposition lane",
-      "leader_share_proxy": 51.03,
+      "leader_share_proxy": 51.08,
       "runoff_status_proxy": "first_round_possible_on_scenario_inputs",
-      "runoff_probability_proxy": 0.407
+      "runoff_probability_proxy": 0.404
     },
     {
       "scenario_id": "opposition_transfer_efficiency_75",
       "name": "Opposition transfer efficiency 75%",
       "leader_proxy": "United opposition lane",
-      "leader_share_proxy": 46.67,
+      "leader_share_proxy": 46.71,
       "runoff_status_proxy": "runoff_likely_on_scenario_inputs",
-      "runoff_probability_proxy": 0.794
+      "runoff_probability_proxy": 0.792
     },
     {
       "scenario_id": "united_opposition_transfer_stress_test",
       "name": "United opposition transfer stress test",
       "leader_proxy": "United opposition lane",
-      "leader_share_proxy": 45.36,
+      "leader_share_proxy": 45.4,
       "runoff_status_proxy": "runoff_likely_on_scenario_inputs",
-      "runoff_probability_proxy": 0.87
+      "runoff_probability_proxy": 0.867
     },
     {
       "scenario_id": "opposition_transfer_efficiency_65",
       "name": "Opposition transfer efficiency 65%",
       "leader_proxy": "United opposition lane",
-      "leader_share_proxy": 42.3,
+      "leader_share_proxy": 42.35,
       "runoff_status_proxy": "runoff_likely_on_scenario_inputs",
       "runoff_probability_proxy": 0.969
     },
@@ -40,7 +40,7 @@
       "scenario_id": "opposition_transfer_efficiency_55",
       "name": "Opposition transfer efficiency 55%",
       "leader_proxy": "United opposition lane",
-      "leader_share_proxy": 37.94,
+      "leader_share_proxy": 37.98,
       "runoff_status_proxy": "runoff_likely_on_scenario_inputs",
       "runoff_probability_proxy": 0.997
     },
@@ -48,7 +48,7 @@
       "scenario_id": "incumbent_vs_alliance_regional_swing",
       "name": "Incumbent vs Strategic Alliance - workbook regional swing",
       "leader_proxy": "Strategic Alliance",
-      "leader_share_proxy": 32.48,
+      "leader_share_proxy": 32.42,
       "runoff_status_proxy": "runoff_likely_on_scenario_inputs",
       "runoff_probability_proxy": 1.0
     },

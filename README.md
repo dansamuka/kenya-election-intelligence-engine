@@ -424,3 +424,37 @@ On 1 December 2026 the inclusive cutoff is 1 September 2026. Recency, sample and
 pollster weighting still apply within this window. Both polling universes have
 separate full-history comparisons; historical charts retain the entire ledger.
 The engine refreshes the cutoff daily at midnight Nairobi time.
+
+## Poll ledger review: 2 December 2026
+
+Corrections found while reviewing VoteWatch, which synchronizes from this ledger:
+
+- **Infotrak, released 13 July 2026** (fieldwork 22–26 June, n=3,000). The
+  automated extraction of the release page read Kalonzo Musyoka as 4% (published
+  13%), added Ndindi Nyoro at 5% (not in the published list), left out Babu Owino
+  (3%), dated the poll 23 July and recorded fieldwork as "22". A reviewed record in
+  `data/manual_sources/infotrak_2026-07-13_presidential_preference.json` now
+  supersedes it: Ruto 32, Kalonzo 13, Sifuna 12, Matiang'i 12, Gachagua 4, Babu
+  Owino 3, Maraga 2, Karua 1, other candidates 1, prefer not to say 3, undecided 18.
+- **Infotrak "Mulembe Nation" poll** (29 December 2025, n=600) is a survey of five
+  Western counties, not a national poll, and its 31% for Sifuna came from a
+  separate "most influential leader" question. It is now recorded as regional
+  (`infotrak_2026-01-08_western_kenya_presidential_preference.json`, Ruto's 25%
+  only), and national averages take national polls only.
+- **TIFA's August and November 2025 waves** were dated 1 August and 1 November,
+  before any interview took place, because the chart parser stamps each wave with
+  the first of its month. They are now dated at their fieldwork ends (3 September
+  and 17 November 2025), in the ledger and in `backend/extractors/pdf_parser.py`.
+- **Omitted names.** In the presidential vote-intention averages, a name a poll
+  does not list now counts at an equal share of that poll's "other candidates"
+  figure (zero where it reports none), split among every name the ledger's
+  national polls have published that it does not list. Before, the name was simply
+  skipped, so a candidate listed in one poll was averaged as if every other poll
+  agreed: Babu Owino stood at 7.0% in the full-history average on a single poll
+  and is now 0.4%. `raw_poll_count` still counts the polls that publish the name;
+  `imputed_poll_count` counts the others. Popularity ratings are not imputed.
+- **Manual review tiers.** When duplicate copies of a poll are deduplicated, every
+  `MANUALLY_VERIFIED*` tier now outranks automated extraction; the external tier
+  had ranked below `AUTO_ACCEPTED`.
+
+Regression checks for each are in `backend/tests/test_poll_refresh.py`.
