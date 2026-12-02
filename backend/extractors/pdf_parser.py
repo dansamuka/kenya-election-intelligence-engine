@@ -361,10 +361,13 @@ def find_tifa_2027_grouped_chart(
         return empty, chart_text[-900:], 0.0, []
 
     # Wave index 0 is May 2025. Exclude it because the requested tracker window
-    # begins from June 2025.
+    # begins from June 2025. The chart labels waves by month only; TIFA reported
+    # the August wave's fieldwork as 23 August - 3 September 2025 and the November
+    # wave's as 10-17 November 2025, so each is dated at its fieldwork end rather
+    # than the first of the month (a date before any interview took place).
     waves = [
-        ("2025-08-01", "August 2025", 1),
-        ("2025-11-01", "November 2025", 2),
+        ("2025-09-03", "23 August – 3 September 2025", 1),
+        ("2025-11-17", "10–17 November 2025", 2),
         (fallback_date or "2026-05-14", "May 2026", 3),
     ]
 
