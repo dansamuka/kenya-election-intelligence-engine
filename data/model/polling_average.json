@@ -1,8 +1,8 @@
 [
   {
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-05",
     "window_months": 3,
-    "window_start": "2026-09-04",
+    "window_start": "2026-09-05",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "William Ruto",
@@ -33,9 +33,9 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-05",
     "window_months": 3,
-    "window_start": "2026-09-04",
+    "window_start": "2026-09-05",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "Edwin Sifuna",
@@ -66,9 +66,9 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-05",
     "window_months": 3,
-    "window_start": "2026-09-04",
+    "window_start": "2026-09-05",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "Kalonzo Musyoka",
@@ -99,9 +99,9 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-05",
     "window_months": 3,
-    "window_start": "2026-09-04",
+    "window_start": "2026-09-05",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "Fred Matiang'i",
@@ -132,9 +132,9 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-05",
     "window_months": 3,
-    "window_start": "2026-09-04",
+    "window_start": "2026-09-05",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "Rigathi Gachagua",
@@ -165,9 +165,9 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-05",
     "window_months": 3,
-    "window_start": "2026-09-04",
+    "window_start": "2026-09-05",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "Ndindi Nyoro",
@@ -198,9 +198,9 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-05",
     "window_months": 3,
-    "window_start": "2026-09-04",
+    "window_start": "2026-09-05",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "David Maraga",
