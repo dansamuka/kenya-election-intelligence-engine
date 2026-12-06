@@ -1,6 +1,6 @@
 {
   "model_version": "phase4b-county-threshold",
-  "generated_at": "2026-12-05T02:44:36+00:00",
+  "generated_at": "2026-12-06T01:59:52+00:00",
   "status": "not_estimable_without_ward_database",
   "constitutional_rule_modeled": "A winning presidential candidate must receive more than half of all valid votes nationally and at least 25% of votes in at least 24 counties.",
   "county_entities_available": 47,
