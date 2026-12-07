@@ -33,6 +33,17 @@
     "feeds_public_poll_record": false
   },
   {
+    "source_id": "d9486c72aa5eaeb7d4cf",
+    "pollster": "Infotrak Research",
+    "title": "INFOTRAK VOICE OF THE PEOPLE POLL, NOVEMBER 2026",
+    "page_url": "https://www.infotrakresearch.com/infotrak-voice-of-the-people-poll-november-2026/",
+    "pdf_url": "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf",
+    "published_date": null,
+    "processing_status": "processed",
+    "sha256": "35211545f25f87a96205880336978c726ea95326c4cbbc5ba06503de87aa428f",
+    "feeds_public_poll_record": true
+  },
+  {
     "source_id": "infotrak-dec2025-manual",
     "pollster": "Infotrak Research",
     "title": "Infotrak National Survey: 2027 Presidential Candidates' Popularity (December 2025)",
@@ -110,6 +121,17 @@
     "feeds_public_poll_record": false
   },
   {
+    "source_id": "d74528a4e7fd8f1711a5",
+    "pollster": "Infotrak Research",
+    "title": "Next",
+    "page_url": "https://www.infotrakresearch.com/category/political-polls/page/2/",
+    "pdf_url": null,
+    "published_date": null,
+    "processing_status": "rejected",
+    "sha256": "7d91fc4b0a9a282bcf632591f542da71e9a749abccba4d041f79771196c8a952",
+    "feeds_public_poll_record": false
+  },
+  {
     "source_id": "2ae94677b7182607e1bd",
     "pollster": "Infotrak Research",
     "title": "Political Polls – InfoTrak",
@@ -118,17 +140,6 @@
     "published_date": null,
     "processing_status": "rejected",
     "sha256": "13d1b03aa57b2d51878f0ab57a0adf06ed1e362ff1c42e490e7ed13f34a1bd75",
-    "feeds_public_poll_record": false
-  },
-  {
-    "source_id": "d74528a4e7fd8f1711a5",
-    "pollster": "Infotrak Research",
-    "title": "Political Polls – Page 2 – InfoTrak",
-    "page_url": "https://www.infotrakresearch.com/category/political-polls/page/2/",
-    "pdf_url": null,
-    "published_date": null,
-    "processing_status": "rejected",
-    "sha256": "7d91fc4b0a9a282bcf632591f542da71e9a749abccba4d041f79771196c8a952",
     "feeds_public_poll_record": false
   },
   {

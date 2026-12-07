@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-07T02:12:24+00:00",
+  "generated_at": "2026-12-07T18:48:16+00:00",
   "phase": "phase_1_data_foundation",
   "prototype_status": "data_foundation_scaffold_with_normalized_poll_layer",
   "records": {
-    "approved_poll_records": 19,
-    "source_registry_records": 22,
+    "approved_poll_records": 20,
+    "source_registry_records": 23,
     "review_queue_records": 12,
-    "poll_results_long_rows": 112
+    "poll_results_long_rows": 120
   },
   "coverage": {
     "pollsters": {
       "TIFA Research": 7,
-      "Infotrak Research": 4,
+      "Infotrak Research": 5,
       "Stats Kenya": 3,
       "Swiss Poll International": 2,
       "Mizani Africa": 1,
@@ -20,7 +20,7 @@
     },
     "poll_types": {
       "preferred_presidential_aspirant": 7,
-      "popularity_rating": 3,
+      "popularity_rating": 4,
       "preferred_presidential_candidate": 9
     },
     "candidates": [
@@ -46,7 +46,7 @@
   },
   "missingness": {
     "extraction_confidence": 15,
-    "question_text": 8,
+    "question_text": 9,
     "sample_size": 2
   },
   "quality_flags": [

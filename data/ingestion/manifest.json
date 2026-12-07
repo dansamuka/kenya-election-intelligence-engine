@@ -1,6 +1,6 @@
 {
   "phase": "phase_2_source_ingestion",
-  "generated_at": "2026-12-02T15:11:30+00:00",
+  "generated_at": "2026-12-07T18:48:16+00:00",
   "description": "Auditable source-ingestion layer for discovery, classification, extraction audit, and human review routing.",
   "source_feeds": [
     {
@@ -48,10 +48,10 @@
     "data/ingestion/manifest.json"
   ],
   "summary": {
-    "catalog_sources": 22,
-    "registered_sources": 22,
-    "approved_poll_records": 19,
-    "approved_source_urls": 15,
+    "catalog_sources": 23,
+    "registered_sources": 23,
+    "approved_poll_records": 20,
+    "approved_source_urls": 16,
     "review_queue_items": 12,
     "high_priority_review_items": 4
   },

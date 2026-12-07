@@ -6,12 +6,12 @@
     "window_date_basis": "poll_record_date",
     "poll_type": "popularity_rating",
     "candidate": "William Ruto",
-    "weighted_average": 18.81,
-    "lower_95": 13.22,
-    "upper_95": 24.4,
-    "uncertainty_margin": 5.59,
-    "effective_poll_count": 2.14,
-    "raw_poll_count": 3,
+    "weighted_average": 30.28,
+    "lower_95": 18.11,
+    "upper_95": 42.45,
+    "uncertainty_margin": 12.17,
+    "effective_poll_count": 2.17,
+    "raw_poll_count": 4,
     "imputed_poll_count": 0,
     "unvalidated_poll_count": 0,
     "average_scope": "all_published",
@@ -19,106 +19,15 @@
     "source_poll_types": [
       "popularity_rating"
     ],
-    "latest_poll_value": 19.0,
-    "latest_poll_date": "2026-05-14",
-    "latest_pollster": "TIFA Research",
+    "latest_poll_value": 37.0,
+    "latest_poll_date": "2026-11-07",
+    "latest_pollster": "Infotrak Research",
     "pollsters_in_average": [
+      "Infotrak Research",
       "TIFA Research"
     ],
     "source_urls": [
-      "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf"
-    ],
-    "model_status": "usable_with_caution"
-  },
-  {
-    "as_of": "2026-12-07",
-    "window_months": null,
-    "window_start": null,
-    "window_date_basis": "poll_record_date",
-    "poll_type": "popularity_rating",
-    "candidate": "Rigathi Gachagua",
-    "weighted_average": 17.64,
-    "lower_95": 8.56,
-    "upper_95": 26.73,
-    "uncertainty_margin": 9.09,
-    "effective_poll_count": 2.14,
-    "raw_poll_count": 3,
-    "imputed_poll_count": 0,
-    "unvalidated_poll_count": 0,
-    "average_scope": "all_published",
-    "includes_unvalidated": false,
-    "source_poll_types": [
-      "popularity_rating"
-    ],
-    "latest_poll_value": 19.0,
-    "latest_poll_date": "2026-05-14",
-    "latest_pollster": "TIFA Research",
-    "pollsters_in_average": [
-      "TIFA Research"
-    ],
-    "source_urls": [
-      "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf"
-    ],
-    "model_status": "usable_with_caution"
-  },
-  {
-    "as_of": "2026-12-07",
-    "window_months": null,
-    "window_start": null,
-    "window_date_basis": "poll_record_date",
-    "poll_type": "popularity_rating",
-    "candidate": "Kalonzo Musyoka",
-    "weighted_average": 16.54,
-    "lower_95": 12.37,
-    "upper_95": 20.71,
-    "uncertainty_margin": 4.17,
-    "effective_poll_count": 2.14,
-    "raw_poll_count": 3,
-    "imputed_poll_count": 0,
-    "unvalidated_poll_count": 0,
-    "average_scope": "all_published",
-    "includes_unvalidated": false,
-    "source_poll_types": [
-      "popularity_rating"
-    ],
-    "latest_poll_value": 15.0,
-    "latest_poll_date": "2026-05-14",
-    "latest_pollster": "TIFA Research",
-    "pollsters_in_average": [
-      "TIFA Research"
-    ],
-    "source_urls": [
-      "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf"
-    ],
-    "model_status": "usable_with_caution"
-  },
-  {
-    "as_of": "2026-12-07",
-    "window_months": null,
-    "window_start": null,
-    "window_date_basis": "poll_record_date",
-    "poll_type": "popularity_rating",
-    "candidate": "Fred Matiang'i",
-    "weighted_average": 12.47,
-    "lower_95": 8.97,
-    "upper_95": 15.97,
-    "uncertainty_margin": 3.5,
-    "effective_poll_count": 2.14,
-    "raw_poll_count": 3,
-    "imputed_poll_count": 0,
-    "unvalidated_poll_count": 0,
-    "average_scope": "all_published",
-    "includes_unvalidated": false,
-    "source_poll_types": [
-      "popularity_rating"
-    ],
-    "latest_poll_value": 13.0,
-    "latest_poll_date": "2026-05-14",
-    "latest_pollster": "TIFA Research",
-    "pollsters_in_average": [
-      "TIFA Research"
-    ],
-    "source_urls": [
+      "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf",
       "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf"
     ],
     "model_status": "usable_with_caution"
@@ -130,12 +39,144 @@
     "window_date_basis": "poll_record_date",
     "poll_type": "popularity_rating",
     "candidate": "Edwin Sifuna",
-    "weighted_average": 2.73,
+    "weighted_average": 19.29,
+    "lower_95": 2.35,
+    "upper_95": 36.24,
+    "uncertainty_margin": 16.94,
+    "effective_poll_count": 2.17,
+    "raw_poll_count": 4,
+    "imputed_poll_count": 0,
+    "unvalidated_poll_count": 0,
+    "average_scope": "all_published",
+    "includes_unvalidated": false,
+    "source_poll_types": [
+      "popularity_rating"
+    ],
+    "latest_poll_value": 29.0,
+    "latest_poll_date": "2026-11-07",
+    "latest_pollster": "Infotrak Research",
+    "pollsters_in_average": [
+      "Infotrak Research",
+      "TIFA Research"
+    ],
+    "source_urls": [
+      "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf",
+      "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf"
+    ],
+    "model_status": "usable_with_caution"
+  },
+  {
+    "as_of": "2026-12-07",
+    "window_months": null,
+    "window_start": null,
+    "window_date_basis": "poll_record_date",
+    "poll_type": "popularity_rating",
+    "candidate": "Rigathi Gachagua",
+    "weighted_average": 10.93,
+    "lower_95": 2.16,
+    "upper_95": 19.7,
+    "uncertainty_margin": 8.77,
+    "effective_poll_count": 2.17,
+    "raw_poll_count": 4,
+    "imputed_poll_count": 0,
+    "unvalidated_poll_count": 0,
+    "average_scope": "all_published",
+    "includes_unvalidated": false,
+    "source_poll_types": [
+      "popularity_rating"
+    ],
+    "latest_poll_value": 7.0,
+    "latest_poll_date": "2026-11-07",
+    "latest_pollster": "Infotrak Research",
+    "pollsters_in_average": [
+      "Infotrak Research",
+      "TIFA Research"
+    ],
+    "source_urls": [
+      "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf",
+      "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf"
+    ],
+    "model_status": "usable_with_caution"
+  },
+  {
+    "as_of": "2026-12-07",
+    "window_months": null,
+    "window_start": null,
+    "window_date_basis": "poll_record_date",
+    "poll_type": "popularity_rating",
+    "candidate": "Kalonzo Musyoka",
+    "weighted_average": 9.89,
+    "lower_95": 2.67,
+    "upper_95": 17.12,
+    "uncertainty_margin": 7.22,
+    "effective_poll_count": 2.17,
+    "raw_poll_count": 4,
+    "imputed_poll_count": 0,
+    "unvalidated_poll_count": 0,
+    "average_scope": "all_published",
+    "includes_unvalidated": false,
+    "source_poll_types": [
+      "popularity_rating"
+    ],
+    "latest_poll_value": 6.0,
+    "latest_poll_date": "2026-11-07",
+    "latest_pollster": "Infotrak Research",
+    "pollsters_in_average": [
+      "Infotrak Research",
+      "TIFA Research"
+    ],
+    "source_urls": [
+      "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf",
+      "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf"
+    ],
+    "model_status": "usable_with_caution"
+  },
+  {
+    "as_of": "2026-12-07",
+    "window_months": null,
+    "window_start": null,
+    "window_date_basis": "poll_record_date",
+    "poll_type": "popularity_rating",
+    "candidate": "Fred Matiang'i",
+    "weighted_average": 9.02,
+    "lower_95": 5.33,
+    "upper_95": 12.71,
+    "uncertainty_margin": 3.69,
+    "effective_poll_count": 2.17,
+    "raw_poll_count": 4,
+    "imputed_poll_count": 0,
+    "unvalidated_poll_count": 0,
+    "average_scope": "all_published",
+    "includes_unvalidated": false,
+    "source_poll_types": [
+      "popularity_rating"
+    ],
+    "latest_poll_value": 7.0,
+    "latest_poll_date": "2026-11-07",
+    "latest_pollster": "Infotrak Research",
+    "pollsters_in_average": [
+      "Infotrak Research",
+      "TIFA Research"
+    ],
+    "source_urls": [
+      "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf",
+      "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf"
+    ],
+    "model_status": "usable_with_caution"
+  },
+  {
+    "as_of": "2026-12-07",
+    "window_months": null,
+    "window_start": null,
+    "window_date_basis": "poll_record_date",
+    "poll_type": "popularity_rating",
+    "candidate": "Ndindi Nyoro",
+    "weighted_average": 2.0,
     "lower_95": 0.0,
-    "upper_95": 6.23,
-    "uncertainty_margin": 3.5,
-    "effective_poll_count": 2.14,
-    "raw_poll_count": 3,
+    "upper_95": 9.84,
+    "uncertainty_margin": 7.84,
+    "effective_poll_count": 1.0,
+    "raw_poll_count": 1,
     "imputed_poll_count": 0,
     "unvalidated_poll_count": 0,
     "average_scope": "all_published",
@@ -144,15 +185,77 @@
       "popularity_rating"
     ],
     "latest_poll_value": 2.0,
-    "latest_poll_date": "2026-05-14",
-    "latest_pollster": "TIFA Research",
+    "latest_poll_date": "2026-11-07",
+    "latest_pollster": "Infotrak Research",
     "pollsters_in_average": [
-      "TIFA Research"
+      "Infotrak Research"
     ],
     "source_urls": [
-      "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf"
+      "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf"
     ],
-    "model_status": "usable_with_caution"
+    "model_status": "thin_series"
+  },
+  {
+    "as_of": "2026-12-07",
+    "window_months": null,
+    "window_start": null,
+    "window_date_basis": "poll_record_date",
+    "poll_type": "popularity_rating",
+    "candidate": "David Maraga",
+    "weighted_average": 1.0,
+    "lower_95": 0.0,
+    "upper_95": 8.84,
+    "uncertainty_margin": 7.84,
+    "effective_poll_count": 1.0,
+    "raw_poll_count": 1,
+    "imputed_poll_count": 0,
+    "unvalidated_poll_count": 0,
+    "average_scope": "all_published",
+    "includes_unvalidated": false,
+    "source_poll_types": [
+      "popularity_rating"
+    ],
+    "latest_poll_value": 1.0,
+    "latest_poll_date": "2026-11-07",
+    "latest_pollster": "Infotrak Research",
+    "pollsters_in_average": [
+      "Infotrak Research"
+    ],
+    "source_urls": [
+      "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf"
+    ],
+    "model_status": "thin_series"
+  },
+  {
+    "as_of": "2026-12-07",
+    "window_months": null,
+    "window_start": null,
+    "window_date_basis": "poll_record_date",
+    "poll_type": "popularity_rating",
+    "candidate": "Martha Karua",
+    "weighted_average": 1.0,
+    "lower_95": 0.0,
+    "upper_95": 8.84,
+    "uncertainty_margin": 7.84,
+    "effective_poll_count": 1.0,
+    "raw_poll_count": 1,
+    "imputed_poll_count": 0,
+    "unvalidated_poll_count": 0,
+    "average_scope": "all_published",
+    "includes_unvalidated": false,
+    "source_poll_types": [
+      "popularity_rating"
+    ],
+    "latest_poll_value": 1.0,
+    "latest_poll_date": "2026-11-07",
+    "latest_pollster": "Infotrak Research",
+    "pollsters_in_average": [
+      "Infotrak Research"
+    ],
+    "source_urls": [
+      "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf"
+    ],
+    "model_status": "thin_series"
   },
   {
     "as_of": "2026-12-07",

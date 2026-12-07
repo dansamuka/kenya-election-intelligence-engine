@@ -443,6 +443,30 @@
     "notes": "Swiss Poll International-branded image supplied by user; six candidate percentages plus 3.3% undecided and 1.2% others sum to 100%. Release 28 Oct 2026; reported fieldwork 19–22 Oct, n=6,146, ±1.8 percentage points at 95% confidence. Two independent news articles corroborate the shares and published methodological claims, but primary survey/questionnaire, respondent selection, recruitment mode, weighting, sponsor and nonresponse detail remain unverified. This observation is displayed as methodology-held and excluded from model-eligible polling averages. Evidence metadata is in data/manual_sources/swiss_poll_international_2026-10-28_presidential_preference.json."
   },
   {
+    "date": "2026-11-07",
+    "fieldwork_dates": "24-26",
+    "pollster": "Infotrak Research",
+    "poll_type": "popularity_rating",
+    "question_text": null,
+    "geography": "Kenya",
+    "sample_size": 2026,
+    "figures": {
+      "William Ruto": 37.0,
+      "Kalonzo Musyoka": 6.0,
+      "Fred Matiang'i": 7.0,
+      "Rigathi Gachagua": 7.0,
+      "Edwin Sifuna": 29.0,
+      "Ndindi Nyoro": 2.0,
+      "Martha Karua": 1.0,
+      "David Maraga": 1.0
+    },
+    "source_title": "INFOTRAK VOICE OF THE PEOPLE POLL, NOVEMBER 2026",
+    "source_url": "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf",
+    "extraction_status": "AUTO_ACCEPTED",
+    "extraction_confidence": 0.98,
+    "notes": "Candidate percentages, poll type, and date were identified."
+  },
+  {
     "date": "2026-11-12",
     "fieldwork_dates": "26 October – 5 November 2026",
     "pollster": "TIFA Research",

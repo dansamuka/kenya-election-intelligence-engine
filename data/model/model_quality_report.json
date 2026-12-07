@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-07T02:12:25+00:00",
+  "generated_at": "2026-12-07T18:48:16+00:00",
   "phase": "Phase 3 - Polling model",
   "model_version": "phase3.1-dual-scope-descriptive-weighted-average",
   "status": "generated_with_caveats",
   "records": {
-    "approved_poll_records": 19,
-    "model_eligible_records": 13,
+    "approved_poll_records": 20,
+    "model_eligible_records": 14,
     "model_excluded_records": 6,
-    "polling_average_rows": 7,
-    "all_published_average_rows": 11,
+    "polling_average_rows": 15,
+    "all_published_average_rows": 19,
     "pollster_quality_rows": 4
   },
   "coverage": {

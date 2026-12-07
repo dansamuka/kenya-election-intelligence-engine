@@ -190,6 +190,26 @@
     "sha256": "7a7e3ad4c9228ffbe9dbcfbdb9be35c5754d5a202d2f6478cc024d90188ce172"
   },
   {
+    "source_id": "d9486c72aa5eaeb7d4cf",
+    "pollster": "Infotrak Research",
+    "title": "INFOTRAK VOICE OF THE PEOPLE POLL, NOVEMBER 2026",
+    "page_url": "https://www.infotrakresearch.com/infotrak-voice-of-the-people-poll-november-2026/",
+    "pdf_url": "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf",
+    "source_url": "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf",
+    "source_class": "official_pdf_report_candidate",
+    "relevance_score": 24,
+    "matched_terms": [
+      "pdf",
+      "voice of the people",
+      "vop"
+    ],
+    "priority": "medium",
+    "recommended_action": "download_hash_extract_parse",
+    "published_date": null,
+    "processing_status": "processed",
+    "sha256": "35211545f25f87a96205880336978c726ea95326c4cbbc5ba06503de87aa428f"
+  },
+  {
     "source_id": "e299a44d39950380ed68",
     "pollster": "Infotrak Research",
     "title": "Infotrak Voice of the People Poll – September 2025",
@@ -303,6 +323,24 @@
     "sha256": "515c6d29af29c530c9e9c28a2d7b562fb6fb7bb783c869add28264054ef4dec0"
   },
   {
+    "source_id": "d74528a4e7fd8f1711a5",
+    "pollster": "Infotrak Research",
+    "title": "Next",
+    "page_url": "https://www.infotrakresearch.com/category/political-polls/page/2/",
+    "pdf_url": null,
+    "source_url": "https://www.infotrakresearch.com/category/political-polls/page/2/",
+    "source_class": "official_article_or_archive_candidate",
+    "relevance_score": 12,
+    "matched_terms": [
+      "political"
+    ],
+    "priority": "low",
+    "recommended_action": "fetch_page_extract_pdf_links",
+    "published_date": null,
+    "processing_status": "rejected",
+    "sha256": "7d91fc4b0a9a282bcf632591f542da71e9a749abccba4d041f79771196c8a952"
+  },
+  {
     "source_id": "2ae94677b7182607e1bd",
     "pollster": "Infotrak Research",
     "title": "Political Polls – InfoTrak",
@@ -319,24 +357,6 @@
     "published_date": null,
     "processing_status": "rejected",
     "sha256": "13d1b03aa57b2d51878f0ab57a0adf06ed1e362ff1c42e490e7ed13f34a1bd75"
-  },
-  {
-    "source_id": "d74528a4e7fd8f1711a5",
-    "pollster": "Infotrak Research",
-    "title": "Political Polls – Page 2 – InfoTrak",
-    "page_url": "https://www.infotrakresearch.com/category/political-polls/page/2/",
-    "pdf_url": null,
-    "source_url": "https://www.infotrakresearch.com/category/political-polls/page/2/",
-    "source_class": "official_article_or_archive_candidate",
-    "relevance_score": 12,
-    "matched_terms": [
-      "political"
-    ],
-    "priority": "low",
-    "recommended_action": "fetch_page_extract_pdf_links",
-    "published_date": null,
-    "processing_status": "rejected",
-    "sha256": "7d91fc4b0a9a282bcf632591f542da71e9a749abccba4d041f79771196c8a952"
   },
   {
     "source_id": "ab6417506c79248cd2ee",
