@@ -1,6 +1,6 @@
 {
   "model_version": "phase4b-seat-model-scaffold",
-  "generated_at": "2026-12-08T06:57:30+00:00",
+  "generated_at": "2026-12-09T05:16:15+00:00",
   "status": "not_estimable_without_constituency_baseline_or_ward_database",
   "constituency_baseline_rows": 0,
   "seat_totals": {},

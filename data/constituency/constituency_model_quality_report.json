@@ -1,6 +1,6 @@
 {
   "model_version": "phase4b-constituency-model-quality",
-  "generated_at": "2026-12-08T06:57:30+00:00",
+  "generated_at": "2026-12-09T05:16:15+00:00",
   "phase": "Phase 4B - ward database integration and regional swing MVP",
   "status": "scaffold_with_missing_ward_data",
   "ward_database_status": {

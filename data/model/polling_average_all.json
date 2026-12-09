@@ -1,8 +1,8 @@
 [
   {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "window_months": 3,
-    "window_start": "2026-09-08",
+    "window_start": "2026-09-09",
     "window_date_basis": "poll_record_date",
     "poll_type": "popularity_rating",
     "candidate": "William Ruto",
@@ -31,9 +31,9 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "window_months": 3,
-    "window_start": "2026-09-08",
+    "window_start": "2026-09-09",
     "window_date_basis": "poll_record_date",
     "poll_type": "popularity_rating",
     "candidate": "Edwin Sifuna",
@@ -62,9 +62,9 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "window_months": 3,
-    "window_start": "2026-09-08",
+    "window_start": "2026-09-09",
     "window_date_basis": "poll_record_date",
     "poll_type": "popularity_rating",
     "candidate": "Fred Matiang'i",
@@ -93,9 +93,9 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "window_months": 3,
-    "window_start": "2026-09-08",
+    "window_start": "2026-09-09",
     "window_date_basis": "poll_record_date",
     "poll_type": "popularity_rating",
     "candidate": "Rigathi Gachagua",
@@ -124,9 +124,9 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "window_months": 3,
-    "window_start": "2026-09-08",
+    "window_start": "2026-09-09",
     "window_date_basis": "poll_record_date",
     "poll_type": "popularity_rating",
     "candidate": "Kalonzo Musyoka",
@@ -155,9 +155,9 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "window_months": 3,
-    "window_start": "2026-09-08",
+    "window_start": "2026-09-09",
     "window_date_basis": "poll_record_date",
     "poll_type": "popularity_rating",
     "candidate": "Ndindi Nyoro",
@@ -186,9 +186,9 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "window_months": 3,
-    "window_start": "2026-09-08",
+    "window_start": "2026-09-09",
     "window_date_basis": "poll_record_date",
     "poll_type": "popularity_rating",
     "candidate": "David Maraga",
@@ -217,9 +217,9 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "window_months": 3,
-    "window_start": "2026-09-08",
+    "window_start": "2026-09-09",
     "window_date_basis": "poll_record_date",
     "poll_type": "popularity_rating",
     "candidate": "Martha Karua",
@@ -248,9 +248,9 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "window_months": 3,
-    "window_start": "2026-09-08",
+    "window_start": "2026-09-09",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "William Ruto",
@@ -291,9 +291,9 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "window_months": 3,
-    "window_start": "2026-09-08",
+    "window_start": "2026-09-09",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "Edwin Sifuna",
@@ -334,9 +334,9 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "window_months": 3,
-    "window_start": "2026-09-08",
+    "window_start": "2026-09-09",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "Kalonzo Musyoka",
@@ -377,9 +377,9 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "window_months": 3,
-    "window_start": "2026-09-08",
+    "window_start": "2026-09-09",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "Fred Matiang'i",
@@ -420,9 +420,9 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "window_months": 3,
-    "window_start": "2026-09-08",
+    "window_start": "2026-09-09",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "Rigathi Gachagua",
@@ -463,9 +463,9 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "window_months": 3,
-    "window_start": "2026-09-08",
+    "window_start": "2026-09-09",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "Ndindi Nyoro",
@@ -506,9 +506,9 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "window_months": 3,
-    "window_start": "2026-09-08",
+    "window_start": "2026-09-09",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "Martha Karua",
@@ -549,9 +549,9 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "window_months": 3,
-    "window_start": "2026-09-08",
+    "window_start": "2026-09-09",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "David Maraga",
@@ -592,9 +592,9 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "window_months": 3,
-    "window_start": "2026-09-08",
+    "window_start": "2026-09-09",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "George Wajackoyah",
@@ -635,9 +635,9 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "window_months": 3,
-    "window_start": "2026-09-08",
+    "window_start": "2026-09-09",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "James Orengo",
@@ -678,9 +678,9 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "window_months": 3,
-    "window_start": "2026-09-08",
+    "window_start": "2026-09-09",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "Jimi Wanjigi",
