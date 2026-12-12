@@ -78,8 +78,29 @@ COMPATIBLE_POLL_TYPES = {
 }
 
 
+NAIROBI = ZoneInfo("Africa/Nairobi")
+# Sample size assumed for sampling error when a poll does not publish one.
+DEFAULT_SAMPLE_FOR_ERROR = 1000
+INTERVAL_METHOD = (
+    "Indicative range, not a calibrated 95% confidence interval: 1.96 x the standard "
+    "error of the weighted average, using the between-poll spread but never less than "
+    "each poll's own sampling error, with a minimum of +/-3.5 points for house effects "
+    "and model error."
+)
+
+
 def utc_now_iso() -> str:
     return datetime.now(timezone.utc).replace(microsecond=0).isoformat()
+
+
+def nairobi_today():
+    """The calendar date used for every 'is this poll in the future' and window rule."""
+    return datetime.now(NAIROBI).date()
+
+
+def is_model_eligible(record: Dict[str, Any]) -> bool:
+    """Only an explicit, reviewed ``true`` makes a record model-eligible."""
+    return record.get("model_eligible") is True
 
 
 def read_json(path: Path, default: Any) -> Any:
@@ -199,13 +220,13 @@ def normalize_poll_record(
     record: Dict[str, Any],
     include_unvalidated: bool = False,
 ) -> Optional[Dict[str, Any]]:
-    if record.get("model_eligible") is False and not include_unvalidated:
+    if not is_model_eligible(record) and not include_unvalidated:
         return None
     if not is_national(record):
         return None
     date = parse_date(record.get("date"))
     figures = record.get("figures") or {}
-    if not date or date.date() > datetime.now(timezone.utc).date() or not isinstance(figures, dict):
+    if not date or date.date() > nairobi_today() or not isinstance(figures, dict):
         return None
     return {
         "date": date,
@@ -216,7 +237,7 @@ def normalize_poll_record(
         "extraction_confidence": record.get("extraction_confidence"),
         "source_url": record.get("source_url"),
         "source_title": record.get("source_title"),
-        "model_eligible": record.get("model_eligible") is not False,
+        "model_eligible": is_model_eligible(record),
         "figures": figures,
         "other_share": other_candidates_share(record),
     }
@@ -242,7 +263,7 @@ def average_group(poll_type: str) -> Optional[str]:
 def build_pollster_quality(polls: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
     by_pollster: Dict[str, List[Dict[str, Any]]] = defaultdict(list)
     for poll in polls:
-        if poll.get("model_eligible") is False:
+        if not is_model_eligible(poll):
             continue
         by_pollster[poll.get("pollster") or "Unknown"].append(poll)
 
@@ -276,7 +297,7 @@ def build_polling_average(
 ) -> List[Dict[str, Any]]:
     # Calendar months, inclusive at the boundary; a quiet polling period must
     # still age old evidence out. Use today's Nairobi date, not the latest poll.
-    as_of = (as_of or datetime.now(ZoneInfo("Africa/Nairobi"))).replace(tzinfo=None)
+    as_of = (as_of or datetime.now(NAIROBI)).replace(tzinfo=None)
     window_start = None
     if window_months is not None:
         month_index = as_of.year * 12 + as_of.month - 1 - window_months
@@ -365,8 +386,18 @@ def build_polling_average(
 
             variance = weighted_variance(value_weight_pairs, average)
             eff_n = effective_sample_count(weights)
-            empirical_sd = math.sqrt(variance) if variance is not None else 4.0
-            uncertainty = max(3.5, 1.96 * empirical_sd / math.sqrt(max(1.0, eff_n)))
+            # A single poll's error can never be smaller than its sampling error,
+            # p(100-p)/n in squared points; two polls that agree by chance would
+            # otherwise produce an implausibly narrow range.
+            sampling_variance = weighted_mean(
+                (
+                    value * (100.0 - value) / (record.get("sample_size") or DEFAULT_SAMPLE_FOR_ERROR),
+                    weight,
+                )
+                for value, weight, record in observations
+            ) or 0.0
+            per_poll_variance = max(variance if variance is not None else 16.0, sampling_variance)
+            uncertainty = max(3.5, 1.96 * math.sqrt(per_poll_variance / max(1.0, eff_n)))
 
             # the latest figure the candidate was actually published at
             latest_value, _, latest_record = max(
@@ -390,6 +421,8 @@ def build_polling_average(
                 "lower_95": round(max(0.0, average - uncertainty), 2),
                 "upper_95": round(min(100.0, average + uncertainty), 2),
                 "uncertainty_margin": round(uncertainty, 2),
+                "interval_label": "indicative_range",
+                "interval_method": INTERVAL_METHOD,
                 "effective_poll_count": round(eff_n, 2),
                 "raw_poll_count": len(observations) - imputed_count,
                 "imputed_poll_count": imputed_count,
@@ -483,7 +516,7 @@ def build_model_exclusions(polls: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
     """List methodology-held records excluded from the model-eligible-only average."""
     rows = []
     for record in polls:
-        if record.get("model_eligible") is not False:
+        if is_model_eligible(record):
             continue
         rows.append({
             "date": record.get("date"),
@@ -504,8 +537,8 @@ def build_model_quality_report(
     averages_all: Optional[List[Dict[str, Any]]] = None,
 ) -> Dict[str, Any]:
     approved_records = len(polls)
-    model_excluded_records = sum(1 for record in polls if record.get("model_eligible") is False)
-    model_records = [record for record in polls if record.get("model_eligible") is not False]
+    model_excluded_records = sum(1 for record in polls if not is_model_eligible(record))
+    model_records = [record for record in polls if is_model_eligible(record)]
     all_records = list(polls)
     averages_all = averages_all or []
     pollsters = sorted({record.get("pollster") for record in model_records if record.get("pollster")})
@@ -548,7 +581,7 @@ def build_model_quality_report(
             "default_window_months": 3,
             "window_rule": "Poll record dates within the preceding three calendar months, inclusive; relative to the build date in Africa/Nairobi. Full-history comparison files are also published.",
             "weight_components": ["recency", "sample_size", "extraction_confidence", "pollster_quality", "poll_type_comparability"],
-            "uncertainty_method": "Weighted empirical variation with a minimum ±3.5 point floor for polling/model error.",
+            "uncertainty_method": INTERVAL_METHOD,
             "forecast_status": "Not a full election forecast; this is a polling-summary model.",
             "average_scopes": {
                 "model_eligible_only": "Excludes methodology-held records.",

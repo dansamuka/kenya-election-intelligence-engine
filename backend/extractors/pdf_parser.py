@@ -15,6 +15,7 @@ import io
 import re
 from dataclasses import dataclass, field
 from datetime import datetime
+from zoneinfo import ZoneInfo
 from typing import Any, Dict, List, Optional, Tuple
 
 import pdfplumber
@@ -113,8 +114,33 @@ PERCENT_RE = re.compile(
     re.IGNORECASE,
 )
 
+# A sample size must be introduced by the whole word "sample" ("sample size",
+# "sample of", "sample:") or by "n =" / "n:" with an explicit separator. The old
+# pattern accepted any letter "n" before a number, so "conducted in 2026" was
+# read as n=2026, and it missed "sample of 1,500" because of the comma.
+_SAMPLE_NUMBER = r"(?P<n>\d{1,3}(?:,\d{3})+|\d{3,6})"
 SAMPLE_SIZE_RE = re.compile(
-    r"(?:sample size|sample|n)\s*[:=]?\s*(?:of\s*)?(?P<n>\d{3,6})",
+    r"\bsample(?:\s+size)?\b\s*(?:[:=]|of|was|is|were)?\s*(?:about|approximately|around|~)?\s*"
+    + _SAMPLE_NUMBER
+    + r"|\bn\s*[:=]\s*"
+    + _SAMPLE_NUMBER.replace("?P<n>", "?P<n_eq>"),
+    re.IGNORECASE,
+)
+
+_MONTHS = (
+    r"jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|"
+    r"sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?"
+)
+# Explicit "26 November 2026" / "November 26, 2026" dates only. dateparser's
+# free-text search matched stray tokens and dated the November 2026 Infotrak
+# release 7 November, before its 24-26 November fieldwork.
+FULL_DATE_RE = re.compile(
+    rf"\b(?:(?P<d1>\d{{1,2}})(?:st|nd|rd|th)?\s+(?P<m1>{_MONTHS})\.?,?\s+(?P<y1>(?:19|20)\d{{2}})"
+    rf"|(?P<m2>{_MONTHS})\.?\s+(?P<d2>\d{{1,2}})(?:st|nd|rd|th)?,?\s+(?P<y2>(?:19|20)\d{{2}}))\b",
+    re.IGNORECASE,
+)
+RELEASE_DATE_RE = re.compile(
+    r"(?:released\s+on|release\s+date|date\s+of\s+release|published\s+on|media\s+release\s+on)\s*[:\-]?\s*",
     re.IGNORECASE,
 )
 
@@ -442,18 +468,70 @@ def extract_dates(text: str) -> Tuple[Optional[str], Optional[str]]:
     else:
         found = _fallback_search_dates(normalized[:6000])
 
-    poll_date = None
-    if found:
-        valid_dates = [dt for _, dt in found if 2000 <= dt.year <= datetime.utcnow().year + 1]
-        if valid_dates:
-            poll_date = valid_dates[0].date().isoformat()
-
     fieldwork_dates = None
     fieldwork_match = FIELDWORK_RE.search(normalized)
     if fieldwork_match:
         fieldwork_dates = re.sub(r"\s+", " ", fieldwork_match.group("dates")).strip(" .;:-")[:140]
 
+    # Preference order: an explicit release date, then the end of the fieldwork
+    # period, then the first explicit full date. Loose dateparser matches are
+    # only a last resort.
+    latest_allowed = datetime.now(ZoneInfo("Africa/Nairobi")).date()
+    poll_date = None
+    for match in RELEASE_DATE_RE.finditer(normalized[:6000]):
+        candidate = _parse_full_date(FULL_DATE_RE.match(normalized, match.end()), latest_allowed)
+        if candidate:
+            poll_date = candidate
+            break
+    if poll_date is None and fieldwork_dates:
+        ends = [
+            _parse_full_date(m, latest_allowed)
+            for m in FULL_DATE_RE.finditer(_expand_day_range(fieldwork_dates))
+        ]
+        ends = [d for d in ends if d]
+        if ends:
+            poll_date = max(ends)
+    if poll_date is None:
+        for match in FULL_DATE_RE.finditer(normalized[:6000]):
+            poll_date = _parse_full_date(match, latest_allowed)
+            if poll_date:
+                break
+    if poll_date is None and found:
+        valid_dates = [
+            dt for _, dt in found
+            if 2000 <= dt.year and dt.date() <= latest_allowed
+        ]
+        if valid_dates:
+            poll_date = valid_dates[0].date().isoformat()
+
     return poll_date, fieldwork_dates
+
+
+def _parse_full_date(match: Optional["re.Match[str]"], latest_allowed: Any) -> Optional[str]:
+    """Turn a FULL_DATE_RE match into an ISO date, rejecting impossible or future dates."""
+    if not match:
+        return None
+    day = match.group("d1") or match.group("d2")
+    month = (match.group("m1") or match.group("m2") or "")[:3].lower()
+    year = match.group("y1") or match.group("y2")
+    months = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
+    try:
+        parsed = datetime(int(year), months.index(month) + 1, int(day)).date()
+    except (TypeError, ValueError):
+        return None
+    if parsed.year < 2000 or parsed > latest_allowed:
+        return None
+    return parsed.isoformat()
+
+
+def _expand_day_range(text: str) -> str:
+    """Rewrite "24-26 November 2026" as "24 November 2026 - 26 November 2026"."""
+    return re.sub(
+        rf"\b(\d{{1,2}})\s*-\s*(\d{{1,2}})\s+({_MONTHS})\.?,?\s+((?:19|20)\d{{2}})\b",
+        r"\1 \3 \4 - \2 \3 \4",
+        text,
+        flags=re.IGNORECASE,
+    )
 
 
 def extract_sample_size(text: str) -> Optional[int]:
@@ -462,8 +540,8 @@ def extract_sample_size(text: str) -> Optional[int]:
     if not match:
         return None
     try:
-        sample_size = int(match.group("n"))
-    except ValueError:
+        sample_size = int((match.group("n") or match.group("n_eq")).replace(",", ""))
+    except (TypeError, ValueError):
         return None
     return sample_size if 100 <= sample_size <= 200000 else None
 

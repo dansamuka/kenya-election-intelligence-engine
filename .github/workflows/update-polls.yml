@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'data/manual_sources/**'
+      - 'data/polls_data.json'
       - 'backend/reviewed_polls.py'
       - 'backend/refresh_poll_outputs.py'
       - 'backend/polling_model.py'
@@ -20,6 +21,11 @@ on:
 
 permissions:
   contents: write
+
+# One refresh at a time; a second trigger waits instead of racing the push.
+concurrency:
+  group: update-polls
+  cancel-in-progress: false
 
 jobs:
   update-data:
@@ -71,8 +77,13 @@ jobs:
             fi
           fi
 
+      # The only place VoteWatch is notified, and only after the refresh above has
+      # committed. A push that changed poll inputs always notifies, even when the
+      # refresh had nothing further to commit. Averages also move daily as polls
+      # age (recency weights and the three-month window), so the midnight run
+      # notifies whenever the averages changed.
       - name: Request VoteWatch synchronization
-        if: steps.commit_data.outputs.changed == 'true'
+        if: steps.commit_data.outputs.changed == 'true' || github.event_name == 'push'
         env:
           VOTEWATCH_TOKEN: ${{ secrets.VOTEWATCH_DISPATCH_TOKEN }}
         run: |

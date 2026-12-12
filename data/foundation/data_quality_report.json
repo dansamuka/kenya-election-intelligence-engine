@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T10:52:10+00:00",
+  "generated_at": "2026-12-12T12:37:49+00:00",
   "phase": "phase_1_data_foundation",
   "prototype_status": "data_foundation_scaffold_with_normalized_poll_layer",
   "records": {
@@ -46,8 +46,8 @@
   },
   "missingness": {
     "extraction_confidence": 15,
-    "question_text": 9,
-    "sample_size": 2
+    "sample_size": 6,
+    "question_text": 9
   },
   "quality_flags": [
     "Only public approved poll records are included in the normalized poll layer.",

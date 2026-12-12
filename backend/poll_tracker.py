@@ -278,6 +278,10 @@ def build_public_record(source: Dict[str, Any], parse_result: Any, series_record
         "source_url": source_url,
         "extraction_status": parse_result.status,
         "extraction_confidence": record_data.get("confidence") or parse_result.confidence,
+        # Automated extractions are published for transparency but never enter the
+        # model-eligible average until a person reviews them and sets this to true.
+        "model_eligible": False,
+        "methodology_status": "awaiting_manual_review_automated_extraction",
         "notes": record_data.get("notes") or parse_result.reason,
     }
 
@@ -372,12 +376,14 @@ def dedupe_poll_records(records: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
     groups: Dict[str, List[Dict[str, Any]]] = {}
 
     for record in records:
+        # Sample size is deliberately not part of the key: a corrected or newly
+        # parsed sample size must not turn one poll into two published copies.
+        # same_poll() below still separates different waves from one source.
         key = "|".join(
             [
                 str(record.get("source_url")),
                 str(record.get("pollster")),
                 str(record.get("poll_type")),
-                str(record.get("sample_size")),
             ]
         )
         kept = groups.setdefault(key, [])
