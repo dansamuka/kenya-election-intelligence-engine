@@ -4,260 +4,14 @@
     "window_months": 3,
     "window_start": "2026-09-12",
     "window_date_basis": "poll_record_date",
-    "poll_type": "popularity_rating",
-    "candidate": "William Ruto",
-    "weighted_average": 37.0,
-    "lower_95": 29.16,
-    "upper_95": 44.84,
-    "uncertainty_margin": 7.84,
-    "effective_poll_count": 1.0,
-    "raw_poll_count": 1,
-    "imputed_poll_count": 0,
-    "unvalidated_poll_count": 0,
-    "average_scope": "model_eligible_only",
-    "includes_unvalidated": false,
-    "source_poll_types": [
-      "popularity_rating"
-    ],
-    "latest_poll_value": 37.0,
-    "latest_poll_date": "2026-11-07",
-    "latest_pollster": "Infotrak Research",
-    "pollsters_in_average": [
-      "Infotrak Research"
-    ],
-    "source_urls": [
-      "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf"
-    ],
-    "model_status": "thin_series"
-  },
-  {
-    "as_of": "2026-12-12",
-    "window_months": 3,
-    "window_start": "2026-09-12",
-    "window_date_basis": "poll_record_date",
-    "poll_type": "popularity_rating",
-    "candidate": "Edwin Sifuna",
-    "weighted_average": 29.0,
-    "lower_95": 21.16,
-    "upper_95": 36.84,
-    "uncertainty_margin": 7.84,
-    "effective_poll_count": 1.0,
-    "raw_poll_count": 1,
-    "imputed_poll_count": 0,
-    "unvalidated_poll_count": 0,
-    "average_scope": "model_eligible_only",
-    "includes_unvalidated": false,
-    "source_poll_types": [
-      "popularity_rating"
-    ],
-    "latest_poll_value": 29.0,
-    "latest_poll_date": "2026-11-07",
-    "latest_pollster": "Infotrak Research",
-    "pollsters_in_average": [
-      "Infotrak Research"
-    ],
-    "source_urls": [
-      "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf"
-    ],
-    "model_status": "thin_series"
-  },
-  {
-    "as_of": "2026-12-12",
-    "window_months": 3,
-    "window_start": "2026-09-12",
-    "window_date_basis": "poll_record_date",
-    "poll_type": "popularity_rating",
-    "candidate": "Fred Matiang'i",
-    "weighted_average": 7.0,
-    "lower_95": 0.0,
-    "upper_95": 14.84,
-    "uncertainty_margin": 7.84,
-    "effective_poll_count": 1.0,
-    "raw_poll_count": 1,
-    "imputed_poll_count": 0,
-    "unvalidated_poll_count": 0,
-    "average_scope": "model_eligible_only",
-    "includes_unvalidated": false,
-    "source_poll_types": [
-      "popularity_rating"
-    ],
-    "latest_poll_value": 7.0,
-    "latest_poll_date": "2026-11-07",
-    "latest_pollster": "Infotrak Research",
-    "pollsters_in_average": [
-      "Infotrak Research"
-    ],
-    "source_urls": [
-      "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf"
-    ],
-    "model_status": "thin_series"
-  },
-  {
-    "as_of": "2026-12-12",
-    "window_months": 3,
-    "window_start": "2026-09-12",
-    "window_date_basis": "poll_record_date",
-    "poll_type": "popularity_rating",
-    "candidate": "Rigathi Gachagua",
-    "weighted_average": 7.0,
-    "lower_95": 0.0,
-    "upper_95": 14.84,
-    "uncertainty_margin": 7.84,
-    "effective_poll_count": 1.0,
-    "raw_poll_count": 1,
-    "imputed_poll_count": 0,
-    "unvalidated_poll_count": 0,
-    "average_scope": "model_eligible_only",
-    "includes_unvalidated": false,
-    "source_poll_types": [
-      "popularity_rating"
-    ],
-    "latest_poll_value": 7.0,
-    "latest_poll_date": "2026-11-07",
-    "latest_pollster": "Infotrak Research",
-    "pollsters_in_average": [
-      "Infotrak Research"
-    ],
-    "source_urls": [
-      "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf"
-    ],
-    "model_status": "thin_series"
-  },
-  {
-    "as_of": "2026-12-12",
-    "window_months": 3,
-    "window_start": "2026-09-12",
-    "window_date_basis": "poll_record_date",
-    "poll_type": "popularity_rating",
-    "candidate": "Kalonzo Musyoka",
-    "weighted_average": 6.0,
-    "lower_95": 0.0,
-    "upper_95": 13.84,
-    "uncertainty_margin": 7.84,
-    "effective_poll_count": 1.0,
-    "raw_poll_count": 1,
-    "imputed_poll_count": 0,
-    "unvalidated_poll_count": 0,
-    "average_scope": "model_eligible_only",
-    "includes_unvalidated": false,
-    "source_poll_types": [
-      "popularity_rating"
-    ],
-    "latest_poll_value": 6.0,
-    "latest_poll_date": "2026-11-07",
-    "latest_pollster": "Infotrak Research",
-    "pollsters_in_average": [
-      "Infotrak Research"
-    ],
-    "source_urls": [
-      "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf"
-    ],
-    "model_status": "thin_series"
-  },
-  {
-    "as_of": "2026-12-12",
-    "window_months": 3,
-    "window_start": "2026-09-12",
-    "window_date_basis": "poll_record_date",
-    "poll_type": "popularity_rating",
-    "candidate": "Ndindi Nyoro",
-    "weighted_average": 2.0,
-    "lower_95": 0.0,
-    "upper_95": 9.84,
-    "uncertainty_margin": 7.84,
-    "effective_poll_count": 1.0,
-    "raw_poll_count": 1,
-    "imputed_poll_count": 0,
-    "unvalidated_poll_count": 0,
-    "average_scope": "model_eligible_only",
-    "includes_unvalidated": false,
-    "source_poll_types": [
-      "popularity_rating"
-    ],
-    "latest_poll_value": 2.0,
-    "latest_poll_date": "2026-11-07",
-    "latest_pollster": "Infotrak Research",
-    "pollsters_in_average": [
-      "Infotrak Research"
-    ],
-    "source_urls": [
-      "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf"
-    ],
-    "model_status": "thin_series"
-  },
-  {
-    "as_of": "2026-12-12",
-    "window_months": 3,
-    "window_start": "2026-09-12",
-    "window_date_basis": "poll_record_date",
-    "poll_type": "popularity_rating",
-    "candidate": "David Maraga",
-    "weighted_average": 1.0,
-    "lower_95": 0.0,
-    "upper_95": 8.84,
-    "uncertainty_margin": 7.84,
-    "effective_poll_count": 1.0,
-    "raw_poll_count": 1,
-    "imputed_poll_count": 0,
-    "unvalidated_poll_count": 0,
-    "average_scope": "model_eligible_only",
-    "includes_unvalidated": false,
-    "source_poll_types": [
-      "popularity_rating"
-    ],
-    "latest_poll_value": 1.0,
-    "latest_poll_date": "2026-11-07",
-    "latest_pollster": "Infotrak Research",
-    "pollsters_in_average": [
-      "Infotrak Research"
-    ],
-    "source_urls": [
-      "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf"
-    ],
-    "model_status": "thin_series"
-  },
-  {
-    "as_of": "2026-12-12",
-    "window_months": 3,
-    "window_start": "2026-09-12",
-    "window_date_basis": "poll_record_date",
-    "poll_type": "popularity_rating",
-    "candidate": "Martha Karua",
-    "weighted_average": 1.0,
-    "lower_95": 0.0,
-    "upper_95": 8.84,
-    "uncertainty_margin": 7.84,
-    "effective_poll_count": 1.0,
-    "raw_poll_count": 1,
-    "imputed_poll_count": 0,
-    "unvalidated_poll_count": 0,
-    "average_scope": "model_eligible_only",
-    "includes_unvalidated": false,
-    "source_poll_types": [
-      "popularity_rating"
-    ],
-    "latest_poll_value": 1.0,
-    "latest_poll_date": "2026-11-07",
-    "latest_pollster": "Infotrak Research",
-    "pollsters_in_average": [
-      "Infotrak Research"
-    ],
-    "source_urls": [
-      "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf"
-    ],
-    "model_status": "thin_series"
-  },
-  {
-    "as_of": "2026-12-12",
-    "window_months": 3,
-    "window_start": "2026-09-12",
-    "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "William Ruto",
     "weighted_average": 29.56,
     "lower_95": 26.06,
     "upper_95": 33.06,
     "uncertainty_margin": 3.5,
+    "interval_label": "indicative_range",
+    "interval_method": "Indicative range, not a calibrated 95% confidence interval: 1.96 x the standard error of the weighted average, using the between-poll spread but never less than each poll's own sampling error, with a minimum of +/-3.5 points for house effects and model error.",
     "effective_poll_count": 1.92,
     "raw_poll_count": 2,
     "imputed_poll_count": 0,
@@ -291,6 +45,8 @@
     "lower_95": 18.56,
     "upper_95": 34.34,
     "uncertainty_margin": 7.89,
+    "interval_label": "indicative_range",
+    "interval_method": "Indicative range, not a calibrated 95% confidence interval: 1.96 x the standard error of the weighted average, using the between-poll spread but never less than each poll's own sampling error, with a minimum of +/-3.5 points for house effects and model error.",
     "effective_poll_count": 1.92,
     "raw_poll_count": 2,
     "imputed_poll_count": 0,
@@ -324,6 +80,8 @@
     "lower_95": 4.26,
     "upper_95": 11.26,
     "uncertainty_margin": 3.5,
+    "interval_label": "indicative_range",
+    "interval_method": "Indicative range, not a calibrated 95% confidence interval: 1.96 x the standard error of the weighted average, using the between-poll spread but never less than each poll's own sampling error, with a minimum of +/-3.5 points for house effects and model error.",
     "effective_poll_count": 1.92,
     "raw_poll_count": 2,
     "imputed_poll_count": 0,
@@ -357,6 +115,8 @@
     "lower_95": 1.54,
     "upper_95": 8.54,
     "uncertainty_margin": 3.5,
+    "interval_label": "indicative_range",
+    "interval_method": "Indicative range, not a calibrated 95% confidence interval: 1.96 x the standard error of the weighted average, using the between-poll spread but never less than each poll's own sampling error, with a minimum of +/-3.5 points for house effects and model error.",
     "effective_poll_count": 1.92,
     "raw_poll_count": 2,
     "imputed_poll_count": 0,
@@ -390,6 +150,8 @@
     "lower_95": 0.9,
     "upper_95": 7.9,
     "uncertainty_margin": 3.5,
+    "interval_label": "indicative_range",
+    "interval_method": "Indicative range, not a calibrated 95% confidence interval: 1.96 x the standard error of the weighted average, using the between-poll spread but never less than each poll's own sampling error, with a minimum of +/-3.5 points for house effects and model error.",
     "effective_poll_count": 1.92,
     "raw_poll_count": 2,
     "imputed_poll_count": 0,
@@ -423,6 +185,8 @@
     "lower_95": 0.0,
     "upper_95": 4.66,
     "uncertainty_margin": 3.5,
+    "interval_label": "indicative_range",
+    "interval_method": "Indicative range, not a calibrated 95% confidence interval: 1.96 x the standard error of the weighted average, using the between-poll spread but never less than each poll's own sampling error, with a minimum of +/-3.5 points for house effects and model error.",
     "effective_poll_count": 1.92,
     "raw_poll_count": 2,
     "imputed_poll_count": 0,
@@ -456,6 +220,8 @@
     "lower_95": 0.0,
     "upper_95": 3.72,
     "uncertainty_margin": 3.5,
+    "interval_label": "indicative_range",
+    "interval_method": "Indicative range, not a calibrated 95% confidence interval: 1.96 x the standard error of the weighted average, using the between-poll spread but never less than each poll's own sampling error, with a minimum of +/-3.5 points for house effects and model error.",
     "effective_poll_count": 1.92,
     "raw_poll_count": 1,
     "imputed_poll_count": 1,

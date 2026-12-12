@@ -6,9 +6,10 @@ evidence and historical comparison graphics are never inferred to be new polls.
 from __future__ import annotations
 
 import json
-from datetime import datetime, timezone
+from datetime import datetime
 from pathlib import Path
 from typing import Any
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -37,7 +38,9 @@ def merge_reviewed_records(existing: list[dict[str, Any]], reviewed: list[dict[s
         (r.get("pollster"), r.get("source_url"))
         for r in existing + reviewed if str(r.get("extraction_status", "")).startswith("MANUALLY_VERIFIED")
     }
-    today = datetime.now(timezone.utc).date().isoformat()
+    # Nairobi's date, the same "today" the polling model uses. With UTC, a poll
+    # dated today was dropped as "future" by the 00:00 Nairobi (21:00 UTC) run.
+    today = datetime.now(ZoneInfo("Africa/Nairobi")).date().isoformat()
     merged = {}
     for r in existing + reviewed:
         if r.get("date", "") > today:

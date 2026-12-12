@@ -21,7 +21,7 @@
     "metric": "percentage",
     "value": 7,
     "source_url": "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf",
-    "model_eligible": true
+    "model_eligible": false
   },
   {
     "poll_id": "2025_09_03_tifa_research_preferred_presidential_aspirant_https_www_tifaresearch_com_wp_content_uploads_2023_03_tifa_research_political_alignments_and_2027_election_prospects_14_may",
@@ -45,7 +45,7 @@
     "metric": "percentage",
     "value": 14,
     "source_url": "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf",
-    "model_eligible": true
+    "model_eligible": false
   },
   {
     "poll_id": "2025_09_03_tifa_research_preferred_presidential_aspirant_https_www_tifaresearch_com_wp_content_uploads_2023_03_tifa_research_political_alignments_and_2027_election_prospects_14_may",
@@ -69,7 +69,7 @@
     "metric": "percentage",
     "value": 24,
     "source_url": "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf",
-    "model_eligible": true
+    "model_eligible": false
   },
   {
     "poll_id": "2025_09_03_tifa_research_preferred_presidential_aspirant_https_www_tifaresearch_com_wp_content_uploads_2023_03_tifa_research_political_alignments_and_2027_election_prospects_14_may",
@@ -93,7 +93,7 @@
     "metric": "percentage",
     "value": 2,
     "source_url": "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf",
-    "model_eligible": true
+    "model_eligible": false
   },
   {
     "poll_id": "2025_09_03_tifa_research_preferred_presidential_aspirant_https_www_tifaresearch_com_wp_content_uploads_2023_03_tifa_research_political_alignments_and_2027_election_prospects_14_may",
@@ -117,7 +117,7 @@
     "metric": "percentage",
     "value": 10,
     "source_url": "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf",
-    "model_eligible": true
+    "model_eligible": false
   },
   {
     "poll_id": "2025_11_17_tifa_research_popularity_rating_https_www_tifaresearch_com_wp_content_uploads_2023_03_tifa_polls_2027_general_election_political_parties_presidency_and_coalitions_24_jul",
@@ -129,7 +129,7 @@
     "metric": "percentage",
     "value": 2,
     "source_url": "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf",
-    "model_eligible": true
+    "model_eligible": false
   },
   {
     "poll_id": "2025_11_17_tifa_research_preferred_presidential_aspirant_https_www_tifaresearch_com_wp_content_uploads_2023_03_tifa_research_political_alignments_and_2027_election_prospects_14_may",
@@ -153,7 +153,7 @@
     "metric": "percentage",
     "value": 10,
     "source_url": "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf",
-    "model_eligible": true
+    "model_eligible": false
   },
   {
     "poll_id": "2025_11_17_tifa_research_preferred_presidential_aspirant_https_www_tifaresearch_com_wp_content_uploads_2023_03_tifa_research_political_alignments_and_2027_election_prospects_14_may",
@@ -177,7 +177,7 @@
     "metric": "percentage",
     "value": 16,
     "source_url": "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf",
-    "model_eligible": true
+    "model_eligible": false
   },
   {
     "poll_id": "2025_11_17_tifa_research_preferred_presidential_aspirant_https_www_tifaresearch_com_wp_content_uploads_2023_03_tifa_research_political_alignments_and_2027_election_prospects_14_may",
@@ -201,7 +201,7 @@
     "metric": "percentage",
     "value": 24,
     "source_url": "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf",
-    "model_eligible": true
+    "model_eligible": false
   },
   {
     "poll_id": "2025_11_17_tifa_research_preferred_presidential_aspirant_https_www_tifaresearch_com_wp_content_uploads_2023_03_tifa_research_political_alignments_and_2027_election_prospects_14_may",
@@ -225,7 +225,7 @@
     "metric": "percentage",
     "value": 24,
     "source_url": "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf",
-    "model_eligible": true
+    "model_eligible": false
   },
   {
     "poll_id": "2025_11_17_tifa_research_preferred_presidential_aspirant_https_www_tifaresearch_com_wp_content_uploads_2023_03_tifa_research_political_alignments_and_2027_election_prospects_14_may",
@@ -417,7 +417,7 @@
     "metric": "percentage",
     "value": 2,
     "source_url": "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf",
-    "model_eligible": true
+    "model_eligible": false
   },
   {
     "poll_id": "2026_05_14_tifa_research_preferred_presidential_aspirant_https_www_tifaresearch_com_wp_content_uploads_2023_03_tifa_research_political_alignments_and_2027_election_prospects_14_may",
@@ -441,7 +441,7 @@
     "metric": "percentage",
     "value": 13,
     "source_url": "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf",
-    "model_eligible": true
+    "model_eligible": false
   },
   {
     "poll_id": "2026_05_14_tifa_research_preferred_presidential_aspirant_https_www_tifaresearch_com_wp_content_uploads_2023_03_tifa_research_political_alignments_and_2027_election_prospects_14_may",
@@ -465,7 +465,7 @@
     "metric": "percentage",
     "value": 15,
     "source_url": "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf",
-    "model_eligible": true
+    "model_eligible": false
   },
   {
     "poll_id": "2026_05_14_tifa_research_preferred_presidential_aspirant_https_www_tifaresearch_com_wp_content_uploads_2023_03_tifa_research_political_alignments_and_2027_election_prospects_14_may",
@@ -489,7 +489,7 @@
     "metric": "percentage",
     "value": 19,
     "source_url": "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf",
-    "model_eligible": true
+    "model_eligible": false
   },
   {
     "poll_id": "2026_05_14_tifa_research_preferred_presidential_aspirant_https_www_tifaresearch_com_wp_content_uploads_2023_03_tifa_research_political_alignments_and_2027_election_prospects_14_may",
@@ -513,7 +513,7 @@
     "metric": "percentage",
     "value": 19,
     "source_url": "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Polls_2027-General-Election_Political-Parties-Presidency-and-Coalitions_24-July-2026.pdf",
-    "model_eligible": true
+    "model_eligible": false
   },
   {
     "poll_id": "2026_05_14_tifa_research_preferred_presidential_aspirant_https_www_tifaresearch_com_wp_content_uploads_2023_03_tifa_research_political_alignments_and_2027_election_prospects_14_may",
@@ -1092,102 +1092,6 @@
     "model_eligible": false
   },
   {
-    "poll_id": "2026_11_07_infotrak_research_popularity_rating_https_www_infotrakresearch_com_wp_content_uploads_2026_12_infotrak_vop_nov_2026_media_release_on_dec_1_pdf",
-    "date": "2026-11-07",
-    "pollster": "Infotrak Research",
-    "poll_type": "popularity_rating",
-    "candidate_id": "david_maraga",
-    "candidate": "David Maraga",
-    "metric": "percentage",
-    "value": 1.0,
-    "source_url": "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf",
-    "model_eligible": true
-  },
-  {
-    "poll_id": "2026_11_07_infotrak_research_popularity_rating_https_www_infotrakresearch_com_wp_content_uploads_2026_12_infotrak_vop_nov_2026_media_release_on_dec_1_pdf",
-    "date": "2026-11-07",
-    "pollster": "Infotrak Research",
-    "poll_type": "popularity_rating",
-    "candidate_id": "edwin_sifuna",
-    "candidate": "Edwin Sifuna",
-    "metric": "percentage",
-    "value": 29.0,
-    "source_url": "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf",
-    "model_eligible": true
-  },
-  {
-    "poll_id": "2026_11_07_infotrak_research_popularity_rating_https_www_infotrakresearch_com_wp_content_uploads_2026_12_infotrak_vop_nov_2026_media_release_on_dec_1_pdf",
-    "date": "2026-11-07",
-    "pollster": "Infotrak Research",
-    "poll_type": "popularity_rating",
-    "candidate_id": "fred_matiang_i",
-    "candidate": "Fred Matiang'i",
-    "metric": "percentage",
-    "value": 7.0,
-    "source_url": "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf",
-    "model_eligible": true
-  },
-  {
-    "poll_id": "2026_11_07_infotrak_research_popularity_rating_https_www_infotrakresearch_com_wp_content_uploads_2026_12_infotrak_vop_nov_2026_media_release_on_dec_1_pdf",
-    "date": "2026-11-07",
-    "pollster": "Infotrak Research",
-    "poll_type": "popularity_rating",
-    "candidate_id": "kalonzo_musyoka",
-    "candidate": "Kalonzo Musyoka",
-    "metric": "percentage",
-    "value": 6.0,
-    "source_url": "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf",
-    "model_eligible": true
-  },
-  {
-    "poll_id": "2026_11_07_infotrak_research_popularity_rating_https_www_infotrakresearch_com_wp_content_uploads_2026_12_infotrak_vop_nov_2026_media_release_on_dec_1_pdf",
-    "date": "2026-11-07",
-    "pollster": "Infotrak Research",
-    "poll_type": "popularity_rating",
-    "candidate_id": "martha_karua",
-    "candidate": "Martha Karua",
-    "metric": "percentage",
-    "value": 1.0,
-    "source_url": "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf",
-    "model_eligible": true
-  },
-  {
-    "poll_id": "2026_11_07_infotrak_research_popularity_rating_https_www_infotrakresearch_com_wp_content_uploads_2026_12_infotrak_vop_nov_2026_media_release_on_dec_1_pdf",
-    "date": "2026-11-07",
-    "pollster": "Infotrak Research",
-    "poll_type": "popularity_rating",
-    "candidate_id": "ndindi_nyoro",
-    "candidate": "Ndindi Nyoro",
-    "metric": "percentage",
-    "value": 2.0,
-    "source_url": "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf",
-    "model_eligible": true
-  },
-  {
-    "poll_id": "2026_11_07_infotrak_research_popularity_rating_https_www_infotrakresearch_com_wp_content_uploads_2026_12_infotrak_vop_nov_2026_media_release_on_dec_1_pdf",
-    "date": "2026-11-07",
-    "pollster": "Infotrak Research",
-    "poll_type": "popularity_rating",
-    "candidate_id": "rigathi_gachagua",
-    "candidate": "Rigathi Gachagua",
-    "metric": "percentage",
-    "value": 7.0,
-    "source_url": "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf",
-    "model_eligible": true
-  },
-  {
-    "poll_id": "2026_11_07_infotrak_research_popularity_rating_https_www_infotrakresearch_com_wp_content_uploads_2026_12_infotrak_vop_nov_2026_media_release_on_dec_1_pdf",
-    "date": "2026-11-07",
-    "pollster": "Infotrak Research",
-    "poll_type": "popularity_rating",
-    "candidate_id": "william_ruto",
-    "candidate": "William Ruto",
-    "metric": "percentage",
-    "value": 37.0,
-    "source_url": "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf",
-    "model_eligible": true
-  },
-  {
     "poll_id": "2026_11_12_tifa_research_preferred_presidential_candidate_https_www_tifaresearch_com_wp_content_uploads_2023_03_tifa_polls_presidential_race_running_mates_and_political_parties_12_",
     "date": "2026-11-12",
     "pollster": "TIFA Research",
@@ -1344,6 +1248,18 @@
     "model_eligible": true
   },
   {
+    "poll_id": "2026_12_01_infotrak_research_popularity_rating_https_www_infotrakresearch_com_wp_content_uploads_2026_12_infotrak_vop_nov_2026_media_release_on_dec_1_pdf",
+    "date": "2026-12-01",
+    "pollster": "Infotrak Research",
+    "poll_type": "popularity_rating",
+    "candidate_id": "david_maraga",
+    "candidate": "David Maraga",
+    "metric": "percentage",
+    "value": 1.0,
+    "source_url": "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf",
+    "model_eligible": false
+  },
+  {
     "poll_id": "2026_12_01_infotrak_research_preferred_presidential_candidate_https_ntvkenya_co_ke_news_infotrak_poll_ruto_leads_with_sifuna_second",
     "date": "2026-12-01",
     "pollster": "Infotrak Research",
@@ -1353,6 +1269,18 @@
     "metric": "percentage",
     "value": 0.7,
     "source_url": "https://ntvkenya.co.ke/news/infotrak-poll-ruto-leads-with-sifuna-second/",
+    "model_eligible": false
+  },
+  {
+    "poll_id": "2026_12_01_infotrak_research_popularity_rating_https_www_infotrakresearch_com_wp_content_uploads_2026_12_infotrak_vop_nov_2026_media_release_on_dec_1_pdf",
+    "date": "2026-12-01",
+    "pollster": "Infotrak Research",
+    "poll_type": "popularity_rating",
+    "candidate_id": "edwin_sifuna",
+    "candidate": "Edwin Sifuna",
+    "metric": "percentage",
+    "value": 29.0,
+    "source_url": "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf",
     "model_eligible": false
   },
   {
@@ -1368,6 +1296,18 @@
     "model_eligible": false
   },
   {
+    "poll_id": "2026_12_01_infotrak_research_popularity_rating_https_www_infotrakresearch_com_wp_content_uploads_2026_12_infotrak_vop_nov_2026_media_release_on_dec_1_pdf",
+    "date": "2026-12-01",
+    "pollster": "Infotrak Research",
+    "poll_type": "popularity_rating",
+    "candidate_id": "fred_matiang_i",
+    "candidate": "Fred Matiang'i",
+    "metric": "percentage",
+    "value": 7.0,
+    "source_url": "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf",
+    "model_eligible": false
+  },
+  {
     "poll_id": "2026_12_01_infotrak_research_preferred_presidential_candidate_https_ntvkenya_co_ke_news_infotrak_poll_ruto_leads_with_sifuna_second",
     "date": "2026-12-01",
     "pollster": "Infotrak Research",
@@ -1377,6 +1317,18 @@
     "metric": "percentage",
     "value": 7,
     "source_url": "https://ntvkenya.co.ke/news/infotrak-poll-ruto-leads-with-sifuna-second/",
+    "model_eligible": false
+  },
+  {
+    "poll_id": "2026_12_01_infotrak_research_popularity_rating_https_www_infotrakresearch_com_wp_content_uploads_2026_12_infotrak_vop_nov_2026_media_release_on_dec_1_pdf",
+    "date": "2026-12-01",
+    "pollster": "Infotrak Research",
+    "poll_type": "popularity_rating",
+    "candidate_id": "kalonzo_musyoka",
+    "candidate": "Kalonzo Musyoka",
+    "metric": "percentage",
+    "value": 6.0,
+    "source_url": "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf",
     "model_eligible": false
   },
   {
@@ -1392,6 +1344,18 @@
     "model_eligible": false
   },
   {
+    "poll_id": "2026_12_01_infotrak_research_popularity_rating_https_www_infotrakresearch_com_wp_content_uploads_2026_12_infotrak_vop_nov_2026_media_release_on_dec_1_pdf",
+    "date": "2026-12-01",
+    "pollster": "Infotrak Research",
+    "poll_type": "popularity_rating",
+    "candidate_id": "martha_karua",
+    "candidate": "Martha Karua",
+    "metric": "percentage",
+    "value": 1.0,
+    "source_url": "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf",
+    "model_eligible": false
+  },
+  {
     "poll_id": "2026_12_01_infotrak_research_preferred_presidential_candidate_https_ntvkenya_co_ke_news_infotrak_poll_ruto_leads_with_sifuna_second",
     "date": "2026-12-01",
     "pollster": "Infotrak Research",
@@ -1401,6 +1365,18 @@
     "metric": "percentage",
     "value": 1,
     "source_url": "https://ntvkenya.co.ke/news/infotrak-poll-ruto-leads-with-sifuna-second/",
+    "model_eligible": false
+  },
+  {
+    "poll_id": "2026_12_01_infotrak_research_popularity_rating_https_www_infotrakresearch_com_wp_content_uploads_2026_12_infotrak_vop_nov_2026_media_release_on_dec_1_pdf",
+    "date": "2026-12-01",
+    "pollster": "Infotrak Research",
+    "poll_type": "popularity_rating",
+    "candidate_id": "ndindi_nyoro",
+    "candidate": "Ndindi Nyoro",
+    "metric": "percentage",
+    "value": 2.0,
+    "source_url": "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf",
     "model_eligible": false
   },
   {
@@ -1416,6 +1392,18 @@
     "model_eligible": false
   },
   {
+    "poll_id": "2026_12_01_infotrak_research_popularity_rating_https_www_infotrakresearch_com_wp_content_uploads_2026_12_infotrak_vop_nov_2026_media_release_on_dec_1_pdf",
+    "date": "2026-12-01",
+    "pollster": "Infotrak Research",
+    "poll_type": "popularity_rating",
+    "candidate_id": "rigathi_gachagua",
+    "candidate": "Rigathi Gachagua",
+    "metric": "percentage",
+    "value": 7.0,
+    "source_url": "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf",
+    "model_eligible": false
+  },
+  {
     "poll_id": "2026_12_01_infotrak_research_preferred_presidential_candidate_https_ntvkenya_co_ke_news_infotrak_poll_ruto_leads_with_sifuna_second",
     "date": "2026-12-01",
     "pollster": "Infotrak Research",
@@ -1425,6 +1413,18 @@
     "metric": "percentage",
     "value": 7,
     "source_url": "https://ntvkenya.co.ke/news/infotrak-poll-ruto-leads-with-sifuna-second/",
+    "model_eligible": false
+  },
+  {
+    "poll_id": "2026_12_01_infotrak_research_popularity_rating_https_www_infotrakresearch_com_wp_content_uploads_2026_12_infotrak_vop_nov_2026_media_release_on_dec_1_pdf",
+    "date": "2026-12-01",
+    "pollster": "Infotrak Research",
+    "poll_type": "popularity_rating",
+    "candidate_id": "william_ruto",
+    "candidate": "William Ruto",
+    "metric": "percentage",
+    "value": 37.0,
+    "source_url": "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf",
     "model_eligible": false
   },
   {

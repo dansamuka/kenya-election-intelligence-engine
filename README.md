@@ -25,7 +25,24 @@ data/polls_data.json
 
 ## Backend automation
 
-The GitHub Action at `.github/workflows/update-polls.yml` runs the backend scraper on a schedule and commits updated JSON files.
+The GitHub Action at `.github/workflows/update-polls.yml` runs the backend scraper every Monday, refreshes the averages at midnight Nairobi time every day, commits updated JSON files, and then notifies VoteWatch. It is the only workflow that notifies VoteWatch, and it does so only after its own refresh has been committed. `.github/workflows/tests.yml` runs the test suite on every change to `backend/`, `data/` or `index.html`.
+
+Run `python backend/refresh_poll_outputs.py` to import canonical reviewed records,
+rebuild normalized evidence, both polling averages, momentum, uncertainty,
+national threshold diagnostics and scenario sensitivities. The scraper also
+imports reviewed records and prevents automatic copies of reviewed reports or
+future-dated extractions from re-entering the ledger. Regression checks run with
+`python -m unittest discover -s backend/tests`.
+
+`data/model/poll_refresh_status.json` records refresh coverage. The archived
+July MRP-lite outputs require original upstream geography/forecast inputs absent
+from this checkout; they remain historical snapshots. Current VoteWatch county,
+ward, coalition and Monte Carlo scenarios recalculate separately from the
+synchronized polling ledger and its own checked geography dataset.
+
+### Reviewing scraped polls
+
+The scraper publishes what it extracts for transparency, but every automated record is written with `"model_eligible": false` and `"methodology_status": "awaiting_manual_review_automated_extraction"`. It counts only in the all-published average until someone checks it against the pollster's report, corrects any field (date, sample size, figures), and sets `model_eligible` to `true`. The model treats a missing flag as not eligible.
 
 Manual run:
 
@@ -51,6 +68,19 @@ This prototype is for aggregate, source-transparent political analysis. It does 
 
 See `ARCHITECTURE_REWORK.md` for the full architecture, modeling strategy, limitations, and recommended upgrades.
 
+### Rolling polling window
+
+The default weighted average uses the preceding three calendar months by stored
+poll date (release date for most polls; documented fieldwork end for Stats Kenya).
+On 1 December 2026 the inclusive cutoff is 1 September 2026. Recency, sample and
+pollster weighting still apply within this window. Both polling universes have
+separate full-history comparisons; historical charts retain the entire ledger.
+The engine refreshes the cutoff daily at midnight Nairobi time.
+
+### Indicative range
+
+The shaded range around each average is an indicative range, not a calibrated 95% confidence interval. It is 1.96 times the standard error of the weighted average, using the spread between polls but never less than each poll's own sampling error (p(100-p)/n, with n = 1,000 assumed where a poll publishes none), and never narrower than ±3.5 points to allow for house effects and model error. Output files keep the field names `lower_95` and `upper_95` for compatibility and add `interval_label` and `interval_method`.
+
 ## Phase 0 governance layer
 
 Phase 0 has been implemented to define the product rules before deeper modeling work proceeds. See:
@@ -68,9 +98,9 @@ Core rule: the system supports aggregate, source-transparent election analysis o
 
 Phase 1 has been implemented to turn the prototype's approved poll records into a normalized, auditable data layer. See:
 
-- `PHASE_1_DATA_FOUNDATION.md`
-- `DATA_DICTIONARY.md`
-- `PUBLIC_DATA_SOURCE_PLAN.md`
+- `PHASE_1_DATA_FOUNDATION.md` (not in this repository)
+- `DATA_DICTIONARY.md` (not in this repository)
+- `PUBLIC_DATA_SOURCE_PLAN.md` (not in this repository)
 - `backend/data_foundation.py`
 - `data/foundation/manifest.json`
 - `data/foundation/data_quality_report.json`
@@ -142,6 +172,10 @@ data/scenarios/scenario_quality_report.json
 ```
 
 Important caveat: Phase 5 is a scenario stress-test layer, not a validated election forecast, not true MRP, and not an MP-seat forecast. It is designed for aggregate public-interest or advisory analysis only and remains subject to the Phase 0 ethics guardrails.
+
+## Archived phases (6A–20)
+
+> **These phases are not reproducible from this repository.** Their inputs (`Kenya_Ward_Electoral_Database_v3_COMPLETE.xlsx`, `data/geography/`, `data/official_sources/`) and most of their outputs (`data/elections/`, `data/forecast/`, `data/strategy/`, `data/validation/`, `data/warehouse/`, `data/api/`, `deploy/`) are not committed here, so `python backend/run_pipeline.py` stops at `ward_data_ingestion.py`. The figures quoted below (validation scores, readiness percentages, row counts) describe the original working package and cannot be re-checked from this checkout. The code is kept for reference. `backend/refresh_poll_outputs.py` reports which of these builders it skipped in `data/model/poll_refresh_status.json`.
 
 ## Phase 6A — Forecast Data Bridge
 
@@ -390,71 +424,7 @@ Honest caveat: the grid is complete as an implementation artifact, but remains a
 Phase 20 registers the official KNBS 2019 KPHC Volume III and IV sources and adds a strict reviewed-row ingestion gate for replacing the Phase 19 estimated demographic grid with certified KNBS age-sex/education table rows.
 
 Honest status in this package: the implementation and API endpoints are complete, but no certified KNBS constituency/sub-county cells were created because reviewed Volume III/IV extraction rows and a reviewed IEBC constituency crosswalk were not bundled. The Phase 19 estimated grid therefore remains in use until the reviewed rows are supplied.
-# Poll refresh: 1 December 2026
 
-The Infotrak release reported by NTV and corroborating coverage is recorded in
-`data/manual_sources/infotrak_2026-12-01_presidential_preference.json`. It reports
-Ruto 37%, Sifuna 29%, Kalonzo 8%, Matiang'i 7%, Gachagua 7%, Nyoro 2%, Karua 1%
-and Maraga 0.7%, plus other candidates 0.3%, undecided 7% and no response 1%.
-The release date is distinct from the reported 24–26 November fieldwork.
+## Changes
 
-The original pollster report has not been directly reviewed. The observation is
-included in the all-published descriptive average and held out of the
-model-eligible-only average. Separate opposition-ticket/flagbearer questions and
-partial regional press figures are not independent national observations.
-
-Run `python backend/refresh_poll_outputs.py` to import canonical reviewed records,
-rebuild normalized evidence, both polling averages, momentum, uncertainty,
-national threshold diagnostics and scenario sensitivities. The scraper also
-imports reviewed records and prevents automatic copies of reviewed reports or
-future-dated extractions from re-entering the ledger. Regression checks run with
-`python -m unittest discover -s backend/tests`.
-
-`data/model/poll_refresh_status.json` records refresh coverage. The archived
-July MRP-lite outputs require original upstream geography/forecast inputs absent
-from this checkout; they remain historical snapshots. Current VoteWatch county,
-ward, coalition and Monte Carlo scenarios recalculate separately from the
-synchronized polling ledger and its own checked geography dataset.
-
-## Rolling polling window
-
-The default weighted average uses the preceding three calendar months by stored
-poll date (release date for most polls; documented fieldwork end for Stats Kenya).
-On 1 December 2026 the inclusive cutoff is 1 September 2026. Recency, sample and
-pollster weighting still apply within this window. Both polling universes have
-separate full-history comparisons; historical charts retain the entire ledger.
-The engine refreshes the cutoff daily at midnight Nairobi time.
-
-## Poll ledger review: 2 December 2026
-
-Corrections found while reviewing VoteWatch, which synchronizes from this ledger:
-
-- **Infotrak, released 13 July 2026** (fieldwork 22–26 June, n=3,000). The
-  automated extraction of the release page read Kalonzo Musyoka as 4% (published
-  13%), added Ndindi Nyoro at 5% (not in the published list), left out Babu Owino
-  (3%), dated the poll 23 July and recorded fieldwork as "22". A reviewed record in
-  `data/manual_sources/infotrak_2026-07-13_presidential_preference.json` now
-  supersedes it: Ruto 32, Kalonzo 13, Sifuna 12, Matiang'i 12, Gachagua 4, Babu
-  Owino 3, Maraga 2, Karua 1, other candidates 1, prefer not to say 3, undecided 18.
-- **Infotrak "Mulembe Nation" poll** (29 December 2025, n=600) is a survey of five
-  Western counties, not a national poll, and its 31% for Sifuna came from a
-  separate "most influential leader" question. It is now recorded as regional
-  (`infotrak_2026-01-08_western_kenya_presidential_preference.json`, Ruto's 25%
-  only), and national averages take national polls only.
-- **TIFA's August and November 2025 waves** were dated 1 August and 1 November,
-  before any interview took place, because the chart parser stamps each wave with
-  the first of its month. They are now dated at their fieldwork ends (3 September
-  and 17 November 2025), in the ledger and in `backend/extractors/pdf_parser.py`.
-- **Omitted names.** In the presidential vote-intention averages, a name a poll
-  does not list now counts at an equal share of that poll's "other candidates"
-  figure (zero where it reports none), split among every name the ledger's
-  national polls have published that it does not list. Before, the name was simply
-  skipped, so a candidate listed in one poll was averaged as if every other poll
-  agreed: Babu Owino stood at 7.0% in the full-history average on a single poll
-  and is now 0.4%. `raw_poll_count` still counts the polls that publish the name;
-  `imputed_poll_count` counts the others. Popularity ratings are not imputed.
-- **Manual review tiers.** When duplicate copies of a poll are deduplicated, every
-  `MANUALLY_VERIFIED*` tier now outranks automated extraction; the external tier
-  had ranked below `AUTO_ACCEPTED`.
-
-Regression checks for each are in `backend/tests/test_poll_refresh.py`.
+See [CHANGELOG.md](CHANGELOG.md) for dated poll-ledger reviews and model changes.

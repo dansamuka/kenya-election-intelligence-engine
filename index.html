@@ -929,7 +929,7 @@ function renderRaceStrip(){
   const fresh=!ol;
   if(fresh){
     host.innerHTML='';
-    ol=el('ol','rs');ol.setAttribute('aria-label','Polling average with 95% uncertainty range');
+    ol=el('ol','rs');ol.setAttribute('aria-label','Polling average with indicative uncertainty range');
     ol.style.setProperty('--x50',(rsX(50)*100).toFixed(2)+'%');
     ol.innerHTML=`<li class="rs-axis" aria-hidden="true"><span></span><span></span><span class="rs-track">
       ${[0,10,20,30,40].map(t=>`<span class="t" style="--x:${(rsX(t)*100).toFixed(2)}%">${t}</span>`).join('')}
@@ -968,7 +968,7 @@ function renderRaceStrip(){
   const a=top[0], b=top[1];
   const overlap=b&&!(a.lower_95>b.upper_95||b.lower_95>a.upper_95);
   $('#rsSummary').innerHTML=`<b>${esc(a.candidate)} ${f1(a.weighted_average)}%</b> · ${f1(50-a.weighted_average)} pts short of 50%`+
-    (b?` · ${f1(a.weighted_average-b.weighted_average)} pts ahead of ${esc(surname(b.candidate))}; ranges ${overlap?'overlap':'don’t overlap'}`:'')+
+    (b?` · ${f1(a.weighted_average-b.weighted_average)} pts ahead of ${esc(surname(b.candidate))}; indicative ranges ${overlap?'overlap':'don’t overlap'}`:'')+
     `. ${DATA.pollWindow==='all'?'Full history.':'Last 3 months'+(a.window_start?' ('+fmtDate(a.window_start)+'–'+fmtDate(a.as_of)+')':'')+'.'} ${DATA.includeUnvalidated?'Includes methodology-held polls.':'Model-eligible polls only.'} A polling summary, not a forecast.`;
 
   const rest=rows.slice(6);
@@ -1062,7 +1062,7 @@ function renderNationalGauge(){
     <span class="nat-lab bot win" style="left:50%">50% + 1</span>
     <span class="nat-lab bot" style="left:100%;transform:translateX(-100%)">100%</span>`;
   const gap=50-a.weighted_average;
-  $('#natNote').innerHTML=`Shaded: the 95% range of the highest polling average (${f1(lo)}–${f1(hi)}%). National share only; it says nothing about the county test.`;
+  $('#natNote').innerHTML=`Shaded: the indicative range of the highest polling average, ${f1(lo)}–${f1(hi)}% (not a calibrated 95% interval). National share only; it says nothing about the county test.`;
   $('#rulesAnswer').innerHTML=`<b>${esc(surname(a.candidate))} ${f1(a.weighted_average)}%</b> — ${gap>=0?`<b>${f1(gap)} pts short</b> of an outright national majority`:`<b>${f1(-gap)} pts above</b> 50%`}. The county test can't be measured yet.`;
 }
 
@@ -1106,7 +1106,7 @@ function buildTrend(){
   const leg=el('div','legend-row meta',`<span><svg width="12" height="12" aria-hidden="true"><circle cx="6" cy="6" r="4" fill="var(--ink-3)"/></svg>Model-eligible poll</span>
     <span><svg width="12" height="12" aria-hidden="true"><circle cx="6" cy="6" r="4" fill="var(--surface-2)" stroke="var(--ink-3)" stroke-width="2"/></svg>Methodology-held poll</span>
     <span><svg width="18" height="12" aria-hidden="true"><path d="M1 6h16" stroke="var(--ink-3)" stroke-width="2.5"/></svg>Smoothed trend (45-day window)</span>
-    <span><svg width="10" height="14" aria-hidden="true"><path d="M5 1v12" stroke="var(--ink-3)" stroke-width="5" stroke-linecap="round" opacity=".3"/></svg>Today's average, 95% range</span>`);
+    <span><svg width="10" height="14" aria-hidden="true"><path d="M5 1v12" stroke="var(--ink-3)" stroke-width="5" stroke-linecap="round" opacity=".3"/></svg>Today's average, indicative range</span>`);
   body.appendChild(leg);
 
   const top=presidentialAverageRows()[0];
