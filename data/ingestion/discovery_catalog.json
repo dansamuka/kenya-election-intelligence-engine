@@ -355,26 +355,6 @@
     "discovery_error": null
   },
   {
-    "source_id": "d74528a4e7fd8f1711a5",
-    "pollster": "Infotrak Research",
-    "title": "Next",
-    "page_url": "https://www.infotrakresearch.com/category/political-polls/page/2/",
-    "pdf_url": null,
-    "source_url": "https://www.infotrakresearch.com/category/political-polls/page/2/",
-    "source_class": "official_article_or_archive_candidate",
-    "relevance_score": 12,
-    "matched_terms": [
-      "political"
-    ],
-    "priority": "low",
-    "recommended_action": "fetch_page_extract_pdf_links",
-    "published_date": null,
-    "processing_status": "rejected",
-    "sha256": "7d91fc4b0a9a282bcf632591f542da71e9a749abccba4d041f79771196c8a952",
-    "discovery_origin": "sources_registry",
-    "discovery_error": null
-  },
-  {
     "source_id": "2ae94677b7182607e1bd",
     "pollster": "Infotrak Research",
     "title": "Political Polls – InfoTrak",
@@ -391,6 +371,26 @@
     "published_date": null,
     "processing_status": "rejected",
     "sha256": "13d1b03aa57b2d51878f0ab57a0adf06ed1e362ff1c42e490e7ed13f34a1bd75",
+    "discovery_origin": "sources_registry",
+    "discovery_error": null
+  },
+  {
+    "source_id": "d74528a4e7fd8f1711a5",
+    "pollster": "Infotrak Research",
+    "title": "Political Polls – Page 2 – InfoTrak",
+    "page_url": "https://www.infotrakresearch.com/category/political-polls/page/2/",
+    "pdf_url": null,
+    "source_url": "https://www.infotrakresearch.com/category/political-polls/page/2/",
+    "source_class": "official_article_or_archive_candidate",
+    "relevance_score": 12,
+    "matched_terms": [
+      "political"
+    ],
+    "priority": "low",
+    "recommended_action": "fetch_page_extract_pdf_links",
+    "published_date": null,
+    "processing_status": "rejected",
+    "sha256": "7d91fc4b0a9a282bcf632591f542da71e9a749abccba4d041f79771196c8a952",
     "discovery_origin": "sources_registry",
     "discovery_error": null
   },

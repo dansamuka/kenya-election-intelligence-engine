@@ -49,6 +49,28 @@
     "date": "2025-11-17",
     "fieldwork_dates": "10–17 November 2025",
     "pollster": "TIFA Research",
+    "poll_type": "preferred_presidential_aspirant",
+    "question_text": "Whether or not you have ever voted or intend to vote in the future, whom would you like to win the 2027 presidential election?",
+    "geography": "Kenya",
+    "sample_size": 2053,
+    "figures": {
+      "William Ruto": 25,
+      "Kalonzo Musyoka": 18,
+      "Fred Matiang'i": 16,
+      "Rigathi Gachagua": 8,
+      "Edwin Sifuna": 10
+    },
+    "source_title": "TIFA National Poll 2026: Political Alignments and 2027 Election Prospects",
+    "source_url": "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Research_Political-Alignments-and-2027-Election-Prospects_14-May-2026.pdf",
+    "extraction_status": "MANUALLY_VERIFIED",
+    "extraction_confidence": null,
+    "notes": "Extracted from TIFA grouped chart wave: November 2025 | Automated extraction failed (source fetch could not resolve DNS at build time; see data/sources_registry.json and data/review_queue.json for the failed attempt). Figures were entered manually and cross-checked against public news coverage of this release. | Sample size and fieldwork dates confirmed via public reporting (Nairobi Wire, 19 Dec 2025): n=2,053, margin of error ±2.16%. | Dated 2025-11-17, the fieldwork end (was 2025-11-01, a month placeholder from the chart parser); figures as reported in TIFA's later release.",
+    "model_eligible": true
+  },
+  {
+    "date": "2025-11-17",
+    "fieldwork_dates": "10–17 November 2025",
+    "pollster": "TIFA Research",
     "poll_type": "popularity_rating",
     "question_text": null,
     "geography": "Kenya",
@@ -68,28 +90,6 @@
     "model_eligible": false,
     "methodology_status": "awaiting_manual_review_automated_extraction",
     "sample_size_note": "Automated value 2025 removed on 2026-12-12: the parser read a year as the sample size. Enter the published sample size when this record is reviewed."
-  },
-  {
-    "date": "2025-11-17",
-    "fieldwork_dates": "10–17 November 2025",
-    "pollster": "TIFA Research",
-    "poll_type": "preferred_presidential_aspirant",
-    "question_text": "Whether or not you have ever voted or intend to vote in the future, whom would you like to win the 2027 presidential election?",
-    "geography": "Kenya",
-    "sample_size": 2053,
-    "figures": {
-      "William Ruto": 25,
-      "Kalonzo Musyoka": 18,
-      "Fred Matiang'i": 16,
-      "Rigathi Gachagua": 8,
-      "Edwin Sifuna": 10
-    },
-    "source_title": "TIFA National Poll 2026: Political Alignments and 2027 Election Prospects",
-    "source_url": "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Research_Political-Alignments-and-2027-Election-Prospects_14-May-2026.pdf",
-    "extraction_status": "MANUALLY_VERIFIED",
-    "extraction_confidence": null,
-    "notes": "Extracted from TIFA grouped chart wave: November 2025 | Automated extraction failed (source fetch could not resolve DNS at build time; see data/sources_registry.json and data/review_queue.json for the failed attempt). Figures were entered manually and cross-checked against public news coverage of this release. | Sample size and fieldwork dates confirmed via public reporting (Nairobi Wire, 19 Dec 2025): n=2,053, margin of error ±2.16%. | Dated 2025-11-17, the fieldwork end (was 2025-11-01, a month placeholder from the chart parser); figures as reported in TIFA's later release.",
-    "model_eligible": true
   },
   {
     "date": "2025-12-28",
@@ -176,6 +176,28 @@
     "date": "2026-05-14",
     "fieldwork_dates": "May 2026",
     "pollster": "TIFA Research",
+    "poll_type": "preferred_presidential_aspirant",
+    "question_text": "Whether or not you have ever voted or intend to vote in the future, whom would you like to win the 2027 presidential election?",
+    "geography": "Kenya",
+    "sample_size": 2013,
+    "figures": {
+      "William Ruto": 24,
+      "Kalonzo Musyoka": 19,
+      "Fred Matiang'i": 16,
+      "Rigathi Gachagua": 6,
+      "Edwin Sifuna": 9
+    },
+    "source_title": "TIFA National Poll 2026: 1st Release on Political Alignments and 2027 Election Prospects",
+    "source_url": "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Research_Political-Alignments-and-2027-Election-Prospects_14-May-2026.pdf",
+    "extraction_status": "MANUALLY_VERIFIED",
+    "extraction_confidence": null,
+    "notes": "Extracted from TIFA grouped chart wave: May 2026 | Automated extraction failed at first attempt (DNS resolution error in the original build sandbox); figures were entered manually and cross-checked against public news coverage of this release. | Sample size and question text confirmed via public reporting of the May 2026 release (margin of error ±2.18%, fieldwork May 2–11 2026, n=2,013 across 47 counties). | CORRECTED 2026-07-08: a subsequent automated GitHub Actions run reached the real PDF (real internet access on the runner, unlike the original sandbox) but its chart-parsing logic misread the values (produced Ruto=2.0, Kalonzo=3.0, Matiang'i=14.0, Gachagua=9.0, Sifuna=10.0 at a false 0.98 confidence) and silently overwrote this manually-verified record, because the dedup logic ranked records by raw confidence number and treated this record's null confidence (a human verified it directly, so there is no extractor confidence to report) as 0, lower than the wrong automated extraction's 0.98. That dedup bug is fixed in backend/poll_tracker.py (manual verification now always outranks automated extraction). Figures restored to the correct, manually-verified values.",
+    "model_eligible": true
+  },
+  {
+    "date": "2026-05-14",
+    "fieldwork_dates": "May 2026",
+    "pollster": "TIFA Research",
     "poll_type": "popularity_rating",
     "question_text": null,
     "geography": "Kenya",
@@ -195,28 +217,6 @@
     "model_eligible": false,
     "methodology_status": "awaiting_manual_review_automated_extraction",
     "sample_size_note": "Automated value 2025 removed on 2026-12-12: the parser read a year as the sample size. Enter the published sample size when this record is reviewed."
-  },
-  {
-    "date": "2026-05-14",
-    "fieldwork_dates": "May 2026",
-    "pollster": "TIFA Research",
-    "poll_type": "preferred_presidential_aspirant",
-    "question_text": "Whether or not you have ever voted or intend to vote in the future, whom would you like to win the 2027 presidential election?",
-    "geography": "Kenya",
-    "sample_size": 2013,
-    "figures": {
-      "William Ruto": 24,
-      "Kalonzo Musyoka": 19,
-      "Fred Matiang'i": 16,
-      "Rigathi Gachagua": 6,
-      "Edwin Sifuna": 9
-    },
-    "source_title": "TIFA National Poll 2026: 1st Release on Political Alignments and 2027 Election Prospects",
-    "source_url": "https://www.tifaresearch.com/wp-content/uploads/2023/03/TIFA-Research_Political-Alignments-and-2027-Election-Prospects_14-May-2026.pdf",
-    "extraction_status": "MANUALLY_VERIFIED",
-    "extraction_confidence": null,
-    "notes": "Extracted from TIFA grouped chart wave: May 2026 | Automated extraction failed at first attempt (DNS resolution error in the original build sandbox); figures were entered manually and cross-checked against public news coverage of this release. | Sample size and question text confirmed via public reporting of the May 2026 release (margin of error ±2.18%, fieldwork May 2–11 2026, n=2,013 across 47 counties). | CORRECTED 2026-07-08: a subsequent automated GitHub Actions run reached the real PDF (real internet access on the runner, unlike the original sandbox) but its chart-parsing logic misread the values (produced Ruto=2.0, Kalonzo=3.0, Matiang'i=14.0, Gachagua=9.0, Sifuna=10.0 at a false 0.98 confidence) and silently overwrote this manually-verified record, because the dedup logic ranked records by raw confidence number and treated this record's null confidence (a human verified it directly, so there is no extractor confidence to report) as 0, lower than the wrong automated extraction's 0.98. That dedup bug is fixed in backend/poll_tracker.py (manual verification now always outranks automated extraction). Figures restored to the correct, manually-verified values.",
-    "model_eligible": true
   },
   {
     "date": "2026-07-13",
@@ -507,6 +507,32 @@
     "notes": "Verified against the official TIFA report, printed pages 7, 27 and 40, and official release page. Preferred winner among all adults; not a likely-voter estimate, expected-winner prediction, or election win probability. Six named candidates are stored in figures; other/undecided/none/no response are separate response categories. Printed page 7 groups None/NR at 4%; page 27 separates None 2% and No response 2%. Published rounded national values sum to 101%; preserved without rescaling. Only the current wave is imported; historical bars in this report are not new independent polls. Included in the existing presidential preference summary under the repository comparability rules."
   },
   {
+    "date": "2026-11-26",
+    "fieldwork_dates": "24-26",
+    "pollster": "Infotrak Research",
+    "poll_type": "popularity_rating",
+    "question_text": null,
+    "geography": "Kenya",
+    "sample_size": 5000,
+    "figures": {
+      "William Ruto": 37.0,
+      "Kalonzo Musyoka": 6.0,
+      "Fred Matiang'i": 7.0,
+      "Rigathi Gachagua": 7.0,
+      "Edwin Sifuna": 29.0,
+      "Ndindi Nyoro": 2.0,
+      "Martha Karua": 1.0,
+      "David Maraga": 1.0
+    },
+    "source_title": "INFOTRAK VOICE OF THE PEOPLE POLL, NOVEMBER 2026",
+    "source_url": "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf",
+    "extraction_status": "AUTO_ACCEPTED",
+    "extraction_confidence": 0.98,
+    "model_eligible": false,
+    "methodology_status": "awaiting_manual_review_automated_extraction",
+    "notes": "Candidate percentages, poll type, and date were identified."
+  },
+  {
     "date": "2026-11-27",
     "release_date": "2026-11-27",
     "fieldwork_dates": "2–27 November 2026",
@@ -538,34 +564,6 @@
     "model_eligible": true,
     "methodology_status": "PRIMARY_METHODOLOGY_REVIEWED_WITH_COVERAGE_CAVEAT",
     "notes": "Weighted share of all respondents; adults 18+ across 47 counties; random Safaricom numbers, CATI, county weighting to 2022 valid votes capped at 3. Fieldwork end used as date. Nyoro replaced Oburu Odinga and Okiya Omtata on the ballot. Primary reports disclose sample, fieldwork, CATI, county weights and weighted margin of error. Safaricom-only frame and historical turnout weights remain limitations; conservative pollster prior retained."
-  },
-  {
-    "date": "2026-12-01",
-    "fieldwork_dates": "24-26 November 2026",
-    "pollster": "Infotrak Research",
-    "poll_type": "popularity_rating",
-    "question_text": null,
-    "geography": "Kenya",
-    "sample_size": null,
-    "figures": {
-      "William Ruto": 37.0,
-      "Kalonzo Musyoka": 6.0,
-      "Fred Matiang'i": 7.0,
-      "Rigathi Gachagua": 7.0,
-      "Edwin Sifuna": 29.0,
-      "Ndindi Nyoro": 2.0,
-      "Martha Karua": 1.0,
-      "David Maraga": 1.0
-    },
-    "source_title": "INFOTRAK VOICE OF THE PEOPLE POLL, NOVEMBER 2026",
-    "source_url": "https://www.infotrakresearch.com/wp-content/uploads/2026/12/INFOTRAK_VOP_NOV-2026_MEDIA_RELEASE-ON-DEC-1.pdf",
-    "extraction_status": "AUTO_ACCEPTED",
-    "extraction_confidence": 0.98,
-    "notes": "Candidate percentages, poll type, and date were identified.",
-    "model_eligible": false,
-    "methodology_status": "awaiting_manual_review_automated_extraction",
-    "sample_size_note": "Automated value 2026 removed on 2026-12-12: the parser read a year as the sample size. Enter the published sample size when this record is reviewed.",
-    "date_note": "Corrected on 2026-12-12 from 2026-11-07 (a parser mis-read) to the 1 December 2026 media release date, matching the reviewed Infotrak record for the same survey."
   },
   {
     "date": "2026-12-01",

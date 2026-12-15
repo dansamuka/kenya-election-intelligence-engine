@@ -1,18 +1,18 @@
 [
   {
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "window_months": null,
     "window_start": null,
     "window_date_basis": "poll_record_date",
     "poll_type": "popularity_rating",
     "candidate": "William Ruto",
-    "weighted_average": 30.86,
-    "lower_95": 18.57,
-    "upper_95": 43.14,
-    "uncertainty_margin": 12.29,
+    "weighted_average": 32.21,
+    "lower_95": 19.89,
+    "upper_95": 44.54,
+    "uncertainty_margin": 12.32,
     "interval_label": "indicative_range",
     "interval_method": "Indicative range, not a calibrated 95% confidence interval: 1.96 x the standard error of the weighted average, using the between-poll spread but never less than each poll's own sampling error, with a minimum of +/-3.5 points for house effects and model error.",
-    "effective_poll_count": 2.03,
+    "effective_poll_count": 1.74,
     "raw_poll_count": 4,
     "imputed_poll_count": 0,
     "unvalidated_poll_count": 4,
@@ -22,7 +22,7 @@
       "popularity_rating"
     ],
     "latest_poll_value": 37.0,
-    "latest_poll_date": "2026-12-01",
+    "latest_poll_date": "2026-11-26",
     "latest_pollster": "Infotrak Research",
     "pollsters_in_average": [
       "Infotrak Research",
@@ -35,19 +35,19 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "window_months": null,
     "window_start": null,
     "window_date_basis": "poll_record_date",
     "poll_type": "popularity_rating",
     "candidate": "Edwin Sifuna",
-    "weighted_average": 20.12,
-    "lower_95": 2.99,
-    "upper_95": 37.26,
-    "uncertainty_margin": 17.14,
+    "weighted_average": 22.09,
+    "lower_95": 4.84,
+    "upper_95": 39.34,
+    "uncertainty_margin": 17.25,
     "interval_label": "indicative_range",
     "interval_method": "Indicative range, not a calibrated 95% confidence interval: 1.96 x the standard error of the weighted average, using the between-poll spread but never less than each poll's own sampling error, with a minimum of +/-3.5 points for house effects and model error.",
-    "effective_poll_count": 2.03,
+    "effective_poll_count": 1.74,
     "raw_poll_count": 4,
     "imputed_poll_count": 0,
     "unvalidated_poll_count": 4,
@@ -57,7 +57,7 @@
       "popularity_rating"
     ],
     "latest_poll_value": 29.0,
-    "latest_poll_date": "2026-12-01",
+    "latest_poll_date": "2026-11-26",
     "latest_pollster": "Infotrak Research",
     "pollsters_in_average": [
       "Infotrak Research",
@@ -70,19 +70,19 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "window_months": null,
     "window_start": null,
     "window_date_basis": "poll_record_date",
     "poll_type": "popularity_rating",
     "candidate": "Rigathi Gachagua",
-    "weighted_average": 10.6,
-    "lower_95": 1.81,
-    "upper_95": 19.38,
-    "uncertainty_margin": 8.79,
+    "weighted_average": 9.8,
+    "lower_95": 1.12,
+    "upper_95": 18.48,
+    "uncertainty_margin": 8.68,
     "interval_label": "indicative_range",
     "interval_method": "Indicative range, not a calibrated 95% confidence interval: 1.96 x the standard error of the weighted average, using the between-poll spread but never less than each poll's own sampling error, with a minimum of +/-3.5 points for house effects and model error.",
-    "effective_poll_count": 2.03,
+    "effective_poll_count": 1.74,
     "raw_poll_count": 4,
     "imputed_poll_count": 0,
     "unvalidated_poll_count": 4,
@@ -92,7 +92,7 @@
       "popularity_rating"
     ],
     "latest_poll_value": 7.0,
-    "latest_poll_date": "2026-12-01",
+    "latest_poll_date": "2026-11-26",
     "latest_pollster": "Infotrak Research",
     "pollsters_in_average": [
       "Infotrak Research",
@@ -105,19 +105,19 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "window_months": null,
     "window_start": null,
     "window_date_basis": "poll_record_date",
     "poll_type": "popularity_rating",
     "candidate": "Kalonzo Musyoka",
-    "weighted_average": 9.56,
-    "lower_95": 2.27,
-    "upper_95": 16.85,
-    "uncertainty_margin": 7.29,
+    "weighted_average": 8.77,
+    "lower_95": 1.48,
+    "upper_95": 16.07,
+    "uncertainty_margin": 7.3,
     "interval_label": "indicative_range",
     "interval_method": "Indicative range, not a calibrated 95% confidence interval: 1.96 x the standard error of the weighted average, using the between-poll spread but never less than each poll's own sampling error, with a minimum of +/-3.5 points for house effects and model error.",
-    "effective_poll_count": 2.03,
+    "effective_poll_count": 1.74,
     "raw_poll_count": 4,
     "imputed_poll_count": 0,
     "unvalidated_poll_count": 4,
@@ -127,7 +127,7 @@
       "popularity_rating"
     ],
     "latest_poll_value": 6.0,
-    "latest_poll_date": "2026-12-01",
+    "latest_poll_date": "2026-11-26",
     "latest_pollster": "Infotrak Research",
     "pollsters_in_average": [
       "Infotrak Research",
@@ -140,19 +140,19 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "window_months": null,
     "window_start": null,
     "window_date_basis": "poll_record_date",
     "poll_type": "popularity_rating",
     "candidate": "Fred Matiang'i",
-    "weighted_average": 8.85,
-    "lower_95": 5.13,
-    "upper_95": 12.57,
-    "uncertainty_margin": 3.72,
+    "weighted_average": 8.44,
+    "lower_95": 4.71,
+    "upper_95": 12.17,
+    "uncertainty_margin": 3.73,
     "interval_label": "indicative_range",
     "interval_method": "Indicative range, not a calibrated 95% confidence interval: 1.96 x the standard error of the weighted average, using the between-poll spread but never less than each poll's own sampling error, with a minimum of +/-3.5 points for house effects and model error.",
-    "effective_poll_count": 2.03,
+    "effective_poll_count": 1.74,
     "raw_poll_count": 4,
     "imputed_poll_count": 0,
     "unvalidated_poll_count": 4,
@@ -162,7 +162,7 @@
       "popularity_rating"
     ],
     "latest_poll_value": 7.0,
-    "latest_poll_date": "2026-12-01",
+    "latest_poll_date": "2026-11-26",
     "latest_pollster": "Infotrak Research",
     "pollsters_in_average": [
       "Infotrak Research",
@@ -175,7 +175,7 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "window_months": null,
     "window_start": null,
     "window_date_basis": "poll_record_date",
@@ -197,7 +197,7 @@
       "popularity_rating"
     ],
     "latest_poll_value": 2.0,
-    "latest_poll_date": "2026-12-01",
+    "latest_poll_date": "2026-11-26",
     "latest_pollster": "Infotrak Research",
     "pollsters_in_average": [
       "Infotrak Research"
@@ -208,7 +208,7 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "window_months": null,
     "window_start": null,
     "window_date_basis": "poll_record_date",
@@ -230,7 +230,7 @@
       "popularity_rating"
     ],
     "latest_poll_value": 1.0,
-    "latest_poll_date": "2026-12-01",
+    "latest_poll_date": "2026-11-26",
     "latest_pollster": "Infotrak Research",
     "pollsters_in_average": [
       "Infotrak Research"
@@ -241,7 +241,7 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "window_months": null,
     "window_start": null,
     "window_date_basis": "poll_record_date",
@@ -263,7 +263,7 @@
       "popularity_rating"
     ],
     "latest_poll_value": 1.0,
-    "latest_poll_date": "2026-12-01",
+    "latest_poll_date": "2026-11-26",
     "latest_pollster": "Infotrak Research",
     "pollsters_in_average": [
       "Infotrak Research"
@@ -274,7 +274,7 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "window_months": null,
     "window_start": null,
     "window_date_basis": "poll_record_date",
@@ -326,7 +326,7 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "window_months": null,
     "window_start": null,
     "window_date_basis": "poll_record_date",
@@ -378,7 +378,7 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "window_months": null,
     "window_start": null,
     "window_date_basis": "poll_record_date",
@@ -430,7 +430,7 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "window_months": null,
     "window_start": null,
     "window_date_basis": "poll_record_date",
@@ -482,7 +482,7 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "window_months": null,
     "window_start": null,
     "window_date_basis": "poll_record_date",
@@ -534,7 +534,7 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "window_months": null,
     "window_start": null,
     "window_date_basis": "poll_record_date",
@@ -586,7 +586,7 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "window_months": null,
     "window_start": null,
     "window_date_basis": "poll_record_date",
@@ -638,7 +638,7 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "window_months": null,
     "window_start": null,
     "window_date_basis": "poll_record_date",
@@ -690,7 +690,7 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "window_months": null,
     "window_start": null,
     "window_date_basis": "poll_record_date",
@@ -742,7 +742,7 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "window_months": null,
     "window_start": null,
     "window_date_basis": "poll_record_date",
@@ -794,7 +794,7 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "window_months": null,
     "window_start": null,
     "window_date_basis": "poll_record_date",
@@ -846,7 +846,7 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "window_months": null,
     "window_start": null,
     "window_date_basis": "poll_record_date",
