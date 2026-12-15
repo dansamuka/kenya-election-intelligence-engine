@@ -472,5 +472,30 @@
       "No response": 1
     },
     "notes": "Five headline shares transcribed from the user-supplied NTV graphic dated 1 December 2026 and corroborated by NTV and independent press coverage. Minor candidates and separate response categories are corroborated by Standard, Star and Eastleigh Voice reporting; the complete breakdown sums to 100%. Date is the release date, distinct from reported November fieldwork. Included in all-published descriptive averages and all-polls scenario sensitivity; held out of model-eligible-only calculations pending direct review of the original pollster report and methodology. Opposition-flagbearer and running-mate questions are separate questions and are not added as national presidential vote-intention observations. Partial regional press figures are not treated as complete crosstabs or measured county support."
+  },
+  {
+    "poll_id": "2026_12_15_politrack_africa_preferred_presidential_candidate_https_thekenyatimes_com_breaking_news_ruto_takes_a_commanding_lead_in_2027_presidential_race_as_sifuna_overtakes_kalonz",
+    "date": "2026-12-15",
+    "release_date": "2026-12-15",
+    "fieldwork_dates": "2–9 December 2026 (as reported)",
+    "pollster_id": "politrack_africa",
+    "pollster": "Politrack Africa",
+    "poll_type": "preferred_presidential_candidate",
+    "compatible_group": "presidential_horse_race",
+    "question_text": "Who would you vote for if the General Election were held today? (as reported)",
+    "geography_id": "kenya",
+    "geography": "Kenya",
+    "sample_size": 32374,
+    "source_title": "Politrack Africa – Tracking the Voices of Kenyans: December 2026 (secondary reporting)",
+    "source_url": "https://thekenyatimes.com/breaking-news/ruto-takes-a-commanding-lead-in-2027-presidential-race-as-sifuna-overtakes-kalonzo/",
+    "extraction_status": "MANUALLY_VERIFIED_EXTERNAL",
+    "extraction_confidence": null,
+    "model_eligible": false,
+    "methodology_status": "PARTIALLY_DISCLOSED_PLATFORM_SAMPLE",
+    "response_categories": {
+      "Other candidates": 0.1,
+      "Undecided": 3.3
+    },
+    "notes": "Three headline figures transcribed from the supplied Kenya Times graphic and corroborated by press reporting. Remaining response shares from Pulse Kenya; complete breakdown sums to 100%. Date is release date, not fieldwork date. Consistent with October Politrack treatment, eligible for all-published descriptive polling only, not model-eligible-only calculations. No county-level observations inferred. Separate opposition nomination, party and running-mate questions excluded."
   }
 ]

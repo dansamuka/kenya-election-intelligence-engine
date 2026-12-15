@@ -1438,5 +1438,89 @@
     "value": 37,
     "source_url": "https://ntvkenya.co.ke/news/infotrak-poll-ruto-leads-with-sifuna-second/",
     "model_eligible": false
+  },
+  {
+    "poll_id": "2026_12_15_politrack_africa_preferred_presidential_candidate_https_thekenyatimes_com_breaking_news_ruto_takes_a_commanding_lead_in_2027_presidential_race_as_sifuna_overtakes_kalonz",
+    "date": "2026-12-15",
+    "pollster": "Politrack Africa",
+    "poll_type": "preferred_presidential_candidate",
+    "candidate_id": "edwin_sifuna",
+    "candidate": "Edwin Sifuna",
+    "metric": "percentage",
+    "value": 25,
+    "source_url": "https://thekenyatimes.com/breaking-news/ruto-takes-a-commanding-lead-in-2027-presidential-race-as-sifuna-overtakes-kalonzo/",
+    "model_eligible": false
+  },
+  {
+    "poll_id": "2026_12_15_politrack_africa_preferred_presidential_candidate_https_thekenyatimes_com_breaking_news_ruto_takes_a_commanding_lead_in_2027_presidential_race_as_sifuna_overtakes_kalonz",
+    "date": "2026-12-15",
+    "pollster": "Politrack Africa",
+    "poll_type": "preferred_presidential_candidate",
+    "candidate_id": "fred_matiang_i",
+    "candidate": "Fred Matiang'i",
+    "metric": "percentage",
+    "value": 6.3,
+    "source_url": "https://thekenyatimes.com/breaking-news/ruto-takes-a-commanding-lead-in-2027-presidential-race-as-sifuna-overtakes-kalonzo/",
+    "model_eligible": false
+  },
+  {
+    "poll_id": "2026_12_15_politrack_africa_preferred_presidential_candidate_https_thekenyatimes_com_breaking_news_ruto_takes_a_commanding_lead_in_2027_presidential_race_as_sifuna_overtakes_kalonz",
+    "date": "2026-12-15",
+    "pollster": "Politrack Africa",
+    "poll_type": "preferred_presidential_candidate",
+    "candidate_id": "kalonzo_musyoka",
+    "candidate": "Kalonzo Musyoka",
+    "metric": "percentage",
+    "value": 10.2,
+    "source_url": "https://thekenyatimes.com/breaking-news/ruto-takes-a-commanding-lead-in-2027-presidential-race-as-sifuna-overtakes-kalonzo/",
+    "model_eligible": false
+  },
+  {
+    "poll_id": "2026_12_15_politrack_africa_preferred_presidential_candidate_https_thekenyatimes_com_breaking_news_ruto_takes_a_commanding_lead_in_2027_presidential_race_as_sifuna_overtakes_kalonz",
+    "date": "2026-12-15",
+    "pollster": "Politrack Africa",
+    "poll_type": "preferred_presidential_candidate",
+    "candidate_id": "martha_karua",
+    "candidate": "Martha Karua",
+    "metric": "percentage",
+    "value": 0.7,
+    "source_url": "https://thekenyatimes.com/breaking-news/ruto-takes-a-commanding-lead-in-2027-presidential-race-as-sifuna-overtakes-kalonzo/",
+    "model_eligible": false
+  },
+  {
+    "poll_id": "2026_12_15_politrack_africa_preferred_presidential_candidate_https_thekenyatimes_com_breaking_news_ruto_takes_a_commanding_lead_in_2027_presidential_race_as_sifuna_overtakes_kalonz",
+    "date": "2026-12-15",
+    "pollster": "Politrack Africa",
+    "poll_type": "preferred_presidential_candidate",
+    "candidate_id": "ndindi_nyoro",
+    "candidate": "Ndindi Nyoro",
+    "metric": "percentage",
+    "value": 4,
+    "source_url": "https://thekenyatimes.com/breaking-news/ruto-takes-a-commanding-lead-in-2027-presidential-race-as-sifuna-overtakes-kalonzo/",
+    "model_eligible": false
+  },
+  {
+    "poll_id": "2026_12_15_politrack_africa_preferred_presidential_candidate_https_thekenyatimes_com_breaking_news_ruto_takes_a_commanding_lead_in_2027_presidential_race_as_sifuna_overtakes_kalonz",
+    "date": "2026-12-15",
+    "pollster": "Politrack Africa",
+    "poll_type": "preferred_presidential_candidate",
+    "candidate_id": "rigathi_gachagua",
+    "candidate": "Rigathi Gachagua",
+    "metric": "percentage",
+    "value": 5,
+    "source_url": "https://thekenyatimes.com/breaking-news/ruto-takes-a-commanding-lead-in-2027-presidential-race-as-sifuna-overtakes-kalonzo/",
+    "model_eligible": false
+  },
+  {
+    "poll_id": "2026_12_15_politrack_africa_preferred_presidential_candidate_https_thekenyatimes_com_breaking_news_ruto_takes_a_commanding_lead_in_2027_presidential_race_as_sifuna_overtakes_kalonz",
+    "date": "2026-12-15",
+    "pollster": "Politrack Africa",
+    "poll_type": "preferred_presidential_candidate",
+    "candidate_id": "william_ruto",
+    "candidate": "William Ruto",
+    "metric": "percentage",
+    "value": 45.4,
+    "source_url": "https://thekenyatimes.com/breaking-news/ruto-takes-a-commanding-lead-in-2027-presidential-race-as-sifuna-overtakes-kalonzo/",
+    "model_eligible": false
   }
 ]

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T00:56:36+00:00",
+  "generated_at": "2026-12-15T13:56:50+00:00",
   "phase": "phase_1_data_foundation",
   "prototype_status": "data_foundation_scaffold_with_normalized_poll_layer",
   "records": {
-    "approved_poll_records": 20,
+    "approved_poll_records": 21,
     "source_registry_records": 23,
     "review_queue_records": 12,
-    "poll_results_long_rows": 120
+    "poll_results_long_rows": 127
   },
   "coverage": {
     "pollsters": {
@@ -15,13 +15,13 @@
       "Stats Kenya": 3,
       "Swiss Poll International": 2,
       "Mizani Africa": 1,
-      "Politrack Africa": 1,
+      "Politrack Africa": 2,
       "Research 8020": 1
     },
     "poll_types": {
       "preferred_presidential_aspirant": 7,
       "popularity_rating": 4,
-      "preferred_presidential_candidate": 9
+      "preferred_presidential_candidate": 10
     },
     "candidates": [
       "Babu Owino",
@@ -38,14 +38,14 @@
       "William Ruto"
     ],
     "date_min": "2025-09-03",
-    "date_max": "2026-12-01",
+    "date_max": "2026-12-15",
     "geography_levels_available": [
       "country",
       "county_entities_without_values"
     ]
   },
   "missingness": {
-    "extraction_confidence": 15,
+    "extraction_confidence": 16,
     "sample_size": 5,
     "question_text": 9
   },
