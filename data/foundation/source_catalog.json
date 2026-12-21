@@ -1,5 +1,16 @@
 [
   {
+    "source_id": "2ae94677b7182607e1bd",
+    "pollster": "Infotrak Research",
+    "title": "Careers",
+    "page_url": "https://www.infotrakresearch.com/category/political-polls/",
+    "pdf_url": null,
+    "published_date": null,
+    "processing_status": "rejected",
+    "sha256": "13d1b03aa57b2d51878f0ab57a0adf06ed1e362ff1c42e490e7ed13f34a1bd75",
+    "feeds_public_poll_record": false
+  },
+  {
     "source_id": "9da8f34c97c44ee94853",
     "pollster": "Infotrak Research",
     "title": "CountyTrak 2026: Citizen Ratings of Elected Leaders",
@@ -77,6 +88,17 @@
     "feeds_public_poll_record": false
   },
   {
+    "source_id": "13628c27291888a32798",
+    "pollster": "Infotrak Research",
+    "title": "Infotrak Voice of the People Poll – September 2025",
+    "page_url": "https://www.infotrakresearch.com/infotrak-voice-of-the-people-poll-september-2025/",
+    "pdf_url": null,
+    "published_date": null,
+    "processing_status": "rejected",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "feeds_public_poll_record": false
+  },
+  {
     "source_id": "e299a44d39950380ed68",
     "pollster": "Infotrak Research",
     "title": "Infotrak Voice of the People Poll – September 2025",
@@ -121,17 +143,6 @@
     "feeds_public_poll_record": false
   },
   {
-    "source_id": "2ae94677b7182607e1bd",
-    "pollster": "Infotrak Research",
-    "title": "Political Polls – InfoTrak",
-    "page_url": "https://www.infotrakresearch.com/category/political-polls/",
-    "pdf_url": null,
-    "published_date": null,
-    "processing_status": "rejected",
-    "sha256": "13d1b03aa57b2d51878f0ab57a0adf06ed1e362ff1c42e490e7ed13f34a1bd75",
-    "feeds_public_poll_record": false
-  },
-  {
     "source_id": "d74528a4e7fd8f1711a5",
     "pollster": "Infotrak Research",
     "title": "Political Polls – Page 2 – InfoTrak",
@@ -162,17 +173,6 @@
     "published_date": null,
     "processing_status": "needs_review",
     "sha256": "31e53feded5bbd37c27268c1c2f1ec59971f62659538069c12eb0e549c91b213",
-    "feeds_public_poll_record": false
-  },
-  {
-    "source_id": "13628c27291888a32798",
-    "pollster": "Infotrak Research",
-    "title": "Voice of the People Poll – August 2025",
-    "page_url": "https://www.infotrakresearch.com/infotrak-voice-of-the-people-poll-september-2025/",
-    "pdf_url": null,
-    "published_date": null,
-    "processing_status": "rejected",
-    "sha256": "1c94ccf7ce0996dce73a8b8715b298e7647acbaa164efa17f3dd170545720ce7",
     "feeds_public_poll_record": false
   },
   {

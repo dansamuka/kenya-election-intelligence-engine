@@ -315,6 +315,26 @@
     "discovery_error": null
   },
   {
+    "source_id": "2ae94677b7182607e1bd",
+    "pollster": "Infotrak Research",
+    "title": "Careers",
+    "page_url": "https://www.infotrakresearch.com/category/political-polls/",
+    "pdf_url": null,
+    "source_url": "https://www.infotrakresearch.com/category/political-polls/",
+    "source_class": "official_article_or_archive_candidate",
+    "relevance_score": 12,
+    "matched_terms": [
+      "political"
+    ],
+    "priority": "low",
+    "recommended_action": "fetch_page_extract_pdf_links",
+    "published_date": null,
+    "processing_status": "rejected",
+    "sha256": "13d1b03aa57b2d51878f0ab57a0adf06ed1e362ff1c42e490e7ed13f34a1bd75",
+    "discovery_origin": "sources_registry",
+    "discovery_error": null
+  },
+  {
     "source_id": "f98574cfd387a9fd4a1c",
     "pollster": "Infotrak Research",
     "title": "Mulembe Nation Poll December 2025",
@@ -351,26 +371,6 @@
     "published_date": null,
     "processing_status": "rejected",
     "sha256": "515c6d29af29c530c9e9c28a2d7b562fb6fb7bb783c869add28264054ef4dec0",
-    "discovery_origin": "sources_registry",
-    "discovery_error": null
-  },
-  {
-    "source_id": "2ae94677b7182607e1bd",
-    "pollster": "Infotrak Research",
-    "title": "Political Polls – InfoTrak",
-    "page_url": "https://www.infotrakresearch.com/category/political-polls/",
-    "pdf_url": null,
-    "source_url": "https://www.infotrakresearch.com/category/political-polls/",
-    "source_class": "official_article_or_archive_candidate",
-    "relevance_score": 12,
-    "matched_terms": [
-      "political"
-    ],
-    "priority": "low",
-    "recommended_action": "fetch_page_extract_pdf_links",
-    "published_date": null,
-    "processing_status": "rejected",
-    "sha256": "13d1b03aa57b2d51878f0ab57a0adf06ed1e362ff1c42e490e7ed13f34a1bd75",
     "discovery_origin": "sources_registry",
     "discovery_error": null
   },
@@ -437,7 +437,7 @@
   {
     "source_id": "13628c27291888a32798",
     "pollster": "Infotrak Research",
-    "title": "Voice of the People Poll – August 2025",
+    "title": "Infotrak Voice of the People Poll – September 2025",
     "page_url": "https://www.infotrakresearch.com/infotrak-voice-of-the-people-poll-september-2025/",
     "pdf_url": null,
     "source_url": "https://www.infotrakresearch.com/infotrak-voice-of-the-people-poll-september-2025/",
@@ -450,7 +450,7 @@
     "recommended_action": "fetch_page_extract_pdf_links",
     "published_date": null,
     "processing_status": "rejected",
-    "sha256": "1c94ccf7ce0996dce73a8b8715b298e7647acbaa164efa17f3dd170545720ce7",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "discovery_origin": "sources_registry",
     "discovery_error": null
   },
