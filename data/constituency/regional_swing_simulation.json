@@ -1,6 +1,6 @@
 {
   "model_version": "phase4b-regional-swing-mvp",
-  "generated_at": "2026-12-24T01:03:29+00:00",
+  "generated_at": "2026-12-25T01:00:12+00:00",
   "status": "not_available_without_ward_database",
   "scenario_caveat": "No ward-electoral database available.",
   "national": {},
