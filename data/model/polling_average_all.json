@@ -1,8 +1,8 @@
 [
   {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "window_months": 3,
-    "window_start": "2026-09-25",
+    "window_start": "2026-09-26",
     "window_date_basis": "poll_record_date",
     "poll_type": "popularity_rating",
     "candidate": "William Ruto",
@@ -33,9 +33,9 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "window_months": 3,
-    "window_start": "2026-09-25",
+    "window_start": "2026-09-26",
     "window_date_basis": "poll_record_date",
     "poll_type": "popularity_rating",
     "candidate": "Edwin Sifuna",
@@ -66,9 +66,9 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "window_months": 3,
-    "window_start": "2026-09-25",
+    "window_start": "2026-09-26",
     "window_date_basis": "poll_record_date",
     "poll_type": "popularity_rating",
     "candidate": "Fred Matiang'i",
@@ -99,9 +99,9 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "window_months": 3,
-    "window_start": "2026-09-25",
+    "window_start": "2026-09-26",
     "window_date_basis": "poll_record_date",
     "poll_type": "popularity_rating",
     "candidate": "Rigathi Gachagua",
@@ -132,9 +132,9 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "window_months": 3,
-    "window_start": "2026-09-25",
+    "window_start": "2026-09-26",
     "window_date_basis": "poll_record_date",
     "poll_type": "popularity_rating",
     "candidate": "Kalonzo Musyoka",
@@ -165,9 +165,9 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "window_months": 3,
-    "window_start": "2026-09-25",
+    "window_start": "2026-09-26",
     "window_date_basis": "poll_record_date",
     "poll_type": "popularity_rating",
     "candidate": "Ndindi Nyoro",
@@ -198,9 +198,9 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "window_months": 3,
-    "window_start": "2026-09-25",
+    "window_start": "2026-09-26",
     "window_date_basis": "poll_record_date",
     "poll_type": "popularity_rating",
     "candidate": "David Maraga",
@@ -231,9 +231,9 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "window_months": 3,
-    "window_start": "2026-09-25",
+    "window_start": "2026-09-26",
     "window_date_basis": "poll_record_date",
     "poll_type": "popularity_rating",
     "candidate": "Martha Karua",
@@ -264,22 +264,22 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "window_months": 3,
-    "window_start": "2026-09-25",
+    "window_start": "2026-09-26",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "William Ruto",
-    "weighted_average": 36.96,
-    "lower_95": 32.06,
-    "upper_95": 41.86,
-    "uncertainty_margin": 4.9,
+    "weighted_average": 36.83,
+    "lower_95": 31.47,
+    "upper_95": 42.18,
+    "uncertainty_margin": 5.35,
     "interval_label": "indicative_range",
     "interval_method": "Indicative range, not a calibrated 95% confidence interval: 1.96 x the standard error of the weighted average, using the between-poll spread but never less than each poll's own sampling error, with a minimum of +/-3.5 points for house effects and model error.",
-    "effective_poll_count": 7.34,
-    "raw_poll_count": 8,
+    "effective_poll_count": 6.58,
+    "raw_poll_count": 7,
     "imputed_poll_count": 0,
-    "unvalidated_poll_count": 6,
+    "unvalidated_poll_count": 5,
     "average_scope": "all_published",
     "includes_unvalidated": true,
     "source_poll_types": [
@@ -290,7 +290,6 @@
     "latest_pollster": "Politrack Africa",
     "pollsters_in_average": [
       "Infotrak Research",
-      "Mizani Africa",
       "Politrack Africa",
       "Research 8020",
       "Stats Kenya",
@@ -298,7 +297,6 @@
       "TIFA Research"
     ],
     "source_urls": [
-      "https://capitalfm.africa/mizani-poll-ruto-leads-kalonzo-sifuna-in-presidential-preference-survey/",
       "https://capitalfm.africa/ruto-leads-2027-presidential-race-with-45-1-politrack-africa-poll/",
       "https://github.com/dansamuka/kenya-election-intelligence-engine/blob/main/data/manual_sources/research_8020_2026-10-24_presidential_preference.json",
       "https://ntvkenya.co.ke/news/infotrak-poll-ruto-leads-with-sifuna-second/",
@@ -310,22 +308,22 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "window_months": 3,
-    "window_start": "2026-09-25",
+    "window_start": "2026-09-26",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "Edwin Sifuna",
-    "weighted_average": 23.73,
-    "lower_95": 19.77,
-    "upper_95": 27.7,
-    "uncertainty_margin": 3.96,
+    "weighted_average": 24.54,
+    "lower_95": 20.87,
+    "upper_95": 28.22,
+    "uncertainty_margin": 3.67,
     "interval_label": "indicative_range",
     "interval_method": "Indicative range, not a calibrated 95% confidence interval: 1.96 x the standard error of the weighted average, using the between-poll spread but never less than each poll's own sampling error, with a minimum of +/-3.5 points for house effects and model error.",
-    "effective_poll_count": 7.34,
-    "raw_poll_count": 8,
+    "effective_poll_count": 6.58,
+    "raw_poll_count": 7,
     "imputed_poll_count": 0,
-    "unvalidated_poll_count": 6,
+    "unvalidated_poll_count": 5,
     "average_scope": "all_published",
     "includes_unvalidated": true,
     "source_poll_types": [
@@ -336,7 +334,6 @@
     "latest_pollster": "Politrack Africa",
     "pollsters_in_average": [
       "Infotrak Research",
-      "Mizani Africa",
       "Politrack Africa",
       "Research 8020",
       "Stats Kenya",
@@ -344,7 +341,6 @@
       "TIFA Research"
     ],
     "source_urls": [
-      "https://capitalfm.africa/mizani-poll-ruto-leads-kalonzo-sifuna-in-presidential-preference-survey/",
       "https://capitalfm.africa/ruto-leads-2027-presidential-race-with-45-1-politrack-africa-poll/",
       "https://github.com/dansamuka/kenya-election-intelligence-engine/blob/main/data/manual_sources/research_8020_2026-10-24_presidential_preference.json",
       "https://ntvkenya.co.ke/news/infotrak-poll-ruto-leads-with-sifuna-second/",
@@ -356,22 +352,22 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "window_months": 3,
-    "window_start": "2026-09-25",
+    "window_start": "2026-09-26",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "Kalonzo Musyoka",
-    "weighted_average": 11.69,
-    "lower_95": 7.49,
-    "upper_95": 15.89,
-    "uncertainty_margin": 4.2,
+    "weighted_average": 10.47,
+    "lower_95": 6.97,
+    "upper_95": 13.97,
+    "uncertainty_margin": 3.5,
     "interval_label": "indicative_range",
     "interval_method": "Indicative range, not a calibrated 95% confidence interval: 1.96 x the standard error of the weighted average, using the between-poll spread but never less than each poll's own sampling error, with a minimum of +/-3.5 points for house effects and model error.",
-    "effective_poll_count": 7.34,
-    "raw_poll_count": 8,
+    "effective_poll_count": 6.58,
+    "raw_poll_count": 7,
     "imputed_poll_count": 0,
-    "unvalidated_poll_count": 6,
+    "unvalidated_poll_count": 5,
     "average_scope": "all_published",
     "includes_unvalidated": true,
     "source_poll_types": [
@@ -382,7 +378,6 @@
     "latest_pollster": "Politrack Africa",
     "pollsters_in_average": [
       "Infotrak Research",
-      "Mizani Africa",
       "Politrack Africa",
       "Research 8020",
       "Stats Kenya",
@@ -390,7 +385,6 @@
       "TIFA Research"
     ],
     "source_urls": [
-      "https://capitalfm.africa/mizani-poll-ruto-leads-kalonzo-sifuna-in-presidential-preference-survey/",
       "https://capitalfm.africa/ruto-leads-2027-presidential-race-with-45-1-politrack-africa-poll/",
       "https://github.com/dansamuka/kenya-election-intelligence-engine/blob/main/data/manual_sources/research_8020_2026-10-24_presidential_preference.json",
       "https://ntvkenya.co.ke/news/infotrak-poll-ruto-leads-with-sifuna-second/",
@@ -402,22 +396,22 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "window_months": 3,
-    "window_start": "2026-09-25",
+    "window_start": "2026-09-26",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "Fred Matiang'i",
-    "weighted_average": 6.49,
-    "lower_95": 2.99,
-    "upper_95": 9.99,
+    "weighted_average": 6.4,
+    "lower_95": 2.9,
+    "upper_95": 9.9,
     "uncertainty_margin": 3.5,
     "interval_label": "indicative_range",
     "interval_method": "Indicative range, not a calibrated 95% confidence interval: 1.96 x the standard error of the weighted average, using the between-poll spread but never less than each poll's own sampling error, with a minimum of +/-3.5 points for house effects and model error.",
-    "effective_poll_count": 7.34,
-    "raw_poll_count": 8,
+    "effective_poll_count": 6.58,
+    "raw_poll_count": 7,
     "imputed_poll_count": 0,
-    "unvalidated_poll_count": 6,
+    "unvalidated_poll_count": 5,
     "average_scope": "all_published",
     "includes_unvalidated": true,
     "source_poll_types": [
@@ -428,7 +422,6 @@
     "latest_pollster": "Politrack Africa",
     "pollsters_in_average": [
       "Infotrak Research",
-      "Mizani Africa",
       "Politrack Africa",
       "Research 8020",
       "Stats Kenya",
@@ -436,7 +429,6 @@
       "TIFA Research"
     ],
     "source_urls": [
-      "https://capitalfm.africa/mizani-poll-ruto-leads-kalonzo-sifuna-in-presidential-preference-survey/",
       "https://capitalfm.africa/ruto-leads-2027-presidential-race-with-45-1-politrack-africa-poll/",
       "https://github.com/dansamuka/kenya-election-intelligence-engine/blob/main/data/manual_sources/research_8020_2026-10-24_presidential_preference.json",
       "https://ntvkenya.co.ke/news/infotrak-poll-ruto-leads-with-sifuna-second/",
@@ -448,22 +440,22 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "window_months": 3,
-    "window_start": "2026-09-25",
+    "window_start": "2026-09-26",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "Rigathi Gachagua",
-    "weighted_average": 5.76,
-    "lower_95": 2.26,
-    "upper_95": 9.26,
+    "weighted_average": 5.86,
+    "lower_95": 2.36,
+    "upper_95": 9.36,
     "uncertainty_margin": 3.5,
     "interval_label": "indicative_range",
     "interval_method": "Indicative range, not a calibrated 95% confidence interval: 1.96 x the standard error of the weighted average, using the between-poll spread but never less than each poll's own sampling error, with a minimum of +/-3.5 points for house effects and model error.",
-    "effective_poll_count": 7.34,
-    "raw_poll_count": 8,
+    "effective_poll_count": 6.58,
+    "raw_poll_count": 7,
     "imputed_poll_count": 0,
-    "unvalidated_poll_count": 6,
+    "unvalidated_poll_count": 5,
     "average_scope": "all_published",
     "includes_unvalidated": true,
     "source_poll_types": [
@@ -474,7 +466,6 @@
     "latest_pollster": "Politrack Africa",
     "pollsters_in_average": [
       "Infotrak Research",
-      "Mizani Africa",
       "Politrack Africa",
       "Research 8020",
       "Stats Kenya",
@@ -482,7 +473,6 @@
       "TIFA Research"
     ],
     "source_urls": [
-      "https://capitalfm.africa/mizani-poll-ruto-leads-kalonzo-sifuna-in-presidential-preference-survey/",
       "https://capitalfm.africa/ruto-leads-2027-presidential-race-with-45-1-politrack-africa-poll/",
       "https://github.com/dansamuka/kenya-election-intelligence-engine/blob/main/data/manual_sources/research_8020_2026-10-24_presidential_preference.json",
       "https://ntvkenya.co.ke/news/infotrak-poll-ruto-leads-with-sifuna-second/",
@@ -494,22 +484,22 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "window_months": 3,
-    "window_start": "2026-09-25",
+    "window_start": "2026-09-26",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "Ndindi Nyoro",
-    "weighted_average": 2.13,
+    "weighted_average": 2.05,
     "lower_95": 0.0,
-    "upper_95": 5.63,
+    "upper_95": 5.55,
     "uncertainty_margin": 3.5,
     "interval_label": "indicative_range",
     "interval_method": "Indicative range, not a calibrated 95% confidence interval: 1.96 x the standard error of the weighted average, using the between-poll spread but never less than each poll's own sampling error, with a minimum of +/-3.5 points for house effects and model error.",
-    "effective_poll_count": 7.34,
-    "raw_poll_count": 6,
+    "effective_poll_count": 6.58,
+    "raw_poll_count": 5,
     "imputed_poll_count": 2,
-    "unvalidated_poll_count": 6,
+    "unvalidated_poll_count": 5,
     "average_scope": "all_published",
     "includes_unvalidated": true,
     "source_poll_types": [
@@ -520,7 +510,6 @@
     "latest_pollster": "Politrack Africa",
     "pollsters_in_average": [
       "Infotrak Research",
-      "Mizani Africa",
       "Politrack Africa",
       "Research 8020",
       "Stats Kenya",
@@ -528,7 +517,6 @@
       "TIFA Research"
     ],
     "source_urls": [
-      "https://capitalfm.africa/mizani-poll-ruto-leads-kalonzo-sifuna-in-presidential-preference-survey/",
       "https://capitalfm.africa/ruto-leads-2027-presidential-race-with-45-1-politrack-africa-poll/",
       "https://github.com/dansamuka/kenya-election-intelligence-engine/blob/main/data/manual_sources/research_8020_2026-10-24_presidential_preference.json",
       "https://ntvkenya.co.ke/news/infotrak-poll-ruto-leads-with-sifuna-second/",
@@ -540,22 +528,22 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "window_months": 3,
-    "window_start": "2026-09-25",
+    "window_start": "2026-09-26",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "Martha Karua",
-    "weighted_average": 0.46,
+    "weighted_average": 0.47,
     "lower_95": 0.0,
-    "upper_95": 3.96,
+    "upper_95": 3.97,
     "uncertainty_margin": 3.5,
     "interval_label": "indicative_range",
     "interval_method": "Indicative range, not a calibrated 95% confidence interval: 1.96 x the standard error of the weighted average, using the between-poll spread but never less than each poll's own sampling error, with a minimum of +/-3.5 points for house effects and model error.",
-    "effective_poll_count": 7.34,
-    "raw_poll_count": 4,
+    "effective_poll_count": 6.58,
+    "raw_poll_count": 3,
     "imputed_poll_count": 4,
-    "unvalidated_poll_count": 6,
+    "unvalidated_poll_count": 5,
     "average_scope": "all_published",
     "includes_unvalidated": true,
     "source_poll_types": [
@@ -566,7 +554,6 @@
     "latest_pollster": "Politrack Africa",
     "pollsters_in_average": [
       "Infotrak Research",
-      "Mizani Africa",
       "Politrack Africa",
       "Research 8020",
       "Stats Kenya",
@@ -574,7 +561,6 @@
       "TIFA Research"
     ],
     "source_urls": [
-      "https://capitalfm.africa/mizani-poll-ruto-leads-kalonzo-sifuna-in-presidential-preference-survey/",
       "https://capitalfm.africa/ruto-leads-2027-presidential-race-with-45-1-politrack-africa-poll/",
       "https://github.com/dansamuka/kenya-election-intelligence-engine/blob/main/data/manual_sources/research_8020_2026-10-24_presidential_preference.json",
       "https://ntvkenya.co.ke/news/infotrak-poll-ruto-leads-with-sifuna-second/",
@@ -586,22 +572,22 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "window_months": 3,
-    "window_start": "2026-09-25",
+    "window_start": "2026-09-26",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "David Maraga",
-    "weighted_average": 0.31,
+    "weighted_average": 0.32,
     "lower_95": 0.0,
-    "upper_95": 3.81,
+    "upper_95": 3.82,
     "uncertainty_margin": 3.5,
     "interval_label": "indicative_range",
     "interval_method": "Indicative range, not a calibrated 95% confidence interval: 1.96 x the standard error of the weighted average, using the between-poll spread but never less than each poll's own sampling error, with a minimum of +/-3.5 points for house effects and model error.",
-    "effective_poll_count": 7.34,
-    "raw_poll_count": 4,
+    "effective_poll_count": 6.58,
+    "raw_poll_count": 3,
     "imputed_poll_count": 4,
-    "unvalidated_poll_count": 6,
+    "unvalidated_poll_count": 5,
     "average_scope": "all_published",
     "includes_unvalidated": true,
     "source_poll_types": [
@@ -612,7 +598,6 @@
     "latest_pollster": "Infotrak Research",
     "pollsters_in_average": [
       "Infotrak Research",
-      "Mizani Africa",
       "Politrack Africa",
       "Research 8020",
       "Stats Kenya",
@@ -620,7 +605,6 @@
       "TIFA Research"
     ],
     "source_urls": [
-      "https://capitalfm.africa/mizani-poll-ruto-leads-kalonzo-sifuna-in-presidential-preference-survey/",
       "https://capitalfm.africa/ruto-leads-2027-presidential-race-with-45-1-politrack-africa-poll/",
       "https://github.com/dansamuka/kenya-election-intelligence-engine/blob/main/data/manual_sources/research_8020_2026-10-24_presidential_preference.json",
       "https://ntvkenya.co.ke/news/infotrak-poll-ruto-leads-with-sifuna-second/",
@@ -632,22 +616,22 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "window_months": 3,
-    "window_start": "2026-09-25",
+    "window_start": "2026-09-26",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "George Wajackoyah",
-    "weighted_average": 0.19,
+    "weighted_average": 0.2,
     "lower_95": 0.0,
-    "upper_95": 3.69,
+    "upper_95": 3.7,
     "uncertainty_margin": 3.5,
     "interval_label": "indicative_range",
     "interval_method": "Indicative range, not a calibrated 95% confidence interval: 1.96 x the standard error of the weighted average, using the between-poll spread but never less than each poll's own sampling error, with a minimum of +/-3.5 points for house effects and model error.",
-    "effective_poll_count": 7.34,
+    "effective_poll_count": 6.58,
     "raw_poll_count": 1,
-    "imputed_poll_count": 7,
-    "unvalidated_poll_count": 6,
+    "imputed_poll_count": 6,
+    "unvalidated_poll_count": 5,
     "average_scope": "all_published",
     "includes_unvalidated": true,
     "source_poll_types": [
@@ -658,7 +642,6 @@
     "latest_pollster": "Politrack Africa",
     "pollsters_in_average": [
       "Infotrak Research",
-      "Mizani Africa",
       "Politrack Africa",
       "Research 8020",
       "Stats Kenya",
@@ -666,7 +649,6 @@
       "TIFA Research"
     ],
     "source_urls": [
-      "https://capitalfm.africa/mizani-poll-ruto-leads-kalonzo-sifuna-in-presidential-preference-survey/",
       "https://capitalfm.africa/ruto-leads-2027-presidential-race-with-45-1-politrack-africa-poll/",
       "https://github.com/dansamuka/kenya-election-intelligence-engine/blob/main/data/manual_sources/research_8020_2026-10-24_presidential_preference.json",
       "https://ntvkenya.co.ke/news/infotrak-poll-ruto-leads-with-sifuna-second/",
@@ -678,22 +660,22 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "window_months": 3,
-    "window_start": "2026-09-25",
+    "window_start": "2026-09-26",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "James Orengo",
-    "weighted_average": 0.11,
+    "weighted_average": 0.12,
     "lower_95": 0.0,
-    "upper_95": 3.61,
+    "upper_95": 3.62,
     "uncertainty_margin": 3.5,
     "interval_label": "indicative_range",
     "interval_method": "Indicative range, not a calibrated 95% confidence interval: 1.96 x the standard error of the weighted average, using the between-poll spread but never less than each poll's own sampling error, with a minimum of +/-3.5 points for house effects and model error.",
-    "effective_poll_count": 7.34,
+    "effective_poll_count": 6.58,
     "raw_poll_count": 1,
-    "imputed_poll_count": 7,
-    "unvalidated_poll_count": 6,
+    "imputed_poll_count": 6,
+    "unvalidated_poll_count": 5,
     "average_scope": "all_published",
     "includes_unvalidated": true,
     "source_poll_types": [
@@ -704,7 +686,6 @@
     "latest_pollster": "Politrack Africa",
     "pollsters_in_average": [
       "Infotrak Research",
-      "Mizani Africa",
       "Politrack Africa",
       "Research 8020",
       "Stats Kenya",
@@ -712,7 +693,6 @@
       "TIFA Research"
     ],
     "source_urls": [
-      "https://capitalfm.africa/mizani-poll-ruto-leads-kalonzo-sifuna-in-presidential-preference-survey/",
       "https://capitalfm.africa/ruto-leads-2027-presidential-race-with-45-1-politrack-africa-poll/",
       "https://github.com/dansamuka/kenya-election-intelligence-engine/blob/main/data/manual_sources/research_8020_2026-10-24_presidential_preference.json",
       "https://ntvkenya.co.ke/news/infotrak-poll-ruto-leads-with-sifuna-second/",
@@ -724,22 +704,22 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "window_months": 3,
-    "window_start": "2026-09-25",
+    "window_start": "2026-09-26",
     "window_date_basis": "poll_record_date",
     "poll_type": "presidential_horse_race",
     "candidate": "Jimi Wanjigi",
-    "weighted_average": 0.1,
+    "weighted_average": 0.11,
     "lower_95": 0.0,
-    "upper_95": 3.6,
+    "upper_95": 3.61,
     "uncertainty_margin": 3.5,
     "interval_label": "indicative_range",
     "interval_method": "Indicative range, not a calibrated 95% confidence interval: 1.96 x the standard error of the weighted average, using the between-poll spread but never less than each poll's own sampling error, with a minimum of +/-3.5 points for house effects and model error.",
-    "effective_poll_count": 7.34,
+    "effective_poll_count": 6.58,
     "raw_poll_count": 1,
-    "imputed_poll_count": 7,
-    "unvalidated_poll_count": 6,
+    "imputed_poll_count": 6,
+    "unvalidated_poll_count": 5,
     "average_scope": "all_published",
     "includes_unvalidated": true,
     "source_poll_types": [
@@ -750,7 +730,6 @@
     "latest_pollster": "Politrack Africa",
     "pollsters_in_average": [
       "Infotrak Research",
-      "Mizani Africa",
       "Politrack Africa",
       "Research 8020",
       "Stats Kenya",
@@ -758,7 +737,6 @@
       "TIFA Research"
     ],
     "source_urls": [
-      "https://capitalfm.africa/mizani-poll-ruto-leads-kalonzo-sifuna-in-presidential-preference-survey/",
       "https://capitalfm.africa/ruto-leads-2027-presidential-race-with-45-1-politrack-africa-poll/",
       "https://github.com/dansamuka/kenya-election-intelligence-engine/blob/main/data/manual_sources/research_8020_2026-10-24_presidential_preference.json",
       "https://ntvkenya.co.ke/news/infotrak-poll-ruto-leads-with-sifuna-second/",
