@@ -1,6 +1,6 @@
 {
   "phase": "phase_2_source_ingestion",
-  "generated_at": "2026-12-21T14:34:58+00:00",
+  "generated_at": "2026-12-28T15:55:09+00:00",
   "summary": {
     "catalog_sources": 23,
     "registered_sources": 23,
@@ -10,8 +10,8 @@
     "high_priority_review_items": 4
   },
   "processing_status_counts": {
-    "rejected": 8,
     "needs_review": 4,
+    "rejected": 8,
     "processed": 6,
     "manually_verified_external": 3,
     "published_with_methodology_hold": 2
