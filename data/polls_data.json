@@ -669,5 +669,50 @@
       "disclosure_note": "Original pollster report not directly reviewed. Sampling frame, recruitment, inclusion probabilities, response rates, design effects and detailed weighting procedure remain unverified. Reported margin of error is not independently validated."
     },
     "notes": "Three headline figures transcribed from the supplied Kenya Times graphic and corroborated by press reporting. Remaining response shares from Pulse Kenya; complete breakdown sums to 100%. Date is release date, not fieldwork date. Consistent with October Politrack treatment, eligible for all-published descriptive polling only, not model-eligible-only calculations. No county-level observations inferred. Separate opposition nomination, party and running-mate questions excluded."
+  },
+  {
+    "date": "2026-12-29",
+    "release_date": "2026-12-29",
+    "fieldwork_dates": "15–20 December 2026 (as reported)",
+    "pollster": "Swiss Poll International",
+    "poll_type": "preferred_presidential_candidate",
+    "question_text": null,
+    "geography": "Kenya",
+    "sample_size": 5560,
+    "figures": {
+      "William Ruto": 37.2,
+      "Kalonzo Musyoka": 29.3,
+      "Edwin Sifuna": 16.4,
+      "Rigathi Gachagua": 5.3,
+      "Fred Matiang'i": 5,
+      "Ndindi Nyoro": 4.1
+    },
+    "response_categories": {
+      "Undecided": 2.1,
+      "Other candidates": 0.6
+    },
+    "source_title": "Swiss Poll International – December 2026 National Presidential Opinion Poll (graphic and secondary reporting)",
+    "source_url": "https://www.tuko.co.ke/politics/651191-2027-general-election-poll-shows-william-ruto-defeat-opposition/",
+    "evidence_record_url": "https://github.com/dansamuka/kenya-election-intelligence-engine/blob/main/data/manual_sources/swiss_poll_international_2026-12-29_presidential_preference.json",
+    "extraction_status": "MANUALLY_VERIFIED_EXTERNAL",
+    "extraction_confidence": null,
+    "model_eligible": false,
+    "methodology_status": "PARTIAL_SECONDARY_DISCLOSURE_PRIMARY_METHODOLOGY_UNVERIFIED",
+    "reported_margin_of_error_pct": 2.3,
+    "reported_confidence_level_pct": 95,
+    "methodology": {
+      "fieldwork_start": "2026-12-15",
+      "fieldwork_end": "2026-12-20",
+      "sample_size": 5560,
+      "survey_population": null,
+      "geographical_coverage": "Eight regional groupings nationwide (as reported)",
+      "survey_mode": "Telephone interviews (as reported)",
+      "sampling_method": null,
+      "weighting": null,
+      "reported_margin_of_error_percentage_points": 2.3,
+      "reported_confidence_level_percent": 95,
+      "disclosure_note": "TUKO reports these methodology details. The original pollster report, wording, recruitment, sampling frame, response rate and weighting have not been directly verified; the reported margin of error is not independently validated."
+    },
+    "notes": "All figures are transcribed from the supplied Swiss Poll International-branded graphic and sum to 100%. TUKO reporting on 29 December corroborates the five leading named candidates and reported fieldwork and sample details; Ndindi Nyoro and the two residual categories are from the graphic. Include in all-published descriptive polling only, not model-eligible-only averages, pending primary methodology review. No regional or county-level candidate figures inferred."
   }
 ]
