@@ -1,0 +1,63 @@
+{
+  "evidence_id": "swiss-poll-international-2026-12-29-national-presidential-preference",
+  "records": [
+    {
+      "date": "2026-12-29",
+      "release_date": "2026-12-29",
+      "fieldwork_dates": "15–20 December 2026 (as reported)",
+      "pollster": "Swiss Poll International",
+      "poll_type": "preferred_presidential_candidate",
+      "question_text": null,
+      "geography": "Kenya",
+      "sample_size": 5560,
+      "figures": {
+        "William Ruto": 37.2,
+        "Kalonzo Musyoka": 29.3,
+        "Edwin Sifuna": 16.4,
+        "Rigathi Gachagua": 5.3,
+        "Fred Matiang'i": 5,
+        "Ndindi Nyoro": 4.1
+      },
+      "response_categories": {
+        "Undecided": 2.1,
+        "Other candidates": 0.6
+      },
+      "source_title": "Swiss Poll International – December 2026 National Presidential Opinion Poll (graphic and secondary reporting)",
+      "source_url": "https://www.tuko.co.ke/politics/651191-2027-general-election-poll-shows-william-ruto-defeat-opposition/",
+      "evidence_record_url": "https://github.com/dansamuka/kenya-election-intelligence-engine/blob/main/data/manual_sources/swiss_poll_international_2026-12-29_presidential_preference.json",
+      "extraction_status": "MANUALLY_VERIFIED_EXTERNAL",
+      "extraction_confidence": null,
+      "model_eligible": false,
+      "methodology_status": "PARTIAL_SECONDARY_DISCLOSURE_PRIMARY_METHODOLOGY_UNVERIFIED",
+      "reported_margin_of_error_pct": 2.3,
+      "reported_confidence_level_pct": 95,
+      "methodology": {
+        "fieldwork_start": "2026-12-15",
+        "fieldwork_end": "2026-12-20",
+        "sample_size": 5560,
+        "survey_population": null,
+        "geographical_coverage": "Eight regional groupings nationwide (as reported)",
+        "survey_mode": "Telephone interviews (as reported)",
+        "sampling_method": null,
+        "weighting": null,
+        "reported_margin_of_error_percentage_points": 2.3,
+        "reported_confidence_level_percent": 95,
+        "disclosure_note": "TUKO reports these methodology details. The original pollster report, wording, recruitment, sampling frame, response rate and weighting have not been directly verified; the reported margin of error is not independently validated."
+      },
+      "notes": "All figures are transcribed from the supplied Swiss Poll International-branded graphic and sum to 100%. TUKO reporting on 29 December corroborates the five leading named candidates and reported fieldwork and sample details; Ndindi Nyoro and the two residual categories are from the graphic. Include in all-published descriptive polling only, not model-eligible-only averages, pending primary methodology review. No regional or county-level candidate figures inferred."
+    }
+  ],
+  "evidence": {
+    "type": "user_supplied_swiss_poll_branded_graphic_and_secondary_reporting",
+    "graphic_filename": "1000866103.jpg",
+    "graphic_date_shown": null,
+    "checked_on": "2026-12-29",
+    "primary_report_url": null,
+    "secondary_source_url": "https://www.tuko.co.ke/politics/651191-2027-general-election-poll-shows-william-ruto-defeat-opposition/",
+    "review_status": "PRIMARY_REPORT_PENDING"
+  },
+  "approved_for_public_display": true,
+  "approved_for_all_published_average": true,
+  "approved_for_model_eligible_average": false,
+  "response_total_percent": 100
+}
