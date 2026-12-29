@@ -97,5 +97,14 @@
     "source_url": "https://thekenyatimes.com/breaking-news/ruto-takes-a-commanding-lead-in-2027-presidential-race-as-sifuna-overtakes-kalonzo/",
     "methodology_status": "PARTIALLY_DISCLOSED_PLATFORM_SAMPLE",
     "reason": "Published for source-transparent display. Included only in the optional all-published polling average; excluded from the model-eligible-only average until methodology/comparability requirements are satisfied."
+  },
+  {
+    "date": "2026-12-29",
+    "pollster": "Swiss Poll International",
+    "poll_type": "preferred_presidential_candidate",
+    "source_title": "Swiss Poll International – December 2026 National Presidential Opinion Poll (graphic and secondary reporting)",
+    "source_url": "https://www.tuko.co.ke/politics/651191-2027-general-election-poll-shows-william-ruto-defeat-opposition/",
+    "methodology_status": "PARTIAL_SECONDARY_DISCLOSURE_PRIMARY_METHODOLOGY_UNVERIFIED",
+    "reason": "Published for source-transparent display. Included only in the optional all-published polling average; excluded from the model-eligible-only average until methodology/comparability requirements are satisfied."
   }
 ]

@@ -1522,5 +1522,77 @@
     "value": 45.4,
     "source_url": "https://thekenyatimes.com/breaking-news/ruto-takes-a-commanding-lead-in-2027-presidential-race-as-sifuna-overtakes-kalonzo/",
     "model_eligible": false
+  },
+  {
+    "poll_id": "2026_12_29_swiss_poll_international_preferred_presidential_candidate_https_www_tuko_co_ke_politics_651191_2027_general_election_poll_shows_william_ruto_defeat_opposition",
+    "date": "2026-12-29",
+    "pollster": "Swiss Poll International",
+    "poll_type": "preferred_presidential_candidate",
+    "candidate_id": "edwin_sifuna",
+    "candidate": "Edwin Sifuna",
+    "metric": "percentage",
+    "value": 16.4,
+    "source_url": "https://www.tuko.co.ke/politics/651191-2027-general-election-poll-shows-william-ruto-defeat-opposition/",
+    "model_eligible": false
+  },
+  {
+    "poll_id": "2026_12_29_swiss_poll_international_preferred_presidential_candidate_https_www_tuko_co_ke_politics_651191_2027_general_election_poll_shows_william_ruto_defeat_opposition",
+    "date": "2026-12-29",
+    "pollster": "Swiss Poll International",
+    "poll_type": "preferred_presidential_candidate",
+    "candidate_id": "fred_matiang_i",
+    "candidate": "Fred Matiang'i",
+    "metric": "percentage",
+    "value": 5,
+    "source_url": "https://www.tuko.co.ke/politics/651191-2027-general-election-poll-shows-william-ruto-defeat-opposition/",
+    "model_eligible": false
+  },
+  {
+    "poll_id": "2026_12_29_swiss_poll_international_preferred_presidential_candidate_https_www_tuko_co_ke_politics_651191_2027_general_election_poll_shows_william_ruto_defeat_opposition",
+    "date": "2026-12-29",
+    "pollster": "Swiss Poll International",
+    "poll_type": "preferred_presidential_candidate",
+    "candidate_id": "kalonzo_musyoka",
+    "candidate": "Kalonzo Musyoka",
+    "metric": "percentage",
+    "value": 29.3,
+    "source_url": "https://www.tuko.co.ke/politics/651191-2027-general-election-poll-shows-william-ruto-defeat-opposition/",
+    "model_eligible": false
+  },
+  {
+    "poll_id": "2026_12_29_swiss_poll_international_preferred_presidential_candidate_https_www_tuko_co_ke_politics_651191_2027_general_election_poll_shows_william_ruto_defeat_opposition",
+    "date": "2026-12-29",
+    "pollster": "Swiss Poll International",
+    "poll_type": "preferred_presidential_candidate",
+    "candidate_id": "ndindi_nyoro",
+    "candidate": "Ndindi Nyoro",
+    "metric": "percentage",
+    "value": 4.1,
+    "source_url": "https://www.tuko.co.ke/politics/651191-2027-general-election-poll-shows-william-ruto-defeat-opposition/",
+    "model_eligible": false
+  },
+  {
+    "poll_id": "2026_12_29_swiss_poll_international_preferred_presidential_candidate_https_www_tuko_co_ke_politics_651191_2027_general_election_poll_shows_william_ruto_defeat_opposition",
+    "date": "2026-12-29",
+    "pollster": "Swiss Poll International",
+    "poll_type": "preferred_presidential_candidate",
+    "candidate_id": "rigathi_gachagua",
+    "candidate": "Rigathi Gachagua",
+    "metric": "percentage",
+    "value": 5.3,
+    "source_url": "https://www.tuko.co.ke/politics/651191-2027-general-election-poll-shows-william-ruto-defeat-opposition/",
+    "model_eligible": false
+  },
+  {
+    "poll_id": "2026_12_29_swiss_poll_international_preferred_presidential_candidate_https_www_tuko_co_ke_politics_651191_2027_general_election_poll_shows_william_ruto_defeat_opposition",
+    "date": "2026-12-29",
+    "pollster": "Swiss Poll International",
+    "poll_type": "preferred_presidential_candidate",
+    "candidate_id": "william_ruto",
+    "candidate": "William Ruto",
+    "metric": "percentage",
+    "value": 37.2,
+    "source_url": "https://www.tuko.co.ke/politics/651191-2027-general-election-poll-shows-william-ruto-defeat-opposition/",
+    "model_eligible": false
   }
 ]

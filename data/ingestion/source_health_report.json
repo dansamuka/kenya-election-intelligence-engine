@@ -1,11 +1,11 @@
 {
   "phase": "phase_2_source_ingestion",
-  "generated_at": "2026-12-28T15:55:09+00:00",
+  "generated_at": "2026-12-29T14:45:06+00:00",
   "summary": {
     "catalog_sources": 23,
     "registered_sources": 23,
-    "approved_poll_records": 21,
-    "approved_source_urls": 17,
+    "approved_poll_records": 22,
+    "approved_source_urls": 18,
     "review_queue_items": 12,
     "high_priority_review_items": 4
   },

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T03:23:16+00:00",
+  "generated_at": "2026-12-29T14:45:06+00:00",
   "phase": "Phase 3 - Polling model",
   "model_version": "phase3.1-dual-scope-descriptive-weighted-average",
   "status": "generated_with_caveats",
   "records": {
-    "approved_poll_records": 21,
+    "approved_poll_records": 22,
     "model_eligible_records": 10,
-    "model_excluded_records": 11,
+    "model_excluded_records": 12,
     "polling_average_rows": 7,
     "all_published_average_rows": 19,
     "pollster_quality_rows": 4
@@ -24,7 +24,7 @@
       "preferred_presidential_aspirant",
       "preferred_presidential_candidate"
     ],
-    "all_published_date_max": "2026-12-15",
+    "all_published_date_max": "2026-12-29",
     "all_published_pollsters": [
       "Infotrak Research",
       "Mizani Africa",
@@ -54,7 +54,7 @@
     }
   },
   "warnings": [
-    "11 published poll record(s) are methodology-held: they appear in the optional all-published average but are excluded from the model-eligible-only average."
+    "12 published poll record(s) are methodology-held: they appear in the optional all-published average but are excluded from the model-eligible-only average."
   ],
   "next_requirements_for_higher_rigor": [
     "Add more pollsters and more polling waves.",

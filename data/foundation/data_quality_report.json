@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-29T03:23:16+00:00",
+  "generated_at": "2026-12-29T14:45:06+00:00",
   "phase": "phase_1_data_foundation",
   "prototype_status": "data_foundation_scaffold_with_normalized_poll_layer",
   "records": {
-    "approved_poll_records": 21,
+    "approved_poll_records": 22,
     "source_registry_records": 23,
     "review_queue_records": 12,
-    "poll_results_long_rows": 127
+    "poll_results_long_rows": 133
   },
   "coverage": {
     "pollsters": {
       "TIFA Research": 7,
       "Infotrak Research": 5,
       "Stats Kenya": 3,
-      "Swiss Poll International": 2,
+      "Swiss Poll International": 3,
       "Mizani Africa": 1,
       "Politrack Africa": 2,
       "Research 8020": 1
@@ -21,7 +21,7 @@
     "poll_types": {
       "preferred_presidential_aspirant": 7,
       "popularity_rating": 4,
-      "preferred_presidential_candidate": 10
+      "preferred_presidential_candidate": 11
     },
     "candidates": [
       "Babu Owino",
@@ -38,16 +38,16 @@
       "William Ruto"
     ],
     "date_min": "2025-09-03",
-    "date_max": "2026-12-15",
+    "date_max": "2026-12-29",
     "geography_levels_available": [
       "country",
       "county_entities_without_values"
     ]
   },
   "missingness": {
-    "extraction_confidence": 16,
+    "extraction_confidence": 17,
     "sample_size": 5,
-    "question_text": 9
+    "question_text": 10
   },
   "quality_flags": [
     "Only public approved poll records are included in the normalized poll layer.",
