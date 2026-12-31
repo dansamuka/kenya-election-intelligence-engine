@@ -1,6 +1,6 @@
 [
   {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "window_months": 3,
     "window_start": "2026-09-30",
     "window_date_basis": "poll_record_date",
@@ -33,7 +33,7 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "window_months": 3,
     "window_start": "2026-09-30",
     "window_date_basis": "poll_record_date",
@@ -66,7 +66,7 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "window_months": 3,
     "window_start": "2026-09-30",
     "window_date_basis": "poll_record_date",
@@ -99,7 +99,7 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "window_months": 3,
     "window_start": "2026-09-30",
     "window_date_basis": "poll_record_date",
@@ -132,7 +132,7 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "window_months": 3,
     "window_start": "2026-09-30",
     "window_date_basis": "poll_record_date",
@@ -165,7 +165,7 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "window_months": 3,
     "window_start": "2026-09-30",
     "window_date_basis": "poll_record_date",
@@ -198,7 +198,7 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "window_months": 3,
     "window_start": "2026-09-30",
     "window_date_basis": "poll_record_date",
@@ -231,7 +231,7 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "window_months": 3,
     "window_start": "2026-09-30",
     "window_date_basis": "poll_record_date",
@@ -264,7 +264,7 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "window_months": 3,
     "window_start": "2026-09-30",
     "window_date_basis": "poll_record_date",
@@ -309,7 +309,7 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "window_months": 3,
     "window_start": "2026-09-30",
     "window_date_basis": "poll_record_date",
@@ -354,7 +354,7 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "window_months": 3,
     "window_start": "2026-09-30",
     "window_date_basis": "poll_record_date",
@@ -399,7 +399,7 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "window_months": 3,
     "window_start": "2026-09-30",
     "window_date_basis": "poll_record_date",
@@ -444,7 +444,7 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "window_months": 3,
     "window_start": "2026-09-30",
     "window_date_basis": "poll_record_date",
@@ -489,7 +489,7 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "window_months": 3,
     "window_start": "2026-09-30",
     "window_date_basis": "poll_record_date",
@@ -534,7 +534,7 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "window_months": 3,
     "window_start": "2026-09-30",
     "window_date_basis": "poll_record_date",
@@ -579,7 +579,7 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "window_months": 3,
     "window_start": "2026-09-30",
     "window_date_basis": "poll_record_date",
@@ -624,7 +624,7 @@
     "model_status": "usable_with_caution"
   },
   {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "window_months": 3,
     "window_start": "2026-09-30",
     "window_date_basis": "poll_record_date",
@@ -669,7 +669,7 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "window_months": 3,
     "window_start": "2026-09-30",
     "window_date_basis": "poll_record_date",
@@ -714,7 +714,7 @@
     "model_status": "thin_series"
   },
   {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "window_months": 3,
     "window_start": "2026-09-30",
     "window_date_basis": "poll_record_date",
