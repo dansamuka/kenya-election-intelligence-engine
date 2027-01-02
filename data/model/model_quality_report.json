@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T01:45:46+00:00",
+  "generated_at": "2027-01-02T01:47:33+00:00",
   "phase": "Phase 3 - Polling model",
   "model_version": "phase3.1-dual-scope-descriptive-weighted-average",
   "status": "generated_with_caveats",
@@ -8,7 +8,7 @@
     "model_eligible_records": 10,
     "model_excluded_records": 12,
     "polling_average_rows": 7,
-    "all_published_average_rows": 19,
+    "all_published_average_rows": 16,
     "pollster_quality_rows": 4
   },
   "coverage": {

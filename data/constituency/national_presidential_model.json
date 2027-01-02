@@ -1,7 +1,7 @@
 {
   "model_version": "phase4b-national-presidential-threshold",
-  "generated_at": "2027-01-01T01:45:46+00:00",
-  "as_of": "2027-01-01",
+  "generated_at": "2027-01-02T01:47:33+00:00",
+  "as_of": "2027-01-02",
   "poll_type_basis": "presidential_horse_race",
   "status": "descriptive_threshold_model",
   "important_caveat": "This is not a forecast. It is a national polling-average threshold diagnostic. County-level constitutional threshold and runoff outcomes require local estimates and turnout modeling.",
